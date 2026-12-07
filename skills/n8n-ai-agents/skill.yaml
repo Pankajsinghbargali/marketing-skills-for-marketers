@@ -1,5 +1,5 @@
 name: n8n-ai-agents
 title: n8n AI Agents
 description: Run Level 3 n8n work with AI agents, safe debugging, self hosting and version control.
-category: "Work and knowledge"
+category: "Automation"
 include_in_prompt: false

@@ -1,5 +1,7 @@
 # 🚀 Marketing Skills for Marketers
 
+[![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE) ![Skills](https://img.shields.io/badge/Skills-81-blue)
+
 **81 original, advanced AI agent skills for real marketing work — written by a performance marketer, for marketers.**
 
 Most marketing advice online is theory. These skills are not. Every skill in this repo is a working playbook from live campaign floors: Meta and Google Ads accounts, luxury real estate launches in Gurgaon and NCR, travel funnels, B2B pipelines, WhatsApp lead machines and the reporting that keeps clients honest. If you run ads, SEO, content or growth for a living, this repo was built for your desk. 💼
@@ -54,7 +56,7 @@ Start with **product-marketing**. It holds the positioning, audience and learnin
 
 ## 🧰 Tools guide
 
-Not sure which tools are worth paying for? [TOOLS.md](TOOLS.md) is a field guide to 31 marketing tools across 8 categories — what each one does, what it costs (prices checked 7 Dec 2026, with sources), and an honest fit verdict for a performance marketer in India.
+Not sure which tools are worth paying for? [TOOLS.md](TOOLS.md) is a field guide to 31 marketing tools in 30 comparison rows across 8 categories (MoEngage & CleverTap are compared together in one row) — what each one does, what it costs (prices checked 7 Dec 2026, with sources), and an honest fit verdict for a performance marketer in India.
 
 ---
 

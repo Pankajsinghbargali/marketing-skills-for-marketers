@@ -2,7 +2,7 @@
 
 ## Start with context
 
-- Read the product-marketing custom skill and the user's saved context in ~/MEMORY.md and ~/workspace files before you plan a texting programme.
+- Read the product-marketing custom skill and the user's saved context in your project notes and files in your project folder before you plan a texting programme.
 
 - Ask the user for the business type, the list size, the country mix and the goal, as revenue, activation or service updates.
 
@@ -74,7 +74,7 @@
 
 - Personalise with a real field such as first name, product viewed or appointment date, and set a fallback for empty fields.
 
-- Add UTM tags to every link and check the link live with `browser.open` before the send.
+- Add UTM tags to every link and check the link live with the browser before the send.
 
 - End promotional messages with opt out wording as the platform and law require.
 
@@ -122,7 +122,7 @@
 
 ## Full workflow from start to finish
 
-- Start by reading the product-marketing skill and ~/MEMORY.md, then confirm consent, list source and the one journey this programme supports
+- Start by reading the product-marketing skill and your saved context, then confirm consent, list source and the one journey this programme supports
 
 - Step one is to choose the channel per message, with WhatsApp for rich and conversational steps and SMS for short urgent alerts
 

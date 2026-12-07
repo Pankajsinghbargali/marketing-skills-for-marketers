@@ -2,7 +2,7 @@
 
 ## Start with context
 
-- Read the product-marketing custom skill and the user's saved context in ~/MEMORY.md and ~/workspace files before you plan a video.
+- Read the product-marketing custom skill and the user's saved context in your project notes and files in your project folder before you plan a video.
 
 - Ask the user for the video type, the platform, the length and the single action the viewer should take.
 
@@ -102,7 +102,7 @@
 
 - Check that no frame shows an invented screen, price or result.
 
-- Verify every link in the caption or description live with `browser.open`.
+- Verify every link in the caption or description live with the browser.
 
 - Deliver drafts for approval and never publish without the user's word.
 
@@ -110,7 +110,7 @@
 
 ## Full workflow from start to finish
 
-- Start by reading the product-marketing skill and ~/MEMORY.md, then define the one action the video must drive and where it will be watched
+- Start by reading the product-marketing skill and your saved context, then define the one action the video must drive and where it will be watched
 
 - Step one is to write and approve the script before any generation or shoot, with the hook in the first three seconds
 

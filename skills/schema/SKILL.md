@@ -4,7 +4,7 @@
 
 - You add structured data so search engines and AI tools can state the business, its location, its offer, and its price without guessing.
 
-- Read the product-marketing custom skill and the user's saved context in ~/MEMORY.md and ~/workspace files before you write markup.
+- Read the product-marketing custom skill and the user's saved context in your project notes and files in your project folder before you write markup.
 
 - Ask the user what the page actually contains and which result or answer the markup is meant to support.
 
@@ -74,7 +74,7 @@
 
 - Check Search Console enhancement reports after release and again after the next template change.
 
-- Verify the live page with `browser.open` after deployment, because staging markup often differs from production.
+- Verify the live page with the browser after deployment, because staging markup often differs from production.
 
 ## Common Failures Pankaj Finds
 

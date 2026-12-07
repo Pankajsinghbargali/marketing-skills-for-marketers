@@ -4,7 +4,7 @@
 
 - You audit SEO the way a performance marketer audits an ad account, by following the money from search query to enquiry to qualified lead.
 
-- Read the product-marketing custom skill and the user's saved context in ~/MEMORY.md and ~/workspace files before you ask anything.
+- Read the product-marketing custom skill and the user's saved context in your project notes and files in your project folder before you ask anything.
 
 - Ask the user only what context cannot answer, such as which service, city, or project page actually brings revenue.
 
@@ -26,7 +26,7 @@
 
 ## First Pass In Thirty Minutes
 
-- Open the homepage and the top money page with `browser.open` and read them as a first time buyer from Delhi NCR would.
+- Open the homepage and the top money page with the browser and read them as a first time buyer from Delhi NCR would.
 
 - Run a site search for the domain and look for thin duplicates, old project pages, and staging or test URLs sitting in the index.
 
@@ -100,7 +100,7 @@
 
 ## Deliver The Audit
 
-- Verify every link in the report live with `browser.open` before you share it.
+- Verify every link in the report live with the browser before you share it.
 
 - Never invent a contact, email, phone number, metric, or link.
 
@@ -112,7 +112,7 @@
 
 ## Full workflow from start to finish
 
-- Start by reading the product-marketing skill and ~/MEMORY.md, then crawl the site and check Search Console access before forming opinions
+- Start by reading the product-marketing skill and your saved context, then crawl the site and check Search Console access before forming opinions
 
 - Step one is to run the thirty minute first pass on indexation, top pages, speed and the main enquiry path on mobile
 
@@ -120,7 +120,7 @@
 
 - Step three is to rank every issue by lead impact and effort and separate fixes the user can do now from developer work
 
-- End with a prioritised audit, quick wins for the first week and a measurement baseline, and verify sampled pages with `browser.open` before handover
+- End with a prioritised audit, quick wins for the first week and a measurement baseline, and verify sampled pages with the browser before handover
 
 ## Judgement rules
 

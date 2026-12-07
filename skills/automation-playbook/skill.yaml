@@ -1,5 +1,5 @@
 name: automation-playbook
 title: Automation Playbook
 description: Choose the right automation level, run the setup checklist and monitor failures.
-category: "Work and knowledge"
+category: "Automation"
 include_in_prompt: false

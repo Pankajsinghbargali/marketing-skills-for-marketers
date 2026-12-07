@@ -6,11 +6,11 @@
 
 - Use it for SaaS and app clients and for the user's own tools and lead magnets where an account or registration gates the value.
 
-- Read the product-marketing custom skill plus the saved context in ~/MEMORY.md and the relevant files under ~/workspace before you ask the user anything.
+- Read the product-marketing custom skill plus the saved context in your project notes and the relevant files in your project folder before you ask the user anything.
 
 - Name the promise the signup unlocks in one line before you touch a single field.
 
-- Map the current flow screen by screen with `muse.read` on any notes the user shares and count the taps on mobile.
+- Map the current flow screen by screen with your agent's file tools on any notes the user shares and count the taps on mobile.
 
 - Label any input you cannot find as MISSING and never fill the gap with a guess.
 
@@ -104,11 +104,11 @@
 
 - Keep the work token minimal by batching checks, reading narrowly and avoiding repeat reads.
 
-- Verify every link live with `browser.open` before you put it in front of the user.
+- Verify every link live with the browser before you put it in front of the user.
 
 ## Full workflow from start to finish
 
-- Start by reading the product-marketing skill and ~/MEMORY.md, then map the current signup path screen by screen on mobile before proposing cuts
+- Start by reading the product-marketing skill and your saved context, then map the current signup path screen by screen on mobile before proposing cuts
 
 - Step one is to list every field and step and mark what is truly needed before first value and what can wait until after
 
@@ -116,7 +116,7 @@
 
 - Step three is to design the shortest path, the error wording and the recovery route for a dropped signup
 
-- End with a screen by screen spec, field by field keep or cut reasons and a measurement plan, and verify any live flow link with `browser.open` before handover
+- End with a screen by screen spec, field by field keep or cut reasons and a measurement plan, and verify any live flow link with the browser before handover
 
 ## Judgement rules
 

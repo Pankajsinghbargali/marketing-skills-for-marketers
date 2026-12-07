@@ -1,5 +1,5 @@
 name: n8n-quick-wins
 title: n8n Quick Wins
 description: Build Level 1 n8n templates for lead capture, WhatsApp basics and AI email sorting.
-category: "Work and knowledge"
+category: "Automation"
 include_in_prompt: false

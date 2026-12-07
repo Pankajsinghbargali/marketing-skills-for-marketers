@@ -2,7 +2,7 @@
 
 ## Start with context
 
-- Read the product-marketing custom skill and the user's saved context in ~/MEMORY.md and ~/workspace files before you plan content.
+- Read the product-marketing custom skill and the user's saved context in your project notes and files in your project folder before you plan content.
 
 - Ask the user for the goal, the platform, the account type and the action the post must drive.
 
@@ -106,7 +106,7 @@
 
 - Change one variable at a time when reach or engagement falls, starting with the hook.
 
-- Verify every link live with `browser.open` before a post goes out.
+- Verify every link live with the browser before a post goes out.
 
 - Create posts as drafts for approval and never publish without the user's explicit go ahead.
 
@@ -114,7 +114,7 @@
 
 ## Full workflow from start to finish
 
-- Start by reading the product-marketing skill and ~/MEMORY.md, then check what the audience already responds to on the live profiles before planning new posts
+- Start by reading the product-marketing skill and your saved context, then check what the audience already responds to on the live profiles before planning new posts
 
 - Step one is to set pillars tied to buyer questions, proof and local relevance rather than to content volume
 
@@ -122,7 +122,7 @@
 
 - Step three is to match format to platform, with carousels for education, short video for discovery and WhatsApp as the enquiry route
 
-- End with a dated content set, posting schedule and enquiry tracking method, and verify every referenced link with `browser.open` before handover
+- End with a dated content set, posting schedule and enquiry tracking method, and verify every referenced link with the browser before handover
 
 ## Judgement rules
 

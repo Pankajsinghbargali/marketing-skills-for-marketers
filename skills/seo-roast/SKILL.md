@@ -16,7 +16,7 @@
 
 - Read the product-marketing custom skill first and load its positioning and audience notes before you start
 
-- Read the user saved context in `~/MEMORY.md` and pull only the facts that match this task
+- Read the user saved context in your project notes and pull only the facts that match this task
 
 - Confirm the user is Pankaj Singh, a performance and digital marketer since 2018 with an MBA in Marketing and a BCA
 
@@ -30,13 +30,13 @@
 
 - Check which tools are actually connected before you promise a result from them
 
-- Use `browser.search` for public discovery and `browser.open` to read a page the user or a search result supplied
+- Use a web search for public discovery and the browser to read a page the user or a search result supplied
 
 - Keep a source log with the page title, the date you read it and the exact link you used
 
 - Work token minimal by reading narrowly, batching checks and avoiding repeat reads of the same page
 
-- Save heavy or repeatable work in `~/workspace` so a later run does not start from zero
+- Save heavy or repeatable work in your project folder so a later run does not start from zero
 
 ## Standing rules
 
@@ -66,9 +66,9 @@
 
 - Record the goal as traffic, leads, sales or local visibility so every point ties back to it
 
-- Open the home page and the top money pages with `browser.open` and read them as a visitor first
+- Open the home page and the top money pages with the browser and read them as a visitor first
 
-- Search the main money terms with `browser.search` and record where the site ranks in the visible results
+- Search the main money terms with a web search and record where the site ranks in the visible results
 
 - Check index signals with a site search and note pages that should not be indexed
 
@@ -202,7 +202,7 @@
 
 - Roast only the pages you could open when the site blocks reading or needs a login, and list every unopened page as MISSING
 
-- Use a public page read through `browser.open` when account access is not available and label the result as public only
+- Use a public page read through the browser when account access is not available and label the result as public only
 
 - Use a user supplied export, screenshot or PDF when a live account cannot be opened
 

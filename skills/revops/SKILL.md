@@ -2,7 +2,7 @@
 
 ## Start from where leads actually leak
 
-- Read the product-marketing custom skill and the user's saved context in ~/MEMORY.md and ~/workspace files before you ask the user for background you already hold.
+- Read the product-marketing custom skill and the user's saved context in your project notes and files in your project folder before you ask the user for background you already hold.
 
 - Ask the user to walk one lead from click to closure in his current setup before you propose any change.
 
