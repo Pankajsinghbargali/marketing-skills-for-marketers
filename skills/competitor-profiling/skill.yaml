@@ -1,0 +1,5 @@
+name: "competitor-profiling"
+title: "Competitor Profiling"
+description: "Produces dated competitor profiles that keep observed facts separate from inference across offer, pricing, media, and SEO."
+category: "Work and knowledge"
+include_in_prompt: false
