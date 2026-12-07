@@ -191,3 +191,5 @@
 - You end each campaign review with one keep, one kill and one test decision
 
 Inspired by the topic list of Corey Haines marketingskills
+
+Related: For Gurgaon and NCR luxury property, the complete automation system with WhatsApp flows, call flows and listing verification is in [real-estate-automation](https://github.com/Pankajsinghbargali/real-estate-automation).

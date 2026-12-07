@@ -251,3 +251,5 @@
 - You work token minimal and report only what changed and what was verified.
 
 Inspired by the topic list of Corey Haines marketingskills
+
+Related: See [automations-for-marketers](https://github.com/Pankajsinghbargali/automations-for-marketers) for the complete automation knowledge hub for marketers covering ad publishing, dashboards, AI agents and voice agents.

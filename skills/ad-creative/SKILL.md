@@ -199,3 +199,5 @@
 - Run sales-enablement after this skill when a winning angle should become pitch material.
 
 Inspired by the topic list of Corey Haines marketingskills
+
+Related: See [social-media-automation](https://github.com/Pankajsinghbargali/social-media-automation) for social media automation that brings organic and paid together with playbooks, tools and n8n workflows.

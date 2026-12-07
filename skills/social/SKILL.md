@@ -171,3 +171,5 @@
 - Run ads after organic winners emerge so paid spend amplifies proven angles
 
 Inspired by the topic list of Corey Haines marketingskills
+
+Related: See [social-media-automation](https://github.com/Pankajsinghbargali/social-media-automation) for social media automation playbooks, tools and n8n workflows for Instagram, LinkedIn, Facebook, YouTube and X.

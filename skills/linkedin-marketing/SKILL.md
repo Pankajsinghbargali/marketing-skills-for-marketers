@@ -165,3 +165,5 @@
 - End with the weekly engagement routine and the meeting metric you will judge first.
 
 Inspired by the topic list of Corey Haines marketingskills
+
+Related: See [social-media-automation](https://github.com/Pankajsinghbargali/social-media-automation) for social media automation playbooks, tools and n8n workflows for Instagram, LinkedIn, Facebook, YouTube and X.

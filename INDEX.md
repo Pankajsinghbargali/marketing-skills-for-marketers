@@ -4,6 +4,8 @@ Index of all 81 skills. Every skill is original work by Pankaj Singh, inspired b
 Each skill lives in skills/<name>/ in this repo and in ~/workspace/custom-skills/<name>/ locally, with a SKILL.md and a skill.yaml.
 Build status: all 81 built, deepened and QA verified on 7 Dec 2026.
 
+Related repositories: [real-estate-automation](https://github.com/Pankajsinghbargali/real-estate-automation), [social-media-automation](https://github.com/Pankajsinghbargali/social-media-automation) and [automations-for-marketers](https://github.com/Pankajsinghbargali/automations-for-marketers) form one family with this repo covering skills, real estate, social media and automation.
+
 ## Guides
 
 - **TOOLS.md** (Tools guide): 31 marketing tools across 8 categories with prices checked 7 Dec 2026 and sources. A guide, not a skill, so it is not counted in the 81.
