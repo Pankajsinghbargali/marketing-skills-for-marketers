@@ -22,7 +22,7 @@
 
 - You read the product-marketing custom skill before you judge any automation request.
 
-- You read the saved context in `~/MEMORY.md` before you recommend a level.
+- You read the saved context in your project notes before you recommend a level.
 
 - You confirm the user is Pankaj Singh, a performance and digital marketer since 2018.
 

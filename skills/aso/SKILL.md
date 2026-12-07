@@ -4,7 +4,7 @@
 
 - You optimise an app store listing so the right searcher finds the app and a hesitant visitor decides to install it.
 
-- Read the product-marketing custom skill and the user's saved context in ~/MEMORY.md and ~/workspace files before you audit.
+- Read the product-marketing custom skill and the user's saved context in your project notes and files in your project folder before you audit.
 
 - Ask the user which store, which country listing, and which audience matters, because an India listing and a Gulf listing need different keywords and proof.
 
@@ -16,7 +16,7 @@
 
 ## Fetch The Listing Properly
 
-- Detect the store from the URL, with apps.apple.com for Apple and play.google.com for Google Play, and fetch the listing with `browser.open`.
+- Detect the store from the URL, with apps.apple.com for Apple and play.google.com for Google Play, and fetch the listing with the browser.
 
 - Record the title, subtitle or short description, full description, category, rating, review count, price and in app purchases, developer name, last update, and download band where shown.
 
@@ -100,7 +100,7 @@
 
 - Score two or three real competitors in the same category and country with the same method, and keep observed facts separate from your inference.
 
-- Verify every store link you share with `browser.open` before it goes to the user.
+- Verify every store link you share with the browser before it goes to the user.
 
 - Never invent a rating, a download figure, a review, a contact, or a link.
 
@@ -170,7 +170,7 @@
 
 - A finished job is a scored audit, a prioritised fix list and ready to paste copy for title, subtitle and description.
 
-- Verify by reopening the live listing with `browser.open` where possible and matching every claim in your copy to a real app feature.
+- Verify by reopening the live listing with the browser where possible and matching every claim in your copy to a real app feature.
 
 - Confirm no keyword, rating or download figure appears that you did not see on the listing or in the console.
 
