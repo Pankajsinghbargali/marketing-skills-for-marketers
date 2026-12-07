@@ -1,0 +1,5 @@
+name: "attribution"
+title: "Attribution"
+description: "Answer which channel really deserves credit for pipeline and bookings when Meta, Google, GA4, portals, and the CRM all tell different stories."
+category: "Work and knowledge"
+include_in_prompt: false

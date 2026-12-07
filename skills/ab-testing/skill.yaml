@@ -1,0 +1,5 @@
+name: "ab-testing"
+title: "A/B Testing"
+description: "Designs and reads experiments for ads, pages and flows with honest sample sizes and decisions based on qualified outcomes."
+category: "Work and knowledge"
+include_in_prompt: false
