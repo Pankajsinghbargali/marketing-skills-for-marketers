@@ -114,4 +114,62 @@
 
 - Work token minimal by researching a tight media list once and reusing it across pitches.
 
-Inspired by the topic list of Corey Haines marketingskills. This is original work, not a copy.
+## Full workflow from start to finish
+
+- Start by reading the product-marketing skill and ~/MEMORY.md, then confirm the story is genuinely newsworthy before listing any outlet
+
+- Step one is to shape three angles, namely data, founder or expert view and local relevance, each with proof ready to share
+
+- Step two is to build a short target list of journalists, podcasts and newsletters whose audience matches the buyer
+
+- Step three is to pitch tightly, follow up once with added value and prepare the press page with facts and assets
+
+- End with pitches sent or ready, a press page checklist and a coverage log template, and verify every outlet link with `browser.open` before handover
+
+## Judgement rules
+
+- Do not pitch a product announcement as news without a data, customer or market angle, because journalists delete self serving mail within seconds
+
+- Do not promise the user coverage outcomes, because earned media is never guaranteed and overselling breaks trust
+
+- Do not send the same pitch to competing outlets as an exclusive, because that contradiction ends relationships
+
+- Do not ignore regional and Hindi media for an NCR story, because local relevance often earns better placement than a national long shot
+
+## Pre delivery checklist
+
+- Confirm each pitch names why this audience and why now
+
+- Confirm proof, data and a quotable spokesperson line are ready before pitching
+
+- Confirm the press page has facts, founder bio, logos and contact route
+
+- Confirm follow up is limited and adds new information
+
+- Confirm no claim in the pitch exceeds what the business can prove
+
+## Worked examples
+
+- Example one is a Gurgaon property market data pitch built on real enquiry trends from campaigns, offered first to a regional business desk with a clear local angle
+
+- Example two is a B2B podcast pitch positioning the user experience in performance marketing, using the proven results as background credibility rather than as the story itself
+
+## Edge cases and missing data
+
+- Label data for a data pitch as MISSING when the client will not share numbers and pivot to an expert view angle instead
+
+- Label journalist contact as MISSING when no public address exists and route through a public desk or form rather than guessing an email
+
+- When a story is time sensitive and approval is slow, state the closing window plainly and pitch only after approval lands
+
+- When a crisis question arrives, pause promotional pitching and prepare a factual holding line for user approval first
+
+## Related skills
+
+- Run product-marketing before this skill so the story matches positioning
+
+- Run content-strategy to turn earned coverage into owned assets
+
+- Run link-building after coverage so mentions become linked authority where appropriate
+
+Inspired by the topic list of Corey Haines marketingskills

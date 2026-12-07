@@ -96,4 +96,102 @@
 
 - When several rivals are profiled together, close with one comparison view built only from fields every profile shares, and leave gaps blank rather than filling them from memory.
 
-Inspired by the topic list of Corey Haines marketingskills. This is original work, not a copy
+## Workflow
+
+- Run the work in the order below and finish one stage before you start the next one.
+
+- Follow the section titled Keep Three Layers Separate and complete its actions in full.
+
+- Follow the section titled Save The Raw Material First and complete its actions in full.
+
+- Follow the section titled Walk Their Funnel Like A Buyer and complete its actions in full.
+
+- Follow the section titled Profile Their Media Properly and complete its actions in full.
+
+- Follow the section titled Read Their Local And Social Footprint and complete its actions in full.
+
+- Follow the section titled Synthesise Into A Usable Profile and complete its actions in full.
+
+- Follow the section titled Depth And Refresh and complete its actions in full.
+
+- Apply the judgement rules only after every stage above is done, then close with the checklist.
+
+## Judgement Rules
+
+- Profile a rival only when a decision depends on it, such as a pitch, a price move or a campaign plan, and skip profiling for curiosity alone.
+
+- Do not call a rival weak on a channel where you only looked once, because one quiet week in festive season proves nothing.
+
+- Treat a hiring post as a signal of intent and never as proof of a launched capability.
+
+- Escalate to Pankaj when the evidence points to a price war, because matching a rival price is a business call and not a profiling finding.
+
+## Worked Examples
+
+- Worked example one is a Rewari interior rival profiled before a First Brick Interior pitch, covering portfolio depth, locality pages, review volume and lead route.
+
+- In that example you walk their enquiry path like a buyer, note the WhatsApp response promise on their page, and mark the actual response time as MISSING if you did not test it.
+
+- The profile ends with two moves Pankaj can make this month and one move to avoid copying.
+
+- Worked example two is a Gurgaon real estate rival whose Meta ads run longer than their landing pages stay live, which tells you creative is funded while page upkeep is not.
+
+- In that example you separate what their ad library shows from what their site proves, and you date every screenshot or save.
+
+## Edge Cases And Missing Data
+
+- When a rival site is down or moved, use their Google Business Profile, listings and ad library as the alternate route and mark the site fields MISSING.
+
+- When a rival runs ads under a parent brand name, profile both names and state which one buyers actually search.
+
+- When pricing is only given on a call, write price on request and never fill the gap with a portal estimate.
+
+- When social accounts look bought or dormant, report follower quality signals you observed and avoid a fraud claim you cannot prove.
+
+- When Pankaj gives only a brand name with no market, confirm the city and segment before you spend research time.
+
+## What Finished Looks Like And How To Verify It
+
+- A finished job is one dated profile with three layers kept apart, namely observed facts, buyer reports and your inference.
+
+- Verify by reopening the three most load bearing links with `browser.open` and checking they still support the sentences built on them.
+
+- Confirm every inference is labelled as inference and every gap is labelled MISSING.
+
+- Hand over with a refresh date and the two signals that would change the profile fastest.
+
+## Pre Delivery Checklist
+
+- Check that the rival, city and segment were confirmed at the start.
+
+- Check that each fact carries a source and a date.
+
+- Check that facts, reports and inference never share one bullet as if equal.
+
+- Check that media, local and social footprints were all looked at or marked MISSING.
+
+- Check that the profile ends in decisions Pankaj can act on.
+
+- Check that no contact detail appears unless it was publicly printed.
+
+## Related Skills
+
+- Run product-marketing first so the profile is judged against the right offer and buyer.
+
+- Run customer-research before this skill when you need the questions buyers ask about rivals.
+
+- Run competitors after this skill when the profile will become a public comparison page.
+
+- Run reverse-engineer-marketing after this skill when the next step is rebuilding how the rival generates demand.
+
+## India Market Specifics
+
+- In India a rival local footprint often lives on JustDial, IndiaMART and Google reviews more than on their own site, so weight those sources properly.
+
+- Festive campaigns can make a quiet rival look dominant for three weeks, so profile across a normal month as well as a festive one.
+
+- Broker and channel partner networks move real estate demand in NCR, so look for partner facing signals and not only buyer facing ads.
+
+- Many Indian rivals sell on WhatsApp first and website second, so judge their chat route as part of the core offer.
+
+Inspired by the topic list of Corey Haines marketingskills

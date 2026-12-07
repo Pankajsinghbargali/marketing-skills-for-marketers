@@ -108,4 +108,80 @@
 
 - Work token minimal by locking the script and shot list before any generation.
 
-Inspired by the topic list of Corey Haines marketingskills. This is original work, not a copy.
+## Full workflow from start to finish
+
+- Start by reading the product-marketing skill and ~/MEMORY.md, then define the one action the video must drive and where it will be watched
+
+- Step one is to write and approve the script before any generation or shoot, with the hook in the first three seconds
+
+- Step two is to choose the route, namely real footage, screen capture, presenter or generated clips, based on trust and speed needed
+
+- Step three is to edit for mobile with captions, clear audio and a visible next step, then check the full watch once
+
+- End with the final video file, captions, thumbnail brief and posting copy, and verify the file plays with real motion before handover
+
+## Judgement rules
+
+- Do not deliver a slideshow of still images as a video, because the user has rejected that substitution and motion must be verified
+
+- Do not generate a presenter or avatar for a real person without a realism check on a small test first, because face errors destroy trust at scale
+
+- Do not bury the offer until the end of a short video, because most mobile viewers leave before a late reveal
+
+- Do not use loud discount style editing for luxury property or premium B2B, because tone is part of positioning
+
+## Pre delivery checklist
+
+- Confirm the hook lands in the first three seconds
+
+- Confirm captions are accurate and readable on a phone
+
+- Confirm motion is real and no clip is a frozen frame
+
+- Confirm audio is clear and music does not cover speech
+
+- Confirm the end action routes to WhatsApp, a call or a tracked page
+
+## Worked examples
+
+- Example one is a Gurgaon project walkthrough cut for Reels, opening with the location and space hook, then proof and a WhatsApp brochure action
+
+- Example two is a B2B explainer where a screen led script explains lead quality diagnosis in sixty seconds, built to support the same promise used in ads
+
+## Edge cases and missing data
+
+- Label source footage as MISSING when clips are not provided and do not invent property or product footage
+
+- Label script approval as MISSING when the user has not seen the script and hold generation until approval arrives
+
+- When a generation route fails or stalls at sign in, switch to one working route at a time and report the blocked route plainly
+
+- When captions cannot be generated automatically, write them manually from the script and note the extra check
+
+## Related skills
+
+- Run product-marketing and copywriting before this skill so the script sells the right promise
+
+- Run social after this skill for posting copy and scheduling
+
+- Run image for thumbnails and run ads when a proven video becomes paid creative
+
+## India market specifics and lead quality
+
+- Caption every video by default, because most Indian mobile viewing starts muted in public and shared spaces
+
+- Make a vertical cut first for Reels and Shorts, because discovery for the user clients happens there before YouTube long form
+
+- Keep the first frame readable as a thumbnail, because the same frame does both jobs in feeds
+
+- For property video, show real light and real sound at least once, because over polished footage raises suspicion on site visits
+
+- Produce a Hindi or Hinglish voice variant for mass NCR audiences and test it as a separate asset
+
+- Keep file sizes sensible for mobile data, because a heavy upload that buffers loses the viewer before the hook lands
+
+- End every video with one spoken and written action, because viewers who liked the content still need the next step stated
+
+- Save project files and scripts in the workspace, because a winning video will need a refreshed version next season
+
+Inspired by the topic list of Corey Haines marketingskills

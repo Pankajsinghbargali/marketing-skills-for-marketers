@@ -100,4 +100,80 @@
 
 - Verify every link live with `browser.open` before you put it in front of the user.
 
-Inspired by the topic list of Corey Haines marketingskills.
+## Full workflow from start to finish
+
+- Start by reading the product-marketing skill and ~/MEMORY.md, then check what the page already asks the visitor to do before adding any interruption
+
+- Step one is to choose the one job for the popup, such as a brochure download, a price list on WhatsApp or a festive offer with a real end date
+
+- Step two is to set trigger, frequency and suppression rules so a converted or annoyed visitor never sees it again in the same session
+
+- Step three is to write the copy, the close behaviour and the mobile layout and check it against page speed
+
+- End with the popup copy, trigger and suppression spec and a success threshold, and verify the live page with `browser.open` before handover
+
+## Judgement rules
+
+- Do not show an entry popup on paid landing traffic, because interrupting a visitor who just clicked a specific ad promise wastes the click cost
+
+- Do not use a popup when the same offer can sit inline on the page, because inline earns trust without the annoyance cost
+
+- Do not run a festive popup after the festival date has passed, because stale urgency damages credibility in the Indian market
+
+- Do not measure a popup on captures alone, because leads that sales cannot reach are a cost rather than a win
+
+## Pre delivery checklist
+
+- Confirm the popup has one job and one action
+
+- Confirm exit and close controls work on a small mobile screen
+
+- Confirm suppression after conversion and after dismissal is specified
+
+- Confirm the offer inside the popup is real, dated and honoured
+
+- Confirm page load and the main page action are not blocked or delayed
+
+## Worked examples
+
+- Example one is a Gurgaon project page using an exit intent brochure popup only for organic visitors, while paid traffic sees the same brochure offer inline below the price section
+
+- Example two is a travel site using a scroll triggered WhatsApp popup for a holiday package, suppressed for anyone who already started a chat, so repeat visitors are not chased
+
+## Edge cases and missing data
+
+- Label popup conversion baseline as MISSING when no prior data exists and set a review date rather than a promised lift
+
+- Label lead quality from the popup as MISSING until sales feedback arrives and do not scale the trigger before then
+
+- When the site platform cannot support suppression rules, recommend a simple banner instead and say why
+
+- When no real offer exists to put inside, recommend no popup and improve the inline offer through the offers skill
+
+## Related skills
+
+- Run product-marketing and offers before this skill so the popup carries a real offer
+
+- Run cro before adding a popup to a page that already leaks enquiries
+
+- Run ab-testing after this skill when traffic can support a clean popup against no popup comparison
+
+## India market specifics and lead quality
+
+- Limit festive popups to the real festival window and remove them the morning after, because leftover offers look careless
+
+- For Hindi first traffic, test a Hinglish headline as the primary variant rather than a small translated footnote
+
+- Never place a popup over a payment, OTP or form step, because interruption at a trust moment causes abandonment
+
+- Coordinate popup timing with any WhatsApp chat widget, because two floating prompts at once reads as desperation
+
+- Use a banner instead of a modal on slow mobile pages, because a banner informs without blocking the content the ad promised
+
+- Track captures by source and campaign, because a popup that works for organic readers may annoy high intent Google visitors
+
+- Give returning visitors a different and quieter treatment than first time visitors, because repetition is the main complaint
+
+- Set a monthly capture to qualified lead review with sales, because popup value is decided in the CRM and not on the page
+
+Inspired by the topic list of Corey Haines marketingskills

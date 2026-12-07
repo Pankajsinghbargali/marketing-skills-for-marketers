@@ -104,4 +104,90 @@
 
 - Work token minimal: batch checks, read narrowly, avoid repeat reads, and keep the final reply short.
 
-Inspired by the topic list of Corey Haines marketingskills. This is original work, not a copy.
+## Workflow
+
+- Run the work in the order below and finish one stage before you start the next one.
+
+- Follow the section titled Start from the kind of churn in front of you and complete its actions in full.
+
+- Follow the section titled Read the early warning signs a marketer can actually see and complete its actions in full.
+
+- Follow the section titled Fix the value proof before you fix the offer and complete its actions in full.
+
+- Follow the section titled Handle the save conversation and complete its actions in full.
+
+- Follow the section titled Stop payment and process churn and complete its actions in full.
+
+- Follow the section titled Build the monthly retention rhythm and complete its actions in full.
+
+- Apply the judgement rules only after every stage above is done, then close with the checklist.
+
+## Judgement Rules
+
+- Separate a client who is unhappy from a client whose business shrank, because the save for each is different and a discount fixes neither by itself.
+
+- Do not offer a price cut before you have proven value in the client own numbers, because a cut offered early becomes the new price forever.
+
+- Act on warning signs within days and not at renewal, because by renewal week the decision is usually already made.
+
+- Refuse to save a client by promising work outside the agreed scope, because that save becomes next quarter churn reason.
+
+## Worked Examples
+
+- Worked example one is a real estate client whose leads held up while site visits fell, so the save conversation leads with the follow up gap found in the CRM rather than with a fee discussion.
+
+- In that example a thirty day plan fixes response time, reports cost per site visit weekly and sets one review date with the owner.
+
+- The client stays because the pipeline proof becomes visible again, in the style of the Rs 15 Cr+ pipeline reporting Pankaj already uses as an example of his standard.
+
+- Worked example two is a subscription style service losing users at the second payment, where the fix is onboarding help and a payment retry flow rather than a retention discount.
+
+- In that example failed payment recovery is tracked separately from true cancellations so the real churn rate stays honest.
+
+## Edge Cases And Missing Data
+
+- When usage or results data is missing, mark the health read as MISSING and build the save on a direct conversation instead of a score.
+
+- When the client contact changes mid save, restart the value proof with the new contact and do not assume the old relationship transfers.
+
+- When a client churns for a genuine budget shutdown, close cleanly, keep the door open and log the reason without argument.
+
+- When payment failure is the cause, use the payment provider retry and a polite WhatsApp reminder before treating it as a cancellation.
+
+- When Pankaj is the only person who can hold the save call, prepare the one page proof sheet in advance so the call stays short.
+
+## What Finished Looks Like And How To Verify It
+
+- A finished job is a warning sign list for this account, a save script outline, a thirty day plan and a monthly retention rhythm.
+
+- Verify by checking every value claim in the save material against the client actual reports.
+
+- Confirm churn reasons are logged in the CRM in the client own words where possible.
+
+- Hand over with the next check date and the signal that would reopen the save.
+
+## Pre Delivery Checklist
+
+- Check that the churn type was named before any offer was designed.
+
+- Check that value proof uses the client numbers and not general claims.
+
+- Check that any discount has an end date and a condition.
+
+- Check that payment churn and voluntary churn are counted apart.
+
+- Check that MISSING marks any health signal you could not see.
+
+- Check that the save owner and date are named.
+
+## Related Skills
+
+- Run product-marketing first for what value was actually promised at sale.
+
+- Run revops before this skill when warning signs live in CRM stages and response times.
+
+- Run analytics before this skill when usage or results data must be pulled cleanly.
+
+- Run referrals after a successful save, when a happy retained client is the right person to ask.
+
+Inspired by the topic list of Corey Haines marketingskills

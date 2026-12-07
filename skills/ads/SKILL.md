@@ -118,4 +118,90 @@
 
 - Add one next action with an owner and a date, and stop there instead of listing ten ideas.
 
-Inspired by the topic list of Corey Haines marketingskills. This is original work, not a copy.
+## Workflow
+
+- Run the work in the order below and finish one stage before you start the next one.
+
+- Follow the section titled Start With Lead Quality, Not Lead Count and complete its actions in full.
+
+- Follow the section titled Read an Account the Way Pankaj Does and complete its actions in full.
+
+- Follow the section titled Meta Ads in Practice and complete its actions in full.
+
+- Follow the section titled Google Ads in Practice and complete its actions in full.
+
+- Follow the section titled Money Calls and complete its actions in full.
+
+- Follow the section titled Close Every Review the Same Way and complete its actions in full.
+
+- Apply the judgement rules only after every stage above is done, then close with the checklist.
+
+## Judgement Rules
+
+- Do not scale a campaign on CPL alone when site visit or qualified call data exists, because cheap junk leads are the most common false win in Indian real estate.
+
+- Do not change targeting, budget and creative in the same week, because you will never know which change moved the result.
+
+- Kill a campaign only on a full window of data and a stated threshold, and never on one bad day or one festival distorted weekend.
+
+- Do not launch Performance Max or Advantage style automation until the conversion signal is clean, because automation amplifies whatever signal it is fed.
+
+## Worked Examples
+
+- Worked example one is a Gurgaon luxury project where CPL looked healthy but site visits stalled, so budget moved from a broad lead form set to a WhatsApp click set with qualifying questions.
+
+- In that example the read used the last 30 days against the previous 30 days, ignored the last two days for conversions, and judged success on cost per site visit.
+
+- The proven numbers stay as context only, such as 500+ leads per month and -35% CPL, and are never presented as this campaign result.
+
+- Worked example two is a travel campaign before Diwali where demand and auction prices rose together, so the plan raised budgets early with festive creative and warned the client that the spike was seasonal.
+
+- In that example brand search stayed in its own campaign so festive prospecting was never flattered by brand clicks.
+
+## Edge Cases And Missing Data
+
+- When the CRM has no lead quality data, judge on the deepest rung you can see, mark quality as MISSING and make CRM feedback the first next action.
+
+- When account access is unavailable, work from exported reports supplied by Pankaj and state the export date and window on every figure.
+
+- When tracking breaks mid flight, pause judgement rather than spend, and route the fix through conversion-tracking before any budget call.
+
+- When the client will not share ticket size or margin, give the CPL and site visit maths and mark the profit call as MISSING.
+
+- When a campaign must pause for a client cash flow reason, record it as a business pause and not a performance kill.
+
+## What Finished Looks Like And How To Verify It
+
+- A finished review ends with Facts, Hypotheses and Missing Data in separate sections, plus one next action with an owner and a date.
+
+- Verify by rechecking the spend and conversion totals against the platform export before you write the summary.
+
+- Confirm every figure names its date window and every unavailable input is marked MISSING.
+
+- Confirm no proven number from Pankaj history is presented as a current campaign result.
+
+## Pre Delivery Checklist
+
+- Check that lead quality was defined before any campaign was judged.
+
+- Check that prospecting, retargeting and brand search were read separately.
+
+- Check that date windows are named on every comparison.
+
+- Check that the landing page and WhatsApp response time were checked before targeting was blamed.
+
+- Check that each campaign got a kill, hold or scale call with a one line reason.
+
+- Check that Facts, Hypotheses and Missing Data are separate at the end.
+
+## Related Skills
+
+- Run product-marketing first for the offer, audience and proof, and run customer-research before it when buyer language is weak.
+
+- Run conversion-tracking before this skill whenever conversion counts look wrong or duplicated.
+
+- Run ad-creative alongside this skill when fatigue or weak hooks are the diagnosed problem.
+
+- Run attribution and analytics after this skill when channel credit or dashboard reporting is the next question.
+
+Inspired by the topic list of Corey Haines marketingskills

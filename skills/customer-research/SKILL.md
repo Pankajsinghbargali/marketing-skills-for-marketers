@@ -102,4 +102,90 @@
 
 - Work token minimal: batch checks, read narrowly, avoid repeat reads, and keep the final reply short.
 
-Inspired by the topic list of Corey Haines marketingskills. This is original work, not a copy.
+## Workflow
+
+- Run the work in the order below and finish one stage before you start the next one.
+
+- Follow the section titled Begin with the decision the research must change and complete its actions in full.
+
+- Follow the section titled Mine the conversations the user already has and complete its actions in full.
+
+- Follow the section titled Extract in a fixed order so nothing is missed and complete its actions in full.
+
+- Follow the section titled Interview and survey without leading the witness and complete its actions in full.
+
+- Follow the section titled Judge how much to trust a finding and complete its actions in full.
+
+- Follow the section titled Turn findings into marketing assets and complete its actions in full.
+
+- Apply the judgement rules only after every stage above is done, then close with the checklist.
+
+## Judgement Rules
+
+- Trust what buyers did and paid for over what they say they might do, and weight a finding by how many real conversations support it.
+
+- Do not build a campaign on one loud quote, because a single angry or delighted voice is a story and not a segment.
+
+- Ask about the last real purchase or enquiry, and refuse hypothetical questions that invite polite fiction.
+
+- Stop collecting when the same themes repeat across sources, and spend the remaining effort on turning findings into assets.
+
+## Worked Examples
+
+- Worked example one is a mining pass over WhatsApp chats and call notes for a Gurgaon project, producing a quote bank on total cost fear, possession trust and family approval.
+
+- In that example findings are extracted in a fixed order, namely trigger, options considered, fears, deciding factor and exact words used.
+
+- The output changes two ad hooks and one landing page section, which is named in the synthesis.
+
+- Worked example two is a travel buyer study from reviews and post trip messages, where change flexibility and support during disruption outrank price for repeat buyers.
+
+- In that example a survey is kept to five questions and sent after a completed trip, when memory is fresh and goodwill is high.
+
+## Edge Cases And Missing Data
+
+- When Pankaj has few conversations to mine, say the base is thin, mark confidence low and propose the smallest interview round that would fix it.
+
+- When chats contain personal details, strip names and numbers from the quote bank and keep only the words that matter.
+
+- When sources disagree, such as reviews praising what calls criticise, report both and name which source you trust for which decision.
+
+- When a client will not share call recordings, work from sales team notes and mark direct buyer language as MISSING where notes paraphrase.
+
+- When research is needed in Hindi or Hinglish, keep the original phrase beside the English rendering so nuance is not lost.
+
+## What Finished Looks Like And How To Verify It
+
+- A finished job is a synthesis with themes ranked by evidence, a quote bank with sources, and a list of marketing changes each finding should cause.
+
+- Verify by tracing every headline finding back to at least two pieces of raw material or labelling it single source.
+
+- Confirm no quote is edited into saying something the buyer did not say.
+
+- Hand over with the three findings Pankaj should act on first.
+
+## Pre Delivery Checklist
+
+- Check that the decision the research must change is stated at the top.
+
+- Check that each finding names its source type and strength.
+
+- Check that quotes are verbatim and anonymised.
+
+- Check that leading questions were removed from any survey or interview guide.
+
+- Check that findings end in named marketing changes.
+
+- Check that MISSING marks any buyer segment you could not hear from.
+
+## Related Skills
+
+- Run product-marketing first for the decision and the audience definition.
+
+- Run this skill before ad-creative, marketing-psychology and sales-enablement whenever buyer language will drive the work.
+
+- Run competitor-profiling alongside this skill when buyers compare rivals in their own words.
+
+- Run marketing-council after this skill when findings point in two directions and a decision must be forced.
+
+Inspired by the topic list of Corey Haines marketingskills

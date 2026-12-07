@@ -94,4 +94,100 @@
 
 - Work token minimal: batch checks, read narrowly, avoid repeat reads, and keep the final reply short.
 
-Inspired by the topic list of Corey Haines marketingskills. This is original work, not a copy.
+## Workflow
+
+- Run the work in the order below and finish one stage before you start the next one.
+
+- Follow the section titled Set the non negotiable contact rule first and complete its actions in full.
+
+- Follow the section titled Define the target in the user's markets and complete its actions in full.
+
+- Follow the section titled Find candidates from open sources and complete its actions in full.
+
+- Follow the section titled Verify and qualify each candidate and complete its actions in full.
+
+- Follow the section titled Prioritise by timing, not by size alone and complete its actions in full.
+
+- Follow the section titled Deliver a list the user can act on the same day and complete its actions in full.
+
+- Apply the judgement rules only after every stage above is done, then close with the checklist.
+
+## Judgement Rules
+
+- Include a contact only when the name, role and contact route were publicly printed, and never guess an email pattern or a phone number.
+
+- Do not build a long list when twenty well fitted names will be worked properly, because Pankaj outreach is personal and not spray.
+
+- Prioritise timing signals such as a launch, a hiring post or a funding note over company size alone.
+
+- Stop a list and tell Pankaj when the segment shows no public contacts, rather than filling it with scraped or invented details.
+
+## Worked Examples
+
+- Worked example one is a list of NCR real estate and allied businesses for marketing services, built from public websites and listings, each with the named contact and the page where it appeared.
+
+- In that example every entry carries a timing note, such as a new project launch in Gurgaon, and a one line reason Pankaj can open with.
+
+- Entries without a public contact route are kept in a separate watch list and never mixed into the outreach list.
+
+- Worked example two is a partner prospect list for a travel offer, drawn from public partner pages and event listings, verified again on the day of delivery.
+
+- In that example duplicates across sources are merged and the strongest public route is kept.
+
+## Edge Cases And Missing Data
+
+- When a company site hides all contacts behind a form, record the form as the route and mark the named contact as MISSING.
+
+- When a contact has left the company according to a newer public page, drop the entry and note the change rather than outreaching a stale name.
+
+- When LinkedIn is the only source, use only what the public profile shows and do not attempt to bypass any access limit.
+
+- When Pankaj needs the list in a sheet, deliver it in flow order with the outreach draft beside each name where a public email exists.
+
+- When verification fails for a batch, deliver the verified part on time and label the rest clearly instead of holding everything.
+
+## What Finished Looks Like And How To Verify It
+
+- A finished job is a clean list with name, company, role, city, public contact route, source link, timing note and a suggested opening line.
+
+- Verify by reopening every source link with `browser.open` on the delivery day.
+
+- Confirm no entry carries an invented or patterned contact detail.
+
+- Hand over with the top five to contact first and the reason for that order.
+
+## Pre Delivery Checklist
+
+- Check that every contact route was publicly printed and sourced.
+
+- Check that each entry has a timing or fit reason.
+
+- Check that duplicates are merged and stale names removed.
+
+- Check that watch list entries are separated from outreach ready entries.
+
+- Check that links were verified live on the delivery day.
+
+- Check that MISSING marks any field a source did not show.
+
+## Related Skills
+
+- Run product-marketing first for the offer and the ideal client profile.
+
+- Run competitor-profiling before this skill when prospects are rival clients or partners.
+
+- Run co-marketing after this skill when prospects are partners rather than buyers.
+
+- Run sales-enablement after this skill so outreach has a one pager ready to send.
+
+## India Market Specifics
+
+- In India the decision maker is often reachable through a public business number or a WhatsApp business account rather than a personal email, so record the route the business itself publishes.
+
+- Festive and financial year end periods change buying appetite in India, so timing notes should name those windows where they matter.
+
+- Family run and founder led businesses dominate many NCR segments, so the owner name often matters more than a job title.
+
+- Regional language comfort can decide whether outreach lands, so note where a Hindi or Hinglish opening is the respectful choice.
+
+Inspired by the topic list of Corey Haines marketingskills

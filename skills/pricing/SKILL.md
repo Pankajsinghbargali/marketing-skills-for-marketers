@@ -102,4 +102,80 @@
 
 - Verify every link live with `browser.open` before you put it in front of the user.
 
-Inspired by the topic list of Corey Haines marketingskills.
+## Full workflow from start to finish
+
+- Start by reading the product-marketing skill and ~/MEMORY.md, then gather current prices, close rates and the reasons buyers give for saying no
+
+- Step one is to work out the buyer maths, including total ticket, booking amount, EMI comfort and the cost of the alternative
+
+- Step two is to choose the meter and build tiers a buyer can self select between without a sales call
+
+- Step three is to plan how the price will be learned, through calls, tests or a staged increase, with dates and audiences logged
+
+- End with a pricing sheet, page copy requirements and an increase communication plan, and verify published prices with `browser.open` before handover
+
+## Judgement rules
+
+- Do not price from competitor screenshots alone, because rival prices without their inclusions and close rates mislead the whole exercise
+
+- Do not add a middle tier only to look complete, because a decoy that nobody should buy confuses Indian family decision making
+
+- Do not raise prices during a live festive campaign without notice, because buyers comparing notes on WhatsApp will spot the change
+
+- Do not hide registration, maintenance or service charges from the total, because the final surprise is where trust and deals die
+
+## Pre delivery checklist
+
+- Confirm each tier names who it suits and what changes between tiers
+
+- Confirm total cost including extras is visible or honestly ranged
+
+- Confirm payment routes and EMI wording match what finance can honour
+
+- Confirm any increase has notice, reason and a transition window for existing buyers
+
+- Confirm the pricing page shows prices as readable text
+
+## Worked examples
+
+- Example one is a travel package range rebuilt around per person cost, inclusions and EMI comfort, which reduced price shock on calls compared with a single headline discount
+
+- Example two is a B2B service retainer tiered by lead volume and reporting depth, where the middle tier carried the proven 500 plus leads per month example only as capacity context, not as a guarantee
+
+## Edge cases and missing data
+
+- Label close rate by price point as MISSING when CRM data is not shared and avoid recommending an increase on opinion alone
+
+- Label true delivery cost as MISSING when finance numbers are unavailable and present tiers as structure only
+
+- When rival prices cannot be verified live, mark them MISSING rather than repeating search snippets
+
+- When a price test lacks volume, learn from structured sales calls instead and log the weaker evidence honestly
+
+## Related skills
+
+- Run product-marketing and offers before this skill so price follows positioning and offer scope
+
+- Run paywalls after this skill when the price is shown at an upgrade moment
+
+- Run copywriting and cro after this skill to present the settled price on the page
+
+## India market specifics and lead quality
+
+- Test price sensitivity through sales call structure before a public change, because Indian B2B and property buyers reveal thresholds in negotiation
+
+- Show EMI and per month framing only where the maths is honest and the finance partner terms are confirmed
+
+- Keep a clear festival pricing policy, because buyers who paid full price before a sudden discount tell others quickly
+
+- For services, separate one time setup from recurring value in the price story, because mixing them makes comparison impossible
+
+- Check how the price reads in Hindi and in spoken form, because many deals are discussed aloud in families and small teams
+
+- Benchmark against the local alternative, such as an in house hire or a local agency, rather than against global software prices alone
+
+- Log every discount given and its reason, because uncontrolled discounting quietly becomes the real price list
+
+- Revisit pricing after any major cost or market shift and date the review, because old prices fossilise into positioning
+
+Inspired by the topic list of Corey Haines marketingskills

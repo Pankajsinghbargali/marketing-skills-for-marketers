@@ -110,4 +110,92 @@
 
 - Record ideas that were tried and failed, with the reason, so they are not proposed again as new.
 
-Inspired by the topic list of Corey Haines marketingskills. This is original work, not a copy.
+## Workflow
+
+- Run the work in the order below and finish one stage before you start the next one.
+
+- Follow the section titled Filter Before You Brainstorm and complete its actions in full.
+
+- Follow the section titled Ideas That Fill the Pipeline Now and complete its actions in full.
+
+- Follow the section titled Ideas That Build Local Authority and complete its actions in full.
+
+- Follow the section titled Ideas That Use Partners and complete its actions in full.
+
+- Follow the section titled Ideas That Cost Almost Nothing and complete its actions in full.
+
+- Follow the section titled Seasonal Ideas for India and complete its actions in full.
+
+- Follow the section titled Close the Session Properly and complete its actions in full.
+
+- Apply the judgement rules only after every stage above is done, then close with the checklist.
+
+## Judgement Rules
+
+- Pick ideas that fit the client budget, city and team size this month, and park clever ideas that need a team the client does not have.
+
+- Do not present more ideas than can be tested in the period, because a long list is a way of avoiding a decision.
+
+- Rank by expected qualified enquiries first and by novelty last, because Pankaj is hired for pipeline and not for applause.
+
+- Kill an idea at the review date if the agreed signal did not appear, and do not let it drift into a second month on hope.
+
+## Worked Examples
+
+- Worked example one is a Gurgaon real estate month built on three ideas only, namely a locality cost guide, a channel partner evening and a WhatsApp broadcast to past site visitors.
+
+- In that example each idea carries a first step this week, an owner and a signal such as site visits booked within thirty days.
+
+- A festive idea is timed to Navratri with creative ready two weeks early.
+
+- Worked example two is a B2B service with almost no budget, using partner webinars, a free calculator and review led local listings as the whole plan.
+
+- In that example the free tool idea is handed to the free-tools skill for scoring before anyone builds it.
+
+## Edge Cases And Missing Data
+
+- When Pankaj gives no budget, present each idea in a free, low spend and paid tier and mark the true cost of the free tier in time.
+
+- When the client has no content capacity, favour ideas that reuse sales material and site visit footage over ideas that need fresh shoots.
+
+- When an idea depends on a platform feature you cannot verify, check it with `browser.open` or mark it MISSING and choose a safer variant.
+
+- When two ideas chase the same audience in the same week, sequence them so the results can be read separately.
+
+- When a seasonal idea is proposed late, say plainly that the window is missed and move it to next year calendar rather than rushing it.
+
+## What Finished Looks Like And How To Verify It
+
+- A finished session delivers a short ranked list, each idea with a first step, an owner, a cost band and a test signal with a review date.
+
+- Verify by checking every idea against the client market, budget and team before you present it.
+
+- Confirm parked ideas are listed separately so they are not mistaken for the plan.
+
+- Hand over with the one idea to start this week named first.
+
+## Pre Delivery Checklist
+
+- Check that the list is short enough to actually run.
+
+- Check that each idea names its buyer and its city or segment.
+
+- Check that each idea has a measurable signal and a review date.
+
+- Check that seasonal ideas carry real dates for this year.
+
+- Check that no idea needs a contact or asset that does not exist.
+
+- Check that cost bands include Pankaj or client team time.
+
+## Related Skills
+
+- Run product-marketing first for the offer, market and budget reality.
+
+- Run customer-research and competitor-profiling before this skill when ideas need buyer or rival grounding.
+
+- Run free-tools, events or co-marketing after this skill for any idea that becomes one of those builds.
+
+- Run marketing-loops after this skill when a winning idea should become a recurring rhythm.
+
+Inspired by the topic list of Corey Haines marketingskills

@@ -114,4 +114,62 @@
 
 - Work token minimal by drafting once, revising once and avoiding repeat reads of the same source.
 
-Inspired by the topic list of Corey Haines marketingskills. This is original work, not a copy.
+## Full workflow from start to finish
+
+- Start by reading the product-marketing skill and ~/MEMORY.md, then collect the page job, traffic source and real buyer phrases before drafting
+
+- Step one is to diagnose the argument, namely promise, proof, objection handling and action, in outline form
+
+- Step two is to draft the headline and opening section first and check promise match with the ad or search intent that sends traffic
+
+- Step three is to write the full page, then read it aloud and cut any line that sounds like a brochure rather than a person
+
+- End with final copy, two headline variants and a proof source list, and verify every link and claim with `browser.open` before handover
+
+## Judgement rules
+
+- Do not write copy before the offer and audience are locked, because beautiful copy for the wrong promise still fails
+
+- Do not lead with brand story on a paid landing page, because a mobile visitor gives the first screen seconds to prove relevance
+
+- Do not use luxury adjectives as a substitute for specifics, because premium buyers trust named locations, sizes and dates over praise
+
+- Do not promise urgency, discounts or results that the business has not approved in writing
+
+## Pre delivery checklist
+
+- Confirm the headline states what is sold, where or for whom, and why it matters
+
+- Confirm every claim has a source or is removed
+
+- Confirm the main action appears early and repeats after proof and objections
+
+- Confirm price or price signal and next steps are not hidden
+
+- Confirm the copy reads cleanly on mobile in short paragraphs
+
+## Worked examples
+
+- Example one is a Gurgaon luxury landing page rewritten around possession clarity and family space, using buyer phrases from WhatsApp chats rather than builder brochure language
+
+- Example two is a B2B services page where the opening quantified the cost of poor lead quality, drawing on the -35% CPL example only where its context could be stated
+
+## Edge cases and missing data
+
+- Label buyer phrases as MISSING when no call or chat material exists and write plainly, then revise after real language arrives
+
+- Label proof as MISSING when a claim cannot be sourced and replace the claim with a process or clarity line
+
+- When word count or layout limits are unknown, deliver modular sections the designer can shorten without breaking the argument
+
+- When Hindi first audiences are involved, deliver the Hinglish variant as a full draft rather than a machine translated afterthought
+
+## Related skills
+
+- Run product-marketing and offers before this skill so copy sells a settled offer
+
+- Run copy-editing after drafting when the copy needs tightening rather than rewriting
+
+- Run cro and ab-testing after this skill to place and test the copy on the live page
+
+Inspired by the topic list of Corey Haines marketingskills

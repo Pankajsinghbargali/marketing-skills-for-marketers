@@ -100,4 +100,80 @@
 
 - Use his proven numbers only as examples and exactly as given, such as -35% CPL, +42% ROAS, Rs 15 Cr+ pipeline, -28% CAC, and 500+ leads per month.
 
-Inspired by the topic list of Corey Haines marketingskills. This is original work, not a copy
+## Full workflow from start to finish
+
+- Start by reading the product-marketing skill and ~/MEMORY.md, then validate one pattern manually with a few hand built pages before any scale decision
+
+- Step one is to choose a pattern with real search demand, clean data and a clear enquiry path, such as locality plus property type
+
+- Step two is to design the template like a landing page, with unique facts, local proof and a WhatsApp action per page
+
+- Step three is to set index control, quality gates and a staged rollout with sampling checks at each batch
+
+- End with a pattern spec, data requirements, rollout stages and kill criteria, and verify sample pages with `browser.open` before handover
+
+## Judgement rules
+
+- Do not scale a pattern whose first pages do not rank or enquire, because automation multiplies failure as efficiently as success
+
+- Do not publish pages that differ only by a city or locality name, because thin duplication risks the whole section and user trust
+
+- Do not launch hundreds of pages before indexation of the first batch is proven, because crawl and quality signals need evidence
+
+- Do not use scraped or unverified data for prices or availability, because wrong facts on many pages create legal and trust exposure
+
+## Pre delivery checklist
+
+- Confirm demand exists for the pattern from real query data
+
+- Confirm each page will carry unique and verified facts
+
+- Confirm the template has a clear enquiry action and local proof
+
+- Confirm index rules and duplicate handling are specified
+
+- Confirm rollout stages and kill criteria are written before build
+
+## Worked examples
+
+- Example one is a locality plus configuration pattern for Gurgaon and NCR property search, where each page carries real price range, connectivity and project proof rather than swapped names
+
+- Example two is a travel destination plus month pattern where seasonality data makes each page genuinely different and useful for holiday planning
+
+## Edge cases and missing data
+
+- Label search demand as MISSING when query data cannot be accessed and validate with a small manual batch first
+
+- Label data quality as MISSING for any field without a verified source and exclude that field from the template
+
+- When the site platform cannot control indexation per page, delay scale and publish only a curated subset
+
+- When early pages get no impressions after a fair window, pause rollout and audit intent fit before building more
+
+## Related skills
+
+- Run product-marketing and seo-audit before this skill so patterns serve real buyers on a healthy site
+
+- Run site-architecture to place the pattern inside the hierarchy cleanly
+
+- Run content-strategy for the supporting guides that give the pattern authority
+
+## India market specifics and lead quality
+
+- Validate the pattern in one city or category first, because Indian search behaviour differs sharply between metros and tier two markets
+
+- Include local proof per page, such as landmarks, connectivity or seasonal notes, because locality detail is what makes a template page real
+
+- Set a human review sample for every batch, with a named reviewer and a pass threshold before the next batch ships
+
+- Monitor index coverage weekly during rollout, because a sudden drop is cheaper to fix at one hundred pages than at ten thousand
+
+- Give each pattern page a distinct WhatsApp or enquiry prompt tied to its topic, because generic actions convert poorly at scale
+
+- Plan for data refresh cycles, because prices and availability pages that go stale become a trust and ranking liability
+
+- Keep a rollback plan for any batch, because removing a bad batch cleanly protects the healthy sections of the site
+
+- Compare pattern performance against hand built pages honestly, because the programme must beat the manual baseline to earn scale
+
+Inspired by the topic list of Corey Haines marketingskills

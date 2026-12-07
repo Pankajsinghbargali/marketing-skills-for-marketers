@@ -96,4 +96,102 @@
 
 - Keep the handover professional and minimalist, so a developer can ship it without a follow up call.
 
-Inspired by the topic list of Corey Haines marketingskills. This is original work, not a copy
+## Workflow
+
+- Run the work in the order below and finish one stage before you start the next one.
+
+- Follow the section titled The One Rule That Protects The Client and complete its actions in full.
+
+- Follow the section titled Choose Markup By Page Type In His World and complete its actions in full.
+
+- Follow the section titled Check Eligibility Before You Promise Anything and complete its actions in full.
+
+- Follow the section titled Write It Cleanly and complete its actions in full.
+
+- Follow the section titled Test Like A Skeptic and complete its actions in full.
+
+- Follow the section titled Common Failures Pankaj Finds and complete its actions in full.
+
+- Follow the section titled Hand It Over Properly and complete its actions in full.
+
+- Apply the judgement rules only after every stage above is done, then close with the checklist.
+
+## Judgement Rules
+
+- Add markup only for content a visitor can see on the page, and refuse any field the page does not show, however useful it looks for rankings.
+
+- Do not promise a rich result before you check eligibility, because Google shows most rich results only to pages that qualify by type and quality.
+
+- Prefer one clean graph over many overlapping scripts, because duplicate entities create conflicts that are hard to debug later.
+
+- Stop and fix the visible content first when the page and the markup disagree, because markup must follow the page and never lead it.
+
+## Worked Examples
+
+- Worked example one is a Gurgaon project page where you add property and offer style fields only for the configuration, price band and locality the page itself prints.
+
+- In that example a price the page shows as on request stays out of the markup, and the field is recorded as MISSING in your handover.
+
+- You validate the block, then check the live page after publish because a theme update can strip or duplicate a script.
+
+- Worked example two is a travel itinerary page where FAQ markup mirrors the exact questions and answers printed on the page, word for word in meaning.
+
+- In that example you drop a review block because the page shows no real named reviews, even though the client asked for stars in search results.
+
+## Edge Cases And Missing Data
+
+- When the CMS strips script tags, deliver the JSON-LD as a file with placement instructions and mark live status as MISSING until someone confirms it rendered.
+
+- When a page has no stable URL yet, draft the markup with the field left blank and never invent a URL to complete it.
+
+- When the same business has two names in market, use the name the page and the Google Business Profile share, and flag the mismatch to Pankaj.
+
+- When a validator reports warnings only, separate warnings from errors in your report so the client does not panic or ignore a real error.
+
+- When you have no access to the live site, validate the code block itself and state clearly that live rendering was not verified.
+
+## What Finished Looks Like And How To Verify It
+
+- A finished job is one validated JSON-LD block per page, a list of fields used, and a list of fields refused with the reason.
+
+- Verify by running the block through a validator and by matching every field back to visible page text line by line.
+
+- Confirm no rating, price, date or address appears in markup that the page does not show.
+
+- Hand over with the exact page URL and the date you validated it.
+
+## Pre Delivery Checklist
+
+- Check that every markup field exists in the visible page content.
+
+- Check that names, addresses and prices match the page character for character.
+
+- Check that the block validates with zero errors.
+
+- Check that eligibility for any rich result was checked and not promised.
+
+- Check that refused fields are listed with reasons.
+
+- Check that no dummy value such as a sample web address survives in the code.
+
+## Related Skills
+
+- Run product-marketing first for the correct business name, offer and audience wording.
+
+- Run competitors before this skill when a comparison page needs markup that matches its visible table.
+
+- Run analytics after this skill if the client wants rich result clicks tracked in `GA4`.
+
+- Run directory-submissions after this skill when the same name and address data must stay consistent across listings.
+
+## India Market Specifics
+
+- Indian local pages often carry the address in several formats across the site, listings and invoices, so pick the one format the business actually uses with customers and flag the rest.
+
+- Phone numbers must be written in the format the page shows to customers, with the country code handled consistently across the site and listings.
+
+- For property pages in India, never add markup that implies a RERA style registration or approval the page does not print.
+
+- Festive offer dates change often in Indian campaigns, so any dated markup must be rechecked when the offer window moves.
+
+Inspired by the topic list of Corey Haines marketingskills

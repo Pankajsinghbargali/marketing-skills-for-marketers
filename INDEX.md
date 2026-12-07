@@ -1,8 +1,12 @@
 # Marketing Skills for Marketers
 
-Index of all 53 skills. Every skill is original work by Pankaj Singh, inspired by the topic list of Corey Haines marketingskills.
+Index of all 81 skills. Every skill is original work by Pankaj Singh, inspired by the topic list of Corey Haines marketingskills.
 Each skill lives in skills/<name>/ in this repo and in ~/workspace/custom-skills/<name>/ locally, with a SKILL.md and a skill.yaml.
-Build status: all 53 built and verified on 7 Dec 2026.
+Build status: all 81 built, deepened and QA verified on 7 Dec 2026.
+
+## Guides
+
+- **TOOLS.md** (Tools guide): 31 marketing tools across 8 categories with prices checked 7 Dec 2026 and sources. A guide, not a skill, so it is not counted in the 81.
 
 ## Foundation
 
@@ -74,3 +78,46 @@ Build status: all 53 built and verified on 7 Dec 2026.
 - **content-strategy** (Content Strategy): Plan searchable and shareable content pillars, clusters and calendars that bring traffic, authority and leads. Source: topic list of Corey Haines marketingskills. Status: built.
 - **lead-magnets** (Lead Magnets): Plan lead magnets, gating and landing pages that capture qualified leads and feed a nurture sequence. Source: topic list of Corey Haines marketingskills. Status: built.
 - **public-relations** (Public Relations): Earn press, podcast and newsletter coverage with real story angles, tight pitches and a ready press page. Source: topic list of Corey Haines marketingskills. Status: built.
+
+## Channels in depth
+
+- **whatsapp-marketing** (WhatsApp Marketing): WhatsApp Business API, chatbots, catalogs, click to WhatsApp ads and broadcasts for lead generation and sales in India. Source: topic list of Corey Haines marketingskills. Status: built.
+- **youtube-marketing** (YouTube Marketing): YouTube titles and CTR, retention hooks, Shorts, channel growth and description SEO built around watch time and leads. Source: topic list of Corey Haines marketingskills. Status: built.
+- **linkedin-marketing** (LinkedIn Marketing): LinkedIn organic content, personal brand, Document Ads and account based B2B marketing for pipeline and meetings. Source: topic list of Corey Haines marketingskills. Status: built.
+- **instagram-marketing** (Instagram Marketing): Instagram Reels, carousels, hooks, hashtags and content plans for Kuraa and client brands that drive enquiries. Source: topic list of Corey Haines marketingskills. Status: built.
+- **podcast-marketing** (Podcast Marketing): Branded podcasts, guesting, podcast ads and podcast SEO for authority and pipeline. Source: topic list of Corey Haines marketingskills. Status: built.
+- **social-platforms-deep** (Social Platforms Deep): In depth playbooks for TikTok, Reddit, Quora and Pinterest with a clear section per platform. Source: topic list of Corey Haines marketingskills. Status: built.
+- **emerging-channels** (Emerging Channels): Voice search, visual search and social commerce across TikTok Shop, Instagram Shopping and YouTube Shopping. Source: topic list of Corey Haines marketingskills. Status: built.
+
+## Paid, tracking and reporting in depth
+
+- **marketplace-ads** (Marketplace Ads): Amazon, Flipkart, Blinkit and Zepto advertising and retail media planned around margin, listing quality and profitable sales. Source: topic list of Corey Haines marketingskills. Status: built.
+- **ai-campaign-types** (AI Campaign Types): Performance Max, Demand Gen, AI Max, Meta Advantage Plus, DV360, CTV and DOOH planned with current platform checks and human guardrails. Source: topic list of Corey Haines marketingskills. Status: built.
+- **affiliate-marketing** (Affiliate Marketing): Affiliate program setup, partner recruitment, commission design and fraud control for real sales and qualified leads. Source: topic list of Corey Haines marketingskills. Status: built.
+- **server-side-tracking** (Server Side Tracking): Meta Conversions API, server side GTM, event deduplication, Enhanced Conversions and offline conversions built for clean ad platform signals. Source: topic list of Corey Haines marketingskills. Status: built.
+- **marketing-reporting** (Marketing Reporting): Looker Studio templates and blended GA4 plus ads reporting with a clear client reporting rhythm. Source: topic list of Corey Haines marketingskills. Status: built.
+
+## Verticals and platforms
+
+- **real-estate-marketing** (Real Estate Marketing): Deep playbook for luxury real estate listing marketing, lead research and launch funnels in Gurgaon and NCR. Source: topic list of Corey Haines marketingskills. Status: built.
+- **ecommerce-operations** (Ecommerce Operations): Amazon listing SEO, product selection, review mining and DTC store operations. Source: topic list of Corey Haines marketingskills. Status: built.
+- **lifecycle-platforms** (Lifecycle Platforms): Deep guide to Klaviyo, HubSpot, Mailchimp and Zoho flows, segmentation and deliverability plus MoEngage and CleverTap awareness. Source: topic list of Corey Haines marketingskills. Status: built.
+- **gohighlevel-crm** (GoHighLevel CRM): Set up and improve GoHighLevel CRM, pipelines, automations and funnels that turn ad leads into booked calls and sales. Source: topic list of Corey Haines marketingskills. Status: built.
+- **google-business-profile** (Google Business Profile): Optimise Google Business Profiles, reviews and local pack visibility for real estate and local service clients in India. Source: topic list of Corey Haines marketingskills. Status: built.
+
+## Funnels, research and craft
+
+- **webinar-funnels** (Webinar Funnels): Full funnel from webinar registration to show up to sales plus workshop funnels. Source: topic list of Corey Haines marketingskills. Status: built.
+- **landing-page-teardown** (Landing Page Teardown): Tear down competitor landing pages and funnels into a structured research gallery the user can learn from. Source: topic list of Corey Haines marketingskills. Status: built.
+- **seo-roast** (SEO Roast): Deliver a blunt point wise SEO teardown of a site or page that names every problem, its impact and its fix in order. Source: topic list of Corey Haines marketingskills. Status: built.
+- **multi-agent-audit** (Multi Agent Audit): Run parallel subagents to audit one website across SEO, ads, copy and social at the same time and merge the findings into one report. Source: topic list of Corey Haines marketingskills. Status: built.
+- **prompt-engineering-marketers** (Prompt Engineering for Marketers): Build reusable prompt systems for ad copy, competitor scans and reporting based on the user own marketing workflows. Source: topic list of Corey Haines marketingskills. Status: built.
+- **brand-design-context** (Brand Design Context): Create and maintain the brand file with colours, type, logo and voice that every creative task reads before producing work. Source: topic list of Corey Haines marketingskills. Status: built.
+- **book-frameworks** (Book Frameworks for Marketing): Apply strategy lenses from Contagious, Blue Ocean Strategy and Crossing the Chasm to real marketing decisions for the user clients. Source: topic list of Corey Haines marketingskills. Status: built.
+
+## Automation
+
+- **automation-playbook** (Automation Playbook): Choose the right automation level, run the setup checklist and monitor failures. Source: topic list of Corey Haines marketingskills. Status: built.
+- **n8n-quick-wins** (n8n Quick Wins): Build Level 1 n8n templates for lead capture, WhatsApp basics and AI email sorting. Source: topic list of Corey Haines marketingskills. Status: built.
+- **n8n-marketing-workflows** (n8n Marketing Workflows): Build Level 2 n8n chains for lead routing, ad reporting, sequences, SEO and social. Source: topic list of Corey Haines marketingskills. Status: built.
+- **n8n-ai-agents** (n8n AI Agents): Run Level 3 n8n work with AI agents, safe debugging, self hosting and version control. Source: topic list of Corey Haines marketingskills. Status: built.

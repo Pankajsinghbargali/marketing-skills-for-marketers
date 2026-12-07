@@ -96,4 +96,80 @@
 
 - Flag trade offs plainly, such as flat structure for speed of access versus deeper folders for a large inventory.
 
-Inspired by the topic list of Corey Haines marketingskills. This is original work, not a copy
+## Full workflow from start to finish
+
+- Start by reading the product-marketing skill and ~/MEMORY.md, then map how the business sells and how buyers move from discovery to enquiry
+
+- Step one is to list money pages, support pages and the paths between them on mobile first
+
+- Step two is to build the hierarchy and URL rules, keeping important pages within a short click path from home and category levels
+
+- Step three is to plan internal linking as a sales route, guiding visitors from guides and locality pages toward enquiry pages
+
+- End with a hierarchy diagram in text, URL rules, navigation spec and migration notes, and verify current key URLs with `browser.open` before handover
+
+## Judgement rules
+
+- Do not mirror the company org chart in navigation, because buyers think in problems and locations rather than in departments
+
+- Do not create a page for every keyword variant, because bloated structure dilutes authority and confuses mobile navigation
+
+- Do not change URLs on a ranking site without a redirect map, because lost pages mean lost enquiries that no redesign repays
+
+- Do not bury the enquiry action deep in the structure for high ticket offers, because family decision makers revisit pages and need a fast route back
+
+## Pre delivery checklist
+
+- Confirm every money page sits within three clicks of the home page
+
+- Confirm navigation labels use buyer language, not internal jargon
+
+- Confirm URL rules are short, readable and consistent
+
+- Confirm internal links point from support content toward enquiry pages
+
+- Confirm redirects and migration risks are listed for any URL change
+
+## Worked examples
+
+- Example one is a Gurgaon real estate structure where locality hubs link to project pages and cost guides, so organic visitors reach an enquiry in two moves
+
+- Example two is a travel site rebuilt around destination, then package type, then itinerary pages, replacing a blog led structure that hid booking paths
+
+## Edge cases and missing data
+
+- Label current traffic by page as MISSING when analytics access is unavailable and protect any URL the user says brings enquiries
+
+- Label redirect capability as MISSING when the platform is unknown and flag migration as blocked until confirmed
+
+- When the existing sitemap cannot be fetched, rebuild the map from navigation and sampled pages and state the sample limit
+
+- When stakeholders demand extra sections, place them outside the main buyer path and note the trade off in the blueprint
+
+## Related skills
+
+- Run product-marketing before this skill so the hierarchy follows the offer
+
+- Run seo-audit before a rebuild and run programmatic-seo when templated sections join the structure
+
+- Run cro after this skill to optimise the pages the structure delivers traffic to
+
+## India market specifics and lead quality
+
+- Design navigation for a returning family decision maker, because high ticket pages are revisited and shared before enquiry
+
+- Place locality hubs prominently for NCR sites, because location is the first filter most buyers apply
+
+- Keep the contact and WhatsApp route in the persistent mobile header or footer, because architecture should shorten the path to a human
+
+- Group content by buyer journey stage in the structure, so guides feed comparisons and comparisons feed enquiry pages
+
+- Plan for Hindi language sections as first class paths where demand exists, not as hidden translated corners
+
+- Audit the architecture after any new product or project launch, because bolted on sections slowly break the original logic
+
+- Use breadcrumbs that reflect the real hierarchy, because they help both mobile users and search engines place a page
+
+- Document the architecture decisions and reasons, because future redesigns otherwise undo working structure unknowingly
+
+Inspired by the topic list of Corey Haines marketingskills

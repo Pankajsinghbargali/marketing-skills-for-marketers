@@ -96,4 +96,80 @@
 
 - Work token minimal by fixing the brief and size once, then generating one batch.
 
-Inspired by the topic list of Corey Haines marketingskills. This is original work, not a copy.
+## Full workflow from start to finish
+
+- Start by reading the product-marketing skill and ~/MEMORY.md, then confirm the image job, placement, size and whether a real photograph exists first
+
+- Step one is to choose the route, namely real photo, edited photo or generated image, and state why that route fits the trust level needed
+
+- Step two is to brief or prompt the image with subject, setting, light and the exact text if any, keeping luxury work calm and specific
+
+- Step three is to check the result for errors, realism and brand fit, then optimise size and format for web and mobile
+
+- End with final files at the required sizes, alt text and a source note for each image, and verify any preview link before handover
+
+## Judgement rules
+
+- Do not generate a fake property, product or person image when a real photo is required for trust, because Indian buyers spot renders and stock quickly
+
+- Do not add text heavy designs for mobile social use, because small screens punish clutter and the user prefers minimalist work
+
+- Do not upscale or heavily filter identity or document images, because detail must stay true to the original
+
+- Do not deliver an image you have not viewed, because hands, text and faces are where generated work fails first
+
+## Pre delivery checklist
+
+- Confirm each image matches its placement size and loads fast on mobile
+
+- Confirm generated text is spelled correctly and faces and hands look natural
+
+- Confirm real subjects are not altered in identity or key detail
+
+- Confirm alt text describes the image plainly for search and access
+
+- Confirm file names are clear and organised in the workspace
+
+## Worked examples
+
+- Example one is a Gurgaon luxury project social set built from real site photographs with light cleanup, reserving generated work for a mood background that shows no property claim
+
+- Example two is a travel package hero image chosen for a specific place and season, with the location named in alt text, rather than a generic beach visual
+
+## Edge cases and missing data
+
+- Label original photo as MISSING when only a low resolution copy exists and ask for the source file before editing
+
+- Label brand asset as MISSING when a logo or font is not provided and do not recreate a logo by guesswork
+
+- When the image tool is unavailable, deliver the full brief and prompt set and mark generation as MISSING
+
+- When rights to a found image are unclear, do not use it and source an owned or licensed alternative instead
+
+## Related skills
+
+- Run product-marketing before this skill so images serve the positioning
+
+- Run social and content-strategy to define where images will be used
+
+- Run cro after this skill when images sit on a conversion page and need testing
+
+## India market specifics and lead quality
+
+- Design social images for a bright phone screen outdoors, because contrast that works on a desktop fails in Indian daylight
+
+- Keep a consistent template family for recurring posts, because recognition in a fast feed matters more than novelty each time
+
+- For festive creatives, use specific and respectful cultural detail rather than generic decoration, because the audience notices carelessness
+
+- Check any people imagery for cultural and workplace appropriateness for the Indian market before publishing
+
+- Store source files alongside exports, because a price or date change should not require rebuilding the whole image
+
+- Use real locality photography for place based marketing where possible, because stock skylines undermine local trust
+
+- Compress exports with a quality floor for text, because WhatsApp forwarding degrades images further after you send them
+
+- Name files by campaign, format and date, because reused assets get lost without a naming habit
+
+Inspired by the topic list of Corey Haines marketingskills

@@ -118,4 +118,62 @@
 
 - Work token minimal by drafting the whole sequence in one pass and revising once.
 
-Inspired by the topic list of Corey Haines marketingskills. This is original work, not a copy.
+## Full workflow from start to finish
+
+- Start by reading the product-marketing skill and ~/MEMORY.md, then map the list source, consent basis and the one conversion each sequence must drive
+
+- Step one is to plan the sequence arc, with each email carrying one job, one story or proof point and one action
+
+- Step two is to write subject, preview and body for mobile first reading in Mailchimp or Klaviyo as the stack requires
+
+- Step three is to set timing, exit rules and the point where WhatsApp or a call takes over for high intent replies
+
+- End with the full sequence, send schedule, exit rules and measurement plan, and verify every link with `browser.open` before handover
+
+## Judgement rules
+
+- Do not email a sequence to a list with unclear consent, because a bought or scraped list damages the domain the user needs for client work
+
+- Do not judge a sequence on opens alone in India, because WhatsApp and calls often close what email starts
+
+- Do not send daily promotional mail to a high ticket audience, because family decision cycles need space and pressure erodes premium trust
+
+- Do not bury the price or next step in nurture mail for warm leads, because clarity at high intent is what converts
+
+## Pre delivery checklist
+
+- Confirm each email has one job and one main action
+
+- Confirm subject and preview work together without clickbait
+
+- Confirm exit rules stop mail after conversion or reply
+
+- Confirm links and personalisation fields were tested
+
+- Confirm measurement includes replies, calls and qualified actions, not opens alone
+
+## Worked examples
+
+- Example one is a real estate nurture sequence for site visit no shows, moving from project clarity to payment plan answers to a fresh visit invite over ten days
+
+- Example two is a B2B welcome sequence that teaches lead quality diagnosis first, then offers a call, using the -28% CAC example only inside a sourced case line
+
+## Edge cases and missing data
+
+- Label consent basis as MISSING for any imported list and pause sending until the user confirms the source
+
+- Label past sequence performance as MISSING when the email platform cannot be accessed and set baselines from the first send
+
+- When the email platform is unavailable, deliver copy and schedule in a document and mark automation setup as MISSING
+
+- When a segment is too small to read results, combine reporting across sends and label per email judgement as limited
+
+## Related skills
+
+- Run product-marketing and lead-magnets before this skill so list and promise align
+
+- Run onboarding sequences through the onboarding skill when the goal is activation
+
+- Run sms after this skill when a WhatsApp layer should support the same journey
+
+Inspired by the topic list of Corey Haines marketingskills

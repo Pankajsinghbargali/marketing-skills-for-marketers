@@ -92,4 +92,80 @@
 
 - Verify every link live with `browser.open` before you put it in front of the user.
 
-Inspired by the topic list of Corey Haines marketingskills.
+## Full workflow from start to finish
+
+- Start by reading the product-marketing skill and ~/MEMORY.md, then map where users meet value and where they currently hit a limit or an upgrade ask
+
+- Step one is to check the price, the billing period and what stays free, in the exact words the user will see
+
+- Step two is to write the upgrade screen around the outcome just experienced rather than around a feature list
+
+- Step three is to confirm Indian payment routes, including UPI, cards and net banking, plus failure and retry handling
+
+- End with the paywall copy, placement rules, payment failure copy and a damage watch list, and verify any live pricing link with `browser.open` before handover
+
+## Judgement rules
+
+- Do not place the paywall before the user has felt the core value, because an early wall converts curiosity into exit
+
+- Do not hide the total price or the renewal terms behind a trial start, because surprise charges drive chargebacks and angry reviews
+
+- Do not copy a dollar first paywall for an Indian audience without UPI and clear rupee pricing, because payment friction is a conversion problem
+
+- Do not tighten a limit during a festive peak without warning loyal users, because timing turns a pricing change into a trust story
+
+## Pre delivery checklist
+
+- Confirm the value moment before the wall is named in one line
+
+- Confirm price, period, renewal and cancellation are visible without a click
+
+- Confirm UPI and at least one backup payment route are supported
+
+- Confirm failed payment copy tells the user what happens to their work
+
+- Confirm free users keep a useful path so the wall does not punish discovery
+
+## Worked examples
+
+- Example one is a B2B lead tool where the wall appears after the first campaign report, using the proven -28% CAC example only inside sales material rather than as a paywall promise
+
+- Example two is a content product for Indian learners where a low monthly rupee plan with UPI autopay wording outperformed a card only annual push, because payment comfort decided the upgrade
+
+## Edge cases and missing data
+
+- Label current upgrade conversion as MISSING when billing analytics are unavailable and set the events to track before changing copy
+
+- Label refund and chargeback rate as MISSING when payment provider data is not shared and flag payment trust as unjudged
+
+- When payment integration cannot be checked live, deliver the copy and placement spec and mark checkout behaviour as MISSING
+
+- When pricing is not final, use the pricing skill first and do not write a wall around a number that may change
+
+## Related skills
+
+- Run product-marketing and pricing before this skill so the ask matches value and price
+
+- Run signup before this skill when the wall sits inside a trial flow
+
+- Run ab-testing after this skill for wall placement and copy variants with enough volume
+
+## India market specifics and lead quality
+
+- Show rupee pricing with tax clarity in the first view, because Indian buyers calculate the real total before they trust a trial
+
+- Offer a monthly entry route even when annual is better value, because many Indian users test commitment in small steps first
+
+- Handle UPI autopay failure with a grace window and a clear message, because bank side failures are common and should not punish good users
+
+- Time upgrade prompts away from salary stress dates for consumer products, because payday timing changes willingness to commit
+
+- Localise the comparison table with outcomes Indian buyers ask about on calls, rather than copied global feature rows
+
+- Provide an invoice ready receipt flow for B2B buyers, because GST paperwork decides whether finance approves renewal
+
+- Watch support tickets after any wall change for a full billing cycle, because complaints arrive at renewal and not at first view
+
+- Keep a human contact route visible on the wall for high value plans, because premium buyers expect a person before payment
+
+Inspired by the topic list of Corey Haines marketingskills

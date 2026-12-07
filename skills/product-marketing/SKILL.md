@@ -122,4 +122,62 @@
 
 - Keep every output professional and minimalist, in the style the user prefers for client facing work.
 
-Inspired by the topic list of Corey Haines marketingskills.
+## Full workflow from start to finish
+
+- Start by reading this skill first, then ~/MEMORY.md, then any live offer, price list or sales call notes in ~/workspace before drafting a single line
+
+- Step one is to lock the buying unit, the trigger event and the veto holder in writing and get the user to confirm any conflict you find
+
+- Step two is to write the one sentence promise, the shelf, the price reality and the included and excluded items as a single brief
+
+- Step three is to test the brief against three real buyer phrases from calls or WhatsApp and rewrite any line a buyer would not repeat
+
+- End with a dated brief file, a banned claims list and a proof bank where every proof line carries its source, and verify each link with `browser.open` before handover
+
+## Judgement rules
+
+- Do not start any other marketing skill until this brief names the audience, the offer and the qualified action, because downstream work inherits every gap here
+
+- Do not broaden the audience to fix weak conversion, because a vague brief usually hides an offer or proof problem
+
+- Do not use a rival weakness you have not seen in a call, review or live page, because invented contrast collapses on the first sales call
+
+- Do not keep positioning that only works in English for a Hindi first segment, because language comfort is part of the product truth in NCR markets
+
+## Pre delivery checklist
+
+- Confirm the brief names the buyer, trigger, veto holder, price reality and the one qualified action
+
+- Confirm every proof line has a source and a date and no example result has become a promise
+
+- Confirm the segment you will not serve is written down with the reason
+
+- Confirm Hindi or Hinglish needs are stated where the segment needs them
+
+- Confirm the brief is dated and the change reason is logged
+
+## Worked examples
+
+- Example one is a Gurgaon luxury floor brief built around a transfer trigger, family veto and WhatsApp first contact, where the promise leads with location and possession clarity rather than builder awards
+
+- Example two is a B2B lead generation brief where qualified means budget, timeline and a named decision maker, using the proven -35% CPL result only as an example with its context attached
+
+## Edge cases and missing data
+
+- Label price, possession date or delivery scope as MISSING when the source file does not state it and ask the user rather than estimating a range
+
+- Label proof as MISSING when no call note, CRM export or client permission exists and ship the brief with that gap visible
+
+- When ~/MEMORY.md and a client file disagree, follow the newer dated client file for the offer and flag the conflict to the user in the handover
+
+- When no workspace brief exists, create one from the intake answers in this session and mark every unverified field as MISSING
+
+## Related skills
+
+- Run this skill before every other skill in this set, because it is the shared source of truth they all read
+
+- Run customer research next when buyer language or objections are thin
+
+- Hand the finished brief to copywriting, offers and pricing before any page, ad or price work begins
+
+Inspired by the topic list of Corey Haines marketingskills

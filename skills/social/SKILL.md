@@ -112,4 +112,62 @@
 
 - Work token minimal by batching a week of posts in one sitting.
 
-Inspired by the topic list of Corey Haines marketingskills. This is original work, not a copy.
+## Full workflow from start to finish
+
+- Start by reading the product-marketing skill and ~/MEMORY.md, then check what the audience already responds to on the live profiles before planning new posts
+
+- Step one is to set pillars tied to buyer questions, proof and local relevance rather than to content volume
+
+- Step two is to write captions in the house order, namely hook first, then engagement, then call to action, then hashtags, as one copy paste block
+
+- Step three is to match format to platform, with carousels for education, short video for discovery and WhatsApp as the enquiry route
+
+- End with a dated content set, posting schedule and enquiry tracking method, and verify every referenced link with `browser.open` before handover
+
+## Judgement rules
+
+- Do not post generic motivational content for a performance account, because the user audience responds to specific marketing, property and travel insight
+
+- Do not invent a winner, result or testimonial for a post, because social proof that cannot be sourced will be challenged in comments
+
+- Do not chase a trending format that hides the offer, because reach without enquiries is a cost for a lead driven business
+
+- Do not schedule festive content after the moment has passed, because timing is the whole value of seasonal posts in India
+
+## Pre delivery checklist
+
+- Confirm each caption follows hook, engagement, call to action and hashtags in order
+
+- Confirm the call to action routes to WhatsApp, a call or a tracked link
+
+- Confirm no claim, price or result appears without a source
+
+- Confirm formats fit the platform and the mobile viewer
+
+- Confirm posting dates respect festive and audience timing
+
+## Worked examples
+
+- Example one is a school quiz video caption built hook first with a question for parents in the middle and a WhatsApp enquiry action before hashtags, without naming a winner the video did not announce
+
+- Example two is a Gurgaon property carousel that opens with a location specific hook, walks through space and payment clarity and ends with a brochure request on WhatsApp
+
+## Edge cases and missing data
+
+- Label performance baseline as MISSING when profile insights cannot be accessed and judge the first month on enquiry quality
+
+- Label asset source as MISSING when a photo or clip is not provided and do not substitute a stock image for a real property
+
+- When a platform account is not connected, deliver ready posts and mark publishing as MISSING rather than claiming a post went live
+
+- When comments or messages data is unavailable, base pillars on sales call questions and label audience response as unproven
+
+## Related skills
+
+- Run product-marketing and content-strategy before this skill so posts serve a larger plan
+
+- Run image and video skills for the assets each post needs
+
+- Run ads after organic winners emerge so paid spend amplifies proven angles
+
+Inspired by the topic list of Corey Haines marketingskills

@@ -96,4 +96,90 @@
 
 - Work token minimal: batch checks, read narrowly, avoid repeat reads, and keep the final reply short.
 
-Inspired by the topic list of Corey Haines marketingskills. This is original work, not a copy.
+## Workflow
+
+- Run the work in the order below and finish one stage before you start the next one.
+
+- Follow the section titled Start with who can realistically refer and complete its actions in full.
+
+- Follow the section titled Time the ask to a moment of proven happiness and complete its actions in full.
+
+- Follow the section titled Design a reward that survives scrutiny and complete its actions in full.
+
+- Follow the section titled Build the tracking before the launch and complete its actions in full.
+
+- Follow the section titled Grow reviews alongside referrals and complete its actions in full.
+
+- Follow the section titled Grow the partner side without losing money and complete its actions in full.
+
+- Apply the judgement rules only after every stage above is done, then close with the checklist.
+
+## Judgement Rules
+
+- Ask for a referral only after a proven happy moment, such as a booking, a handover or a result the client praised, and never at the first meeting.
+
+- Do not pay a reward that eats the margin on the referred deal, because a scheme that loses money will be quietly killed by the sales team.
+
+- Publish the terms in plain words before launch, because a disputed reward costs more trust than the referral was worth.
+
+- Stop the scheme if referred leads are mostly junk or reward hunters, and fix the source quality before raising the reward.
+
+## Worked Examples
+
+- Worked example one is a real estate referral offer for past buyers of a Gurgaon project, timed to possession and housewarming, with a reward paid only after the referred buyer books.
+
+- In that example tracking uses a simple named source in the CRM and a WhatsApp intro template the buyer can forward without editing.
+
+- Reviews are asked in the same happy window but as a separate request, so the review never looks bought.
+
+- Worked example two is a channel partner referral flow for a B2B service, where the partner gets a clear fee, a co branded one pager and a monthly statement of referred deals.
+
+- In that example a partner who sends unqualified names twice gets a qualification checklist before any further leads are accepted.
+
+## Edge Cases And Missing Data
+
+- When margin data is not shared, mark the safe reward level as MISSING and design the scheme with a cap Pankaj can approve later.
+
+- When two people claim the same referral, pay by the first recorded introduction in the CRM and state that rule in the terms from day one.
+
+- When a referred lead is already in the CRM, the terms must say whether it counts, and that line must exist before launch.
+
+- When a platform or law limits inducements for a category, take the safer route of a thank you and service benefit rather than cash.
+
+- When tracking tooling is absent, start with a named source field and a weekly manual reconciliation sheet.
+
+## What Finished Looks Like And How To Verify It
+
+- A finished job is a scheme with the ask moment, the reward and its cap, the terms, the tracking method and the review request flow.
+
+- Verify by walking one imaginary referral from intro to reward and checking every step has an owner and a record.
+
+- Confirm the reward maths survives the lowest margin deal the client sells.
+
+- Hand over with the first ten people or partners to ask, named from real happy moments.
+
+## Pre Delivery Checklist
+
+- Check that the ask moment is a proven happy moment.
+
+- Check that reward timing is tied to a real business event such as booking.
+
+- Check that duplicate and existing lead rules are written.
+
+- Check that tracking exists before launch and not after.
+
+- Check that reviews are requested separately from paid referrals.
+
+- Check that MISSING marks any margin input not supplied.
+
+## Related Skills
+
+- Run product-marketing first for margin reality and the buyer journey happy moments.
+
+- Run customer-research before this skill to find what reward past buyers actually value.
+
+- Run directory-submissions alongside this skill so reviews land where new buyers check.
+
+- Run revops after this skill to wire source fields, stages and partner statements in the CRM.
+
+Inspired by the topic list of Corey Haines marketingskills

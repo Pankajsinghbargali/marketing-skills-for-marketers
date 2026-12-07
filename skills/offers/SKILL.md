@@ -92,4 +92,80 @@
 
 - Verify every link live with `browser.open` before you put it in front of the user.
 
-Inspired by the topic list of Corey Haines marketingskills.
+## Full workflow from start to finish
+
+- Start by reading the product-marketing skill and ~/MEMORY.md, then diagnose why the current offer does not sell using real call objections
+
+- Step one is to define the outcome, the buyer and the time frame in one line the sales team can repeat
+
+- Step two is to assemble inclusions, bonuses that remove a real friction and a risk reversal the business can actually honour
+
+- Step three is to set honest urgency tied to a real capacity, batch or festival date and write the price presentation
+
+- End with the offer sheet, objection answers and fulfilment limits, and verify every claim and link with `browser.open` before handover
+
+## Judgement rules
+
+- Do not stack bonuses the buyer never asked for, because padding reads as discount theatre and weakens a premium offer
+
+- Do not offer a guarantee the operations team cannot deliver, because one failed reversal costs more than the sales it won
+
+- Do not discount a luxury real estate or premium service offer as the first fix, because price cuts train buyers to wait and erode positioning
+
+- Do not create urgency from a fake deadline, because Indian buyers check with family and return later, and a lying date is remembered
+
+## Pre delivery checklist
+
+- Confirm the outcome, buyer and time frame fit in one repeatable line
+
+- Confirm every bonus removes a named friction from real objections
+
+- Confirm the risk reversal has owner, conditions and fulfilment cost written down
+
+- Confirm urgency points to a real date or capacity limit
+
+- Confirm total price and extra charges are stated without hiding
+
+## Worked examples
+
+- Example one is a Gurgaon interior and property advisory offer where the reversal was a staged payment linked to site milestones, which answered the trust objection better than a price cut
+
+- Example two is a B2B marketing service offer built around a qualified pipeline outcome, referencing the Rs 15 Cr plus pipeline example only as past context with its conditions stated
+
+## Edge cases and missing data
+
+- Label objection data as MISSING when no call notes exist and build the first offer from the brief, then revise after five real calls
+
+- Label fulfilment capacity as MISSING when operations have not confirmed it and do not publish scarcity until they do
+
+- When margins are not shared, present the offer structure with price as MISSING rather than guessing a workable discount
+
+- When a bonus depends on a partner, confirm partner agreement in writing or remove the bonus from the offer
+
+## Related skills
+
+- Run product-marketing before this skill and run pricing when the offer needs a new price architecture
+
+- Run copywriting after this skill to turn the offer into page and ad copy
+
+- Run launch when the offer is new and needs a coordinated release
+
+## India market specifics and lead quality
+
+- Build the offer around the festival or season only when delivery can meet the seasonal promise, because a Diwali offer that delivers late reverses its own value
+
+- Present the total ownership cost for property and high ticket offers, including the charges buyers discover later and resent
+
+- Add a family decision aid, such as a one page summary a buyer can forward on WhatsApp, because most high ticket offers are judged at home
+
+- For B2B offers, tie a pilot scope to a measurable first outcome, because Indian founders buy proof before they buy scale
+
+- Name what the offer is not, because clear exclusion protects premium positioning and prevents wrong fit sales calls
+
+- Price anchor with the cost of inaction in the buyer own numbers where they shared them, rather than with a generic market claim
+
+- Set a fulfilment cap per month and publish it when demand is real, because honest capacity is stronger urgency than a countdown
+
+- Review offer performance by lead quality and refund rate together, because an offer that sells and refunds is failing quietly
+
+Inspired by the topic list of Corey Haines marketingskills

@@ -102,4 +102,90 @@
 
 - Recommend one allocation change and one measurement fix, and resist longer lists.
 
-Inspired by the topic list of Corey Haines marketingskills. This is original work, not a copy.
+## Workflow
+
+- Run the work in the order below and finish one stage before you start the next one.
+
+- Follow the section titled Accept the Shape of the Problem and complete its actions in full.
+
+- Follow the section titled Fix the Source of Truth and complete its actions in full.
+
+- Follow the section titled Read the Channels Against Each Other and complete its actions in full.
+
+- Follow the section titled Use Simple Models Deliberately and complete its actions in full.
+
+- Follow the section titled Test for Real Lift and complete its actions in full.
+
+- Follow the section titled Deliver a Readout a Client Can Use and complete its actions in full.
+
+- Apply the judgement rules only after every stage above is done, then close with the checklist.
+
+## Judgement Rules
+
+- Never add platform reported conversions together, and stop any meeting that tries to fund two channels for the same booking twice.
+
+- Do not change the reporting model mid quarter, because trend lines matter more than a fashionable model.
+
+- Refuse an algorithmic model when monthly bookings are thin, because the output will dress noise up as science.
+
+- Treat a channel that creates demand and a channel that harvests it as different jobs, and judge each on its own rung.
+
+## Worked Examples
+
+- Worked example one is a Gurgaon project where Meta created enquiries in March, brand search harvested them in May, and bookings landed in July, so first touch and last touch are shown side by side.
+
+- In that example the CRM is the money count, portals and brokers are named as overlapping claimants, and the readout funds prospecting on cost per site visit.
+
+- The distance between the first touch and last touch reads is presented as the finding, not hidden as an error.
+
+- Worked example two is a B2B service where a LinkedIn and Google mix is tested with a geography split across two comparable NCR micro markets.
+
+- In that example the test length, success metric and stop rule are fixed before spend starts, and results are read on signed calls rather than platform clicks.
+
+## Edge Cases And Missing Data
+
+- When CRM source fields are mostly blank or marked other, make source hygiene the first recommendation and mark channel credit as MISSING until it improves.
+
+- When WhatsApp is the main closing channel, add a self reported source question at first chat and accept that some journeys stay invisible.
+
+- When a client insists on one platform number, show it beside the CRM total and label it as a claim rather than a count.
+
+- When data windows do not align across sources, align them before comparing and state the exact window used.
+
+- When a holdout is impossible for budget reasons, use a brand search pause test as the smaller alternate route.
+
+## What Finished Looks Like And How To Verify It
+
+- A finished readout opens with the decision it supports, shows the source of truth total first, then each claim, then one allocation with a confidence label.
+
+- Verify by reconciling the totals for one named window across CRM, `GA4` and platform reports before writing.
+
+- Confirm the readout ends with Facts, Hypotheses and Missing Data in separate sections.
+
+- Hand over with one allocation change and one measurement fix, and nothing longer.
+
+## Pre Delivery Checklist
+
+- Check that the CRM or booking register is named as the source of truth.
+
+- Check that brand search is split out of every channel read.
+
+- Check that first touch and last touch are both shown for long cycles.
+
+- Check that blind spots such as walk ins and family referrals are named.
+
+- Check that unavailable inputs are marked MISSING.
+
+- Check that Facts, Hypotheses and Missing Data stay separate at the end.
+
+## Related Skills
+
+- Run conversion-tracking and analytics before this skill so the argument is about credit and not about broken tags.
+
+- Run product-marketing first for the sales cycle length and the real conversion steps.
+
+- Run ads after this skill to apply the agreed budget split.
+
+- Run revops after this skill when the fix is CRM source fields and lead stage discipline.
+
+Inspired by the topic list of Corey Haines marketingskills

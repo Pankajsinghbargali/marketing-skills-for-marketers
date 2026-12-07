@@ -120,4 +120,62 @@
 
 - Work token minimal by drafting all flow copy in one pass with character counts shown.
 
-Inspired by the topic list of Corey Haines marketingskills. This is original work, not a copy.
+## Full workflow from start to finish
+
+- Start by reading the product-marketing skill and ~/MEMORY.md, then confirm consent, list source and the one journey this programme supports
+
+- Step one is to choose the channel per message, with WhatsApp for rich and conversational steps and SMS for short urgent alerts
+
+- Step two is to write each flow with trigger, timing, copy, exit and the human handover point
+
+- Step three is to check compliance, template approval needs and cost per conversation against expected value
+
+- End with flow maps, final copy, template list and measurement plan, and verify every link and number before handover
+
+## Judgement rules
+
+- Do not message anyone without a clear consent basis, because WhatsApp bans and SMS complaints cost the number the business depends on
+
+- Do not use SMS for a long explanation that belongs on a call or WhatsApp chat, because character pressure turns clarity into confusion
+
+- Do not send a festive blast to a cold or stale list, because seasonal volume spikes are when blocks and opt outs surge
+
+- Do not judge the programme on delivery rate alone, because replies, calls and qualified actions are the value
+
+## Pre delivery checklist
+
+- Confirm consent and opt out wording are present in every flow
+
+- Confirm each message has one job and one action
+
+- Confirm templates needing approval are listed with their status
+
+- Confirm timing respects Indian hours and the audience routine
+
+- Confirm cost is estimated per flow against expected return
+
+## Worked examples
+
+- Example one is a site visit reminder flow for a Gurgaon project, with a WhatsApp confirmation, a day before reminder and a human call for no reply, judged on visits kept rather than messages sent
+
+- Example two is a travel payment reminder sequence where a short SMS carries the due alert and WhatsApp carries the itinerary detail and support route
+
+## Edge cases and missing data
+
+- Label consent record as MISSING for any list segment without a source and exclude that segment until confirmed
+
+- Label template approval status as MISSING when the platform cannot be checked and do not schedule sends on unapproved templates
+
+- When WhatsApp access is unavailable, build the flow for SMS and a call fallback and note the richer steps as pending
+
+- When cost data is not shared, present flows without a return claim and mark cost per conversation as MISSING
+
+## Related skills
+
+- Run product-marketing before this skill and run emails alongside it for longer nurture
+
+- Run onboarding when the flow supports new user activation
+
+- Run lead-magnets before this skill when the list comes from a gated asset
+
+Inspired by the topic list of Corey Haines marketingskills

@@ -114,4 +114,96 @@
 
 - Keep the report professional and minimalist, with the next batch and its expected effort stated plainly.
 
-Inspired by the topic list of Corey Haines marketingskills. This is original work, not a copy
+## Workflow
+
+- Run the work in the order below and finish one stage before you start the next one.
+
+- Follow the section titled How Pankaj Thinks About Directories and complete its actions in full.
+
+- Follow the section titled Readiness Before A Single Submission and complete its actions in full.
+
+- Follow the section titled Build The Listing Kit Once and complete its actions in full.
+
+- Follow the section titled Tailor The Angle By Directory Type and complete its actions in full.
+
+- Follow the section titled Pick Directories By Fit, Not By Count and complete its actions in full.
+
+- Follow the section titled Submit With A Human In The Loop and complete its actions in full.
+
+- Follow the section titled Verify The Listing, Not The Receipt and complete its actions in full.
+
+- Follow the section titled Reviews Are The Real Asset and complete its actions in full.
+
+- Follow the section titled Track And Report and complete its actions in full.
+
+- Apply the judgement rules only after every stage above is done, then close with the checklist.
+
+## Judgement Rules
+
+- Submit only where the target buyer actually looks, and refuse bulk lists of low quality directories that add links and no enquiries.
+
+- Do not submit before the listing kit is complete, because a half filled profile with a wrong phone number costs more than a late start.
+
+- Prioritise directories that drive calls and WhatsApp chats in India over directories that only promise a backlink.
+
+- Stop a submission round when details such as the address or category are disputed by the client, because fixing a live listing later is slower than waiting a day.
+
+## Worked Examples
+
+- Worked example one is a Bhiwadi and Rewari local push for an interior business, built on Google Business Profile, JustDial and IndiaMART style listings with one consistent name and address.
+
+- In that example each listing leads with a different buyer angle, such as budget clarity for one and turnkey delivery for another, while the phone and WhatsApp number stay identical.
+
+- You verify each live listing by opening it, not by trusting the submission receipt.
+
+- Worked example two is a travel business listing round where reviews are the real asset, so the plan includes a polite review request sent on WhatsApp after a completed trip.
+
+- In that example a directory with no India traffic is dropped even though submission was free.
+
+## Edge Cases And Missing Data
+
+- When a directory demands payment to publish a basic listing, record the cost and ask Pankaj before paying anything.
+
+- When the business has no physical address it can show, use service area settings where the platform allows them and mark address fields MISSING rather than inventing one.
+
+- When an old duplicate listing exists, claim and merge it through the platform process instead of creating a third copy.
+
+- When OTP or owner verification cannot be completed, log the listing as submitted but unverified and name who must finish the verification.
+
+- When a platform rejects the category, choose the closest honest category and record the change in the tracker.
+
+## What Finished Looks Like And How To Verify It
+
+- A finished job is a listing kit, a shortlist with reasons, and a tracker showing submitted, live and verified states separately.
+
+- Verify by opening every live listing and checking name, phone, category and enquiry route against the kit.
+
+- Confirm no listing carries a price, rating or service claim the client cannot support.
+
+- Hand over with the review request wording and the date of the next check.
+
+## Pre Delivery Checklist
+
+- Check that name, address and phone match the kit on every live listing.
+
+- Check that each shortlist entry names the buyer it reaches.
+
+- Check that submitted and verified are never reported as the same state.
+
+- Check that paid listings were approved before payment.
+
+- Check that MISSING marks any detail the client did not supply.
+
+- Check that the tracker carries a next review date.
+
+## Related Skills
+
+- Run product-marketing first for the one line description and category wording.
+
+- Run schema before this skill when the website needs matching local business markup.
+
+- Run referrals after this skill to turn the live listings into a review and referral engine.
+
+- Run customer-research after this skill once reviews start arriving and need mining for buyer language.
+
+Inspired by the topic list of Corey Haines marketingskills

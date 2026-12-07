@@ -102,4 +102,80 @@
 
 - End by listing the decisions you need from the client and the date by which each one blocks work.
 
-Inspired by the topic list of Corey Haines marketingskills.
+## Full workflow from start to finish
+
+- Start by reading the product-marketing skill and ~/MEMORY.md, then collect revenue target, budget, team capacity and last year results by channel
+
+- Step one is to set qualified lead and revenue targets by quarter and work backwards to channel volumes and budgets
+
+- Step two is to assign each channel one role, one owner and one quality metric, with festive peaks marked on the India calendar
+
+- Step three is to sequence foundations first, including tracking, CRM stages and core pages, before scaling spend
+
+- End with a twelve month plan with monthly actions, owners, budgets and review dates, and verify any referenced link with `browser.open` before handover
+
+## Judgement rules
+
+- Do not spread budget evenly across channels, because equal splits ignore intent differences between Google search, Meta discovery and partner demand
+
+- Do not plan lead volume without a lead quality definition agreed with sales, because the plan will optimise for arguments later
+
+- Do not copy a global seasonal calendar, because Indian demand turns on Diwali, wedding season, financial year end and school holidays
+
+- Do not promise channel results in months where foundations are still being built, because tracking and page fixes come before scale
+
+## Pre delivery checklist
+
+- Confirm every target traces back to a revenue or qualified lead goal
+
+- Confirm each channel has an owner, a budget and a quality metric
+
+- Confirm festive and seasonal peaks are placed in the right months
+
+- Confirm the first quarter lists foundation work before scale work
+
+- Confirm review dates and kill criteria for weak channels are written
+
+## Worked examples
+
+- Example one is an annual plan for a Gurgaon real estate client where Google captures ready search, Meta creates discovery and WhatsApp nurture carries family decision cycles across festive peaks
+
+- Example two is a B2B plan built around the proven 500 plus leads per month example as a capacity reference, with targets set lower until CRM quality data proved the new market could match it
+
+## Edge cases and missing data
+
+- Label last year channel results as MISSING when reports are not shared and build the first quarter as a measurement quarter
+
+- Label team capacity as MISSING when owners are unnamed and mark every dependent action as at risk
+
+- When budget is not confirmed, present the plan in priority tiers with spend as MISSING rather than inventing figures
+
+- When CRM access is unavailable, plan lead quality reviews from sales call notes until integration is live
+
+## Related skills
+
+- Run product-marketing before this skill so targets serve the positioning
+
+- Run channel skills such as ads, seo-audit, content-strategy and emails to execute each part of the plan
+
+- Review the plan with analytics and attribution each quarter before resetting targets
+
+## India market specifics and lead quality
+
+- Build the plan around the Indian financial year and festival calendar, because quarters in this market do not behave like global quarters
+
+- Allocate a test budget slice each quarter with a named learning goal, because a plan with no experiments repeats last year errors
+
+- Include a WhatsApp and CRM nurture line in every quarter, because paid demand without follow up leaks the plan biggest value
+
+- Plan hiring and freelancer capacity alongside channel spend, because a plan that assumes instant execution fails in month one
+
+- Set a lead quality review with sales every month as a fixed plan ritual, not as an emergency meeting
+
+- Keep one contingency channel warm at low spend, because platform costs and policies in Meta and Google shift without notice
+
+- Write kill and scale thresholds per channel before the year starts, because mid year emotion makes both decisions worse
+
+- Review the plan after every festival peak with fresh eyes, because seasonal lessons fade before the next season arrives
+
+Inspired by the topic list of Corey Haines marketingskills

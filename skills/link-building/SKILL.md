@@ -94,4 +94,80 @@
 
 - Hand directory and profile links to the directory-submissions skill so foundation work is tracked in one place and never duplicated.
 
-Inspired by the topic list of Corey Haines marketingskills. This is original work, not a copy
+## Full workflow from start to finish
+
+- Start by reading the product-marketing skill and ~/MEMORY.md, then prove links are the real gap by checking rankings, content and technical health first
+
+- Step one is to identify the pages that need authority and the assets worth citing, such as data, guides or tools
+
+- Step two is to prospect Indian and niche relevant sites, publications and partners with a real editorial reason to link
+
+- Step three is to send human outreach, track replies and record live links with target page and anchor context
+
+- End with a prospect list, outreach copy, live link log and a quality review date, and verify every prospect and link with `browser.open` before handover
+
+## Judgement rules
+
+- Do not buy links or join link schemes, because a penalty or a junk profile costs more than slow earned progress
+
+- Do not prospect sites with no audience or relevance overlap, because a link nobody trusts adds risk rather than authority
+
+- Do not send templated flattery outreach at volume, because editors in the Indian market spot and ignore it instantly
+
+- Do not chase links to pages that do not convert, because authority should flow to pages that produce enquiries
+
+## Pre delivery checklist
+
+- Confirm the target pages earn enquiries or support those that do
+
+- Confirm each prospect has a real editorial fit and a named angle
+
+- Confirm outreach is personalised with a checkable fact
+
+- Confirm no paid or exchange scheme is part of the plan
+
+- Confirm live links are logged with date, page and anchor
+
+## Worked examples
+
+- Example one is a Gurgaon market guide that earned links from local business and property publications because it carried original locality data sales teams already used
+
+- Example two is a B2B resource on lead quality that partner blogs cited, supporting the same pages that carry the proven -28% CAC case material
+
+## Edge cases and missing data
+
+- Label authority gap evidence as MISSING when ranking tools are unavailable and base the case on rival comparison done manually
+
+- Label prospect contact as MISSING when no public editorial address exists and use a contact form or skip the prospect
+
+- When no citable asset exists, build the asset through content-strategy first and delay outreach
+
+- When a prospect asks for payment, decline, log it and move to earned options only
+
+## Related skills
+
+- Run seo-audit before this skill to confirm links are the binding constraint
+
+- Run content-strategy to create assets worth citing and run public-relations for mention led links
+
+- Run ai-seo after links land so new authority supports AI citations as well
+
+## India market specifics and lead quality
+
+- Prioritise Indian publications, local business bodies and niche communities the buyer actually reads over global directories
+
+- Build relationships with a small set of editors through useful data and comments before the first link request
+
+- Offer locality data and market observations as the linkable asset, because original local insight is scarce and citable
+
+- Check every live link after a site redesign on either side, because quiet link loss erodes progress without any alert
+
+- Diversify anchors naturally around brand and topic phrases, because forced exact match anchors look manufactured
+
+- Use partner and supplier relationships the client already has as the first prospect tier, because warm links are fastest and safest
+
+- Record why each prospect declined, because patterns in refusals improve the asset more than more outreach volume
+
+- Review the link profile quarterly against the top three rivals and close the relevance gap rather than chasing raw counts
+
+Inspired by the topic list of Corey Haines marketingskills

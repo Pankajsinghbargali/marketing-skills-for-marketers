@@ -98,4 +98,80 @@
 
 - Keep the plan professional and minimalist, with the five questions that matter most and the page fixes that serve them.
 
-Inspired by the topic list of Corey Haines marketingskills. This is original work, not a copy
+## Full workflow from start to finish
+
+- Start by reading the product-marketing skill and ~/MEMORY.md, then test how AI answers describe the brand and its rivals for real buyer questions
+
+- Step one is to build a question set from sales calls and search intent, covering comparison, price, locality and trust queries
+
+- Step two is to diagnose why rivals get cited, checking their page clarity, reviews, listings and off site proof
+
+- Step three is to rewrite priority pages so facts, prices and answers can be quoted cleanly and fix the source of truth listings
+
+- End with a citation baseline, page changes and an off site proof plan with a retest date, and verify every cited source with `browser.open` before handover
+
+## Judgement rules
+
+- Do not optimise for AI answers by stuffing pages with question headings, because clear facts and structure earn citations rather than format tricks
+
+- Do not claim AI visibility from a single test prompt, because answers vary and a small set can mislead the whole plan
+
+- Do not publish inconsistent prices or facts across site, listings and profiles, because conflicting sources are the fastest way to be dropped or misquoted
+
+- Do not chase AI traffic that has no buying intent, because a cited answer that never leads to an enquiry is still vanity
+
+## Pre delivery checklist
+
+- Confirm the question set came from real buyer language
+
+- Confirm brand facts, prices and locations agree across site and listings
+
+- Confirm priority pages answer the main question in the first clear section
+
+- Confirm reviews and third party proof support the claims AI should repeat
+
+- Confirm a retest date and the same question set are logged for comparison
+
+## Worked examples
+
+- Example one is a Gurgaon real estate brand where fixing locality facts, RERA details and review presence helped AI answers describe the project correctly instead of mixing it with a rival
+
+- Example two is a B2B service where a clear pricing and process page became the quotable source, replacing vague homepage language that AI tools ignored
+
+## Edge cases and missing data
+
+- Label citation baseline as MISSING when a tool answer cannot be reproduced and record the exact prompts and dates used manually
+
+- Label source of truth conflict as MISSING when the business cannot confirm correct price or facts and pause page rewrites for that item
+
+- When review or listing access is unavailable, list the exact profiles to claim and mark off site proof as pending
+
+- When AI answers cite an error about the brand, document the wrong statement and fix the most likely source page first
+
+## Related skills
+
+- Run product-marketing before this skill so the facts AI should repeat are settled
+
+- Run seo-audit alongside this skill for technical health and run site-architecture for page structure
+
+- Run public-relations and link-building after this skill to build off site proof
+
+## India market specifics and lead quality
+
+- Test AI answers in English and in Hinglish phrasing, because Indian buyers ask the same question in mixed language
+
+- Check how the brand appears for locality specific questions, because AI tools often blend nearby areas and rivals
+
+- Ensure the same phone number, address and price facts appear everywhere, because AI systems repeat the most consistent version they find
+
+- Encourage detailed reviews that mention specific services and places, because vague five star ratings give AI nothing to quote
+
+- Publish a clear question and answer section on money pages using real sales questions, because those map to what buyers ask AI tools
+
+- Retest after any price, location or offer change, because stale third party pages keep feeding old facts to AI answers
+
+- Track which questions bring branded and which bring category demand, because the fix differs for each
+
+- Treat directory and profile accuracy as AI infrastructure, not as admin, because those listings are training and retrieval sources
+
+Inspired by the topic list of Corey Haines marketingskills

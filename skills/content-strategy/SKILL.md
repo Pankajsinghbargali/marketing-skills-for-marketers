@@ -114,4 +114,62 @@
 
 - Work token minimal by scoring the full idea list in one pass and reading each source once.
 
-Inspired by the topic list of Corey Haines marketingskills. This is original work, not a copy.
+## Full workflow from start to finish
+
+- Start by reading the product-marketing skill and ~/MEMORY.md, then audit what already ranks, converts or gets shared before proposing new topics
+
+- Step one is to build pillars from buyer questions at each stage, from discovery to comparison to decision
+
+- Step two is to score ideas on search demand, buyer intent, proof available and effort, and sequence the winners by quarter
+
+- Step three is to assign each piece a format, owner, target page role and the enquiry path it feeds
+
+- End with a pillar and cluster map, a dated calendar and a measurement plan tied to qualified enquiries, and verify competitor links with `browser.open` before handover
+
+## Judgement rules
+
+- Do not plan content volume the team cannot publish well, because ten strong pieces beat fifty thin ones for both search and trust
+
+- Do not chase high volume keywords with no buying intent for a lead driven client, because traffic that never enquires is a reporting vanity
+
+- Do not copy a rival topic list without checking intent fit, because their audience and offer differ from the user client
+
+- Do not ignore festive and seasonal demand in India, because timing a piece before Diwali or wedding season changes its whole return
+
+## Pre delivery checklist
+
+- Confirm each pillar maps to a buyer stage and a real question
+
+- Confirm each planned piece has a target query, format and enquiry path
+
+- Confirm proof or data exists for opinion led pieces or they are marked as needing it
+
+- Confirm the calendar respects team capacity and seasonal timing
+
+- Confirm success is measured on enquiries and assisted conversions, not traffic alone
+
+## Worked examples
+
+- Example one is a Gurgaon real estate cluster built around location, payment plan and possession questions that sales hears weekly, feeding project pages rather than standing alone
+
+- Example two is a B2B content plan where lead quality and CAC diagnosis pieces support the proven -28% CAC example as a sourced case study at the decision stage
+
+## Edge cases and missing data
+
+- Label search demand as MISSING when SEMrush or Search Console access is unavailable and score ideas on buyer intent alone with that limit stated
+
+- Label existing performance as MISSING when analytics cannot be accessed and start the audit from live pages
+
+- When no subject expert is available for a topic, downgrade it to a curated summary format or drop it rather than publishing thin opinion
+
+- When a topic needs data the client will not share, mark the piece blocked and substitute a question led piece that needs no private data
+
+## Related skills
+
+- Run product-marketing before this skill so pillars serve positioning
+
+- Run seo-audit and ai-seo to shape search and AI visibility requirements inside the plan
+
+- Run social, emails and lead-magnets to distribute and capture value from the content
+
+Inspired by the topic list of Corey Haines marketingskills

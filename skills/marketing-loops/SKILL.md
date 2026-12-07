@@ -102,4 +102,90 @@
 
 - Work token minimal: batch checks, read narrowly, avoid repeat reads, and keep the final reply short.
 
-Inspired by the topic list of Corey Haines marketingskills. This is original work, not a copy.
+## Workflow
+
+- Run the work in the order below and finish one stage before you start the next one.
+
+- Follow the section titled Define a loop in the user's own terms and complete its actions in full.
+
+- Follow the section titled Write the loop spec before scheduling anything and complete its actions in full.
+
+- Follow the section titled Use rhythms that match how Indian demand moves and complete its actions in full.
+
+- Follow the section titled Set guardrails the user can trust and complete its actions in full.
+
+- Follow the section titled Schedule it in Muse and complete its actions in full.
+
+- Follow the section titled Start small and prune hard and complete its actions in full.
+
+- Apply the judgement rules only after every stage above is done, then close with the checklist.
+
+## Judgement Rules
+
+- Automate a check only when the same decision repeats on a rhythm, and refuse to loop a task that needs fresh judgement every time.
+
+- Do not let a loop change budgets, pause campaigns or message clients on its own, because loops report and Pankaj decides.
+
+- Prune any loop whose output has not changed a decision in three runs, because noise trains the user to ignore all loops.
+
+- Widen a loop window during festive peaks and major launches, because a normal week rule misreads the biggest weeks of the Indian year.
+
+## Worked Examples
+
+- Worked example one is a weekly Meta and Google check for a Gurgaon project that reports spend, cost per qualified lead and cost per site visit against the previous window.
+
+- In that example the loop flags creative fatigue signals and landing page downtime, and it stops at a recommendation rather than touching the account.
+
+- Facts, Hypotheses and Missing Data are kept apart in every loop report, in the same discipline as the ads skill.
+
+- Worked example two is a monthly search and review loop for a local business that checks listing accuracy, new reviews and rival moves in Rewari and Bhiwadi.
+
+- In that example the loop writes its findings to one running file so trends are visible across months.
+
+## Edge Cases And Missing Data
+
+- When a data source is unavailable on a run, the loop must report that source as MISSING and still deliver the rest, rather than failing silently.
+
+- When a loop run lands on a holiday or a launch day, it should note the context beside the numbers instead of flagging a false alarm.
+
+- When the same alert repeats three times with no action, the loop should escalate the wording once and then stop repeating it.
+
+- When account access changes, the loop instructions must be updated the same week or the loop paused.
+
+- When Pankaj is travelling or in a heavy delivery week, loops should batch into one summary rather than arriving one by one.
+
+## What Finished Looks Like And How To Verify It
+
+- A finished job is a loop spec with the question, the sources, the rhythm, the guardrails and the output format, plus the created schedule in Muse.
+
+- Verify by running the loop once manually and checking the output against the source numbers.
+
+- Confirm the loop cannot spend money, send messages or edit accounts by design.
+
+- Hand over with the prune date and the decision each loop is meant to feed.
+
+## Pre Delivery Checklist
+
+- Check that each loop answers one repeating question.
+
+- Check that guardrails forbid account changes and client messages.
+
+- Check that MISSING handling is written into the loop instructions.
+
+- Check that festive and launch context rules are included.
+
+- Check that the first manual run matched the source data.
+
+- Check that a prune or review date exists.
+
+## Related Skills
+
+- Run ads, analytics or directory-submissions first to define the numbers a loop will watch.
+
+- Run product-marketing first for the targets and thresholds a loop compares against.
+
+- Run marketing-ideas before this skill when a loop grows out of a winning manual check.
+
+- Run marketing-council after this skill when loop findings force a big budget or strategy call.
+
+Inspired by the topic list of Corey Haines marketingskills

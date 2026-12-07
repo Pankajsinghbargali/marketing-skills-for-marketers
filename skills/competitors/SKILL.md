@@ -96,4 +96,102 @@
 
 - Note which claims the sales team can safely reuse in calls and which stay on the page only, so the same evidence standard holds offline.
 
-Inspired by the topic list of Corey Haines marketingskills. This is original work, not a copy
+## Workflow
+
+- Run the work in the order below and finish one stage before you start the next one.
+
+- Follow the section titled Choose The Right Page For The Search and complete its actions in full.
+
+- Follow the section titled Build One Verified Record Per Competitor and complete its actions in full.
+
+- Follow the section titled Write With Evidence Discipline and complete its actions in full.
+
+- Follow the section titled Sections That Actually Help A Buyer Decide and complete its actions in full.
+
+- Follow the section titled Use His Own Proof, Nothing Borrowed and complete its actions in full.
+
+- Follow the section titled Make The Page Rank And Convert and complete its actions in full.
+
+- Follow the section titled Maintain The Set and complete its actions in full.
+
+- Apply the judgement rules only after every stage above is done, then close with the checklist.
+
+## Judgement Rules
+
+- Build a versus page only when buyers already name both options in search or in sales calls, and skip it when the pairing exists only in your head.
+
+- Do not publish a price comparison when either price is older than the current quarter, because a stale price in real estate reads as a deliberate trap.
+
+- Lead with the rival strength when the rival genuinely wins a point, because hiding it costs more trust than the point itself.
+
+- Stop and ask Pankaj before naming a rival weakness that rests on buyer complaints alone, because a public claim needs a source he can show.
+
+## Worked Examples
+
+- Worked example one is a Gurgaon luxury builder versus a rival project on the same road, where the page opens with who suits a family wanting a ready home and who suits a buyer who can wait.
+
+- In that example the total cost paragraph carries club charges, PLC, parking and maintenance for both projects, and any figure you cannot confirm is written as MISSING.
+
+- The close offers a WhatsApp site visit for both projects on one day, which is the next step a serious NCR buyer actually takes.
+
+- Worked example two is a travel brand versus a large portal, where the page wins on human itinerary help and change support rather than on a fare claim that changes daily.
+
+- In that example you compare cancellation handling and baggage clarity, and you date every fare statement on the day you checked it with `browser.open`.
+
+## Edge Cases And Missing Data
+
+- When a rival site blocks access or hides pricing behind a login, record the field as MISSING and use their official brochure or listing as the alternate source.
+
+- When two sources disagree on the same price or possession date, show the dated source you trust and flag the conflict instead of averaging the two.
+
+- When Pankaj cannot name the competitor set, pull the names from lost deal notes in the CRM before you search the web.
+
+- When a rival has rebranded or merged, profile the new entity and keep the old page redirected rather than publishing two thin pages.
+
+- When legal risk is raised by the client, hand over the verified record and the draft separately so the client can clear wording before anything goes live.
+
+## What Finished Looks Like And How To Verify It
+
+- A finished job is one dated competitor record, one page plan and one draft per format requested, with every claim tied to a source.
+
+- Verify by opening every outbound link with `browser.open` and by reading the draft once as a rival buyer looking for bias.
+
+- Confirm the proven numbers appear only as examples and exactly as given, such as -35% CPL and Rs 15 Cr+ pipeline, and nowhere as fresh results.
+
+- Hand over with a short list of claims the sales team may reuse on calls and claims that stay on the page only.
+
+## Pre Delivery Checklist
+
+- Check that the competitor name, market and page format were confirmed and not assumed.
+
+- Check that every price and date on the page carries a checked on date.
+
+- Check that MISSING appears wherever a fact could not be confirmed.
+
+- Check that the rival gets at least one genuine strength in plain words.
+
+- Check that the enquiry route sits near the verdict and works on a phone.
+
+- Check that no testimonial, rating or contact was invented.
+
+## Related Skills
+
+- Run product-marketing first for the offer and audience, and run customer-research before it when buyer language for the comparison is thin.
+
+- Run competitor-profiling before this skill when no verified competitor record exists yet.
+
+- Run schema after this skill to add only the structured data that matches the visible comparison.
+
+- Run sales-enablement after this skill to turn cleared claims into material the sales team can use in the room.
+
+## India Market Specifics
+
+- In India comparison searches spike around festive launches and new phase releases, so refresh the record before Navratri and Diwali pushes rather than after them.
+
+- WhatsApp is the closing channel on most comparison pages in NCR, so the enquiry route should offer a chat before it offers a long form.
+
+- Family members who never visit the page still shape the decision at home, so include one shareable summary a buyer can forward.
+
+- Local language search in Hinglish matters in markets such as Rewari and Bhiwadi, so mirror the phrases buyers actually type rather than formal English only.
+
+Inspired by the topic list of Corey Haines marketingskills

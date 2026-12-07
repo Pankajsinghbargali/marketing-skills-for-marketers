@@ -104,4 +104,90 @@
 
 - List what will break this setup later, such as a form plugin update, a new landing page tool, or a consent banner change.
 
-Inspired by the topic list of Corey Haines marketingskills. This is original work, not a copy.
+## Workflow
+
+- Run the work in the order below and finish one stage before you start the next one.
+
+- Follow the section titled Know the Indian Lead Journey and complete its actions in full.
+
+- Follow the section titled Set the Rules Before You Touch a Tag and complete its actions in full.
+
+- Follow the section titled Wire the Browser Side Well and complete its actions in full.
+
+- Follow the section titled Add the Server Side Where It Pays and complete its actions in full.
+
+- Follow the section titled Diagnose by Symptom and complete its actions in full.
+
+- Follow the section titled Prove It Works and complete its actions in full.
+
+- Apply the judgement rules only after every stage above is done, then close with the checklist.
+
+## Judgement Rules
+
+- Count a conversion once at the deepest real step you can verify, and refuse to fire the same enquiry into three platforms as three successes.
+
+- Do not add server side tracking until the browser side is clean, because server events on a broken base only duplicate faster.
+
+- Treat a count that jumps or falls sharply after a site change as a tracking fault until proven otherwise.
+
+- Never send personal details such as phone numbers into a platform field that is not built and approved for it.
+
+## Worked Examples
+
+- Worked example one is a real estate funnel where a WhatsApp click, a lead form and a CRM site visit booking are set as separate events with one primary conversion for bidding.
+
+- In that example test enquiries are fired from a phone and a laptop, and each is checked in `Meta Events Manager`, Google Ads and `GA4` before launch.
+
+- Duplicates from a thank you page reload are found in testing and fixed before budget moves.
+
+- Worked example two is a travel enquiry flow where advance payment is the bidding conversion and the itinerary request is kept as a secondary signal.
+
+- In that example offline bookings are imported back from the CRM so paid media stops optimising for enquiries that never pay.
+
+## Edge Cases And Missing Data
+
+- When the website cannot be edited, use `GTM` where it is installed and mark any event that needs a developer as MISSING with the exact spec written out.
+
+- When a client uses a third party booking or form tool, test inside that tool frame and report any event you cannot observe honestly.
+
+- When iOS or browser restrictions cut signal, report the expected loss range from the platform diagnostics and avoid inventing a correction factor.
+
+- When the CRM cannot send offline conversions, deliver a manual weekly upload sheet as the alternate route.
+
+- When two pixels or tags are found on one site, document both, remove nothing without Pankaj approval, and flag the double count risk in writing.
+
+## What Finished Looks Like And How To Verify It
+
+- A finished job is a tracking map, the implemented events, and a test log showing each event seen once in each platform.
+
+- Verify by placing real test enquiries end to end and matching them in the CRM.
+
+- Confirm primary and secondary conversions are labelled so bidding follows the right one.
+
+- Hand over with the known blind spots, such as calls that start outside the site.
+
+## Pre Delivery Checklist
+
+- Check that each conversion has one definition and one owner.
+
+- Check that test events were seen once and only once per platform.
+
+- Check that WhatsApp, call and form events are not double counted.
+
+- Check that offline or CRM import status is stated or marked MISSING.
+
+- Check that no personal data is sent to a wrong field.
+
+- Check that the test log carries dates and devices used.
+
+## Related Skills
+
+- Run analytics before this skill when the event map and UTM convention do not exist yet.
+
+- Run product-marketing first for the funnel steps that deserve conversion status.
+
+- Run ads after this skill once the signal is proven, so budget follows clean data.
+
+- Run attribution after this skill when platform and CRM counts still disagree for business reasons rather than tracking faults.
+
+Inspired by the topic list of Corey Haines marketingskills

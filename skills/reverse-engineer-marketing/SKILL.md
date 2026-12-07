@@ -92,4 +92,100 @@
 
 - Work token minimal: batch checks, read narrowly, avoid repeat reads, and keep the final reply short.
 
-Inspired by the topic list of Corey Haines marketingskills. This is original work, not a copy.
+## Workflow
+
+- Run the work in the order below and finish one stage before you start the next one.
+
+- Follow the section titled Frame the study around a decision and complete its actions in full.
+
+- Follow the section titled Gather only public evidence and label it honestly and complete its actions in full.
+
+- Follow the section titled Reconstruct how they actually generate demand and complete its actions in full.
+
+- Follow the section titled Read their funnel weak points and complete its actions in full.
+
+- Follow the section titled Compare against the user position honestly and complete its actions in full.
+
+- Follow the section titled Convert findings into a short play list and complete its actions in full.
+
+- Apply the judgement rules only after every stage above is done, then close with the checklist.
+
+## Judgement Rules
+
+- Study a rival only to answer a decision Pankaj faces, and refuse open ended studies that end in trivia.
+
+- Do not copy a rival tactic whose economics you cannot see, because their margin, funding or channel deal may make it a loss for your client.
+
+- Label every reconstructed step as observed, reported or inferred, and never let an inference wear the clothes of a fact.
+
+- Stop the study when the public evidence runs out, and say what only insider access could answer rather than guessing it.
+
+## Worked Examples
+
+- Worked example one is a study of a Gurgaon real estate rival whose YouTube walkthroughs feed WhatsApp enquiries, reconstructed from their channel, landing pages and ad library.
+
+- In that example the funnel weak point is slow page updates against fast creative rotation, which becomes the opening Pankaj exploits.
+
+- The play list carries two moves to test this month and one move to avoid, each with a cost band.
+
+- Worked example two is a B2B service rival whose webinar loop is rebuilt from public invites and replay pages, showing how one talk feeds a month of content and calls.
+
+- In that example attendance and conversion figures that are not public are marked MISSING and never estimated.
+
+## Edge Cases And Missing Data
+
+- When a rival hides their funnel behind logins or calls, map what is public and mark the hidden steps MISSING with the reason.
+
+- When a rival is much larger, extract the principles that scale down and name the parts that only their budget makes possible.
+
+- When evidence conflicts across sources, show both with dates and state which you trust and why.
+
+- When the rival is a client competitor in a sensitive pitch, keep the study factual and free of claims that could embarrass Pankaj if shared.
+
+- When a tactic depends on a platform feature, verify the feature still exists with `browser.open` before recommending a copy.
+
+## What Finished Looks Like And How To Verify It
+
+- A finished job is an evidence labelled study, a funnel map in words, the weak points and a short ranked play list.
+
+- Verify by reopening the key public sources and checking each observed claim still stands.
+
+- Confirm every number is either sourced or marked MISSING.
+
+- Hand over with the one move to test first and the signal that proves it worked.
+
+## Pre Delivery Checklist
+
+- Check that the study is framed around one decision.
+
+- Check that observed, reported and inferred are kept apart throughout.
+
+- Check that the funnel weak points are specific and evidenced.
+
+- Check that the play list is short, costed and ranked.
+
+- Check that no private or paywalled source was treated as public.
+
+- Check that MISSING marks every hidden funnel step.
+
+## Related Skills
+
+- Run competitor-profiling first when no dated rival profile exists yet.
+
+- Run product-marketing before this skill so the comparison is against the right offer.
+
+- Run competitors after this skill when findings become a public comparison page.
+
+- Run marketing-ideas after this skill to turn the play list into this month test plan.
+
+## India Market Specifics
+
+- Indian rivals often run separate creative for Hindi and English audiences, so reconstruct both tracks before judging the funnel.
+
+- Festive spikes can hide a weak evergreen funnel, so separate the festive machinery from the year round machinery in your study.
+
+- WhatsApp broadcast and community routes rarely appear in public tools, so name that blind spot instead of assuming the funnel ends at the landing page.
+
+- Portal dependence is common in Indian real estate, so check how much of a rival demand would survive if portal listings stopped.
+
+Inspired by the topic list of Corey Haines marketingskills

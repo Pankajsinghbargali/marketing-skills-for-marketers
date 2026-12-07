@@ -106,4 +106,80 @@
 
 - Verify every link live with `browser.open` before you put it in front of the user.
 
-Inspired by the topic list of Corey Haines marketingskills.
+## Full workflow from start to finish
+
+- Start by reading the product-marketing skill and ~/MEMORY.md, then map the current signup path screen by screen on mobile before proposing cuts
+
+- Step one is to list every field and step and mark what is truly needed before first value and what can wait until after
+
+- Step two is to check verification, password and payment friction against how Indian users actually type mobile numbers and use UPI
+
+- Step three is to design the shortest path, the error wording and the recovery route for a dropped signup
+
+- End with a screen by screen spec, field by field keep or cut reasons and a measurement plan, and verify any live flow link with `browser.open` before handover
+
+## Judgement rules
+
+- Do not ask for company, city or budget before first value unless the product cannot work without it, because early interrogation kills mobile completion
+
+- Do not force an app download or a desktop style password rule into a mobile first Indian flow, because both create drop off with no security gain that matters here
+
+- Do not hide a payment step until the end without a price signal, because surprise pricing reads as a trap and drives refunds
+
+- Do not copy a global signup template that ignores OTP delays and UPI, because verification reality in India decides completion
+
+## Pre delivery checklist
+
+- Confirm every field has a keep reason tied to first value or compliance
+
+- Confirm OTP, resend and wrong number recovery are specified in plain words
+
+- Confirm the price or trial terms appear before the payment ask
+
+- Confirm error messages say what to fix in the field itself
+
+- Confirm drop off will be measured by step and by traffic source
+
+## Worked examples
+
+- Example one is a B2B tool trial where cutting signup to name, work email and mobile OTP, and moving company questions into onboarding, protected trial quality while lifting completion on mobile
+
+- Example two is a travel booking account flow where guest enquiry first and account creation after the itinerary was shared matched how Indian buyers prefer WhatsApp and calls over forms
+
+## Edge cases and missing data
+
+- Label completion rate as MISSING when funnel analytics are not shared and judge the flow on friction alone with that limit stated
+
+- Label verification failure rate as MISSING when OTP provider data is unavailable and do not blame copy for drop off
+
+- When no live flow exists, deliver the spec from the product brief and mark every assumed screen as MISSING
+
+- When a compliance field cannot be cut, keep it and explain its reason on screen rather than removing it to chase completion
+
+## Related skills
+
+- Run product-marketing before this skill to lock who signs up and why
+
+- Run onboarding after this skill so the first value path continues without a gap
+
+- Run paywalls when the signup includes a trial to paid moment and run ab-testing for any disputed field cut
+
+## India market specifics and lead quality
+
+- Design for a user who may switch from mobile data to WiFi mid flow, because a lost session should resume rather than restart
+
+- Offer mobile number entry in the format Indians actually type, with spacing tolerated and country code handled quietly
+
+- Time OTP validity generously and show the timer, because network delays outside metros are a normal part of signup
+
+- Let a user continue as guest where the product allows it, because forced accounts before value are a top drop reason for travel and property enquiries
+
+- Show language comfort early for Hindi first users and keep field labels short in both languages
+
+- Avoid asking for a PAN, Aadhaar or similar identity detail at signup unless a regulation truly requires it at that moment
+
+- Test the flow on a low cost Android phone, because that device class carries most of the user paid traffic
+
+- Log the exact step and source for every abandonment, because a Meta click and a Google click abandon for different reasons
+
+Inspired by the topic list of Corey Haines marketingskills

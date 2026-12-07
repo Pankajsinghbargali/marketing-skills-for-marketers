@@ -132,4 +132,62 @@
 
 - Work token minimal by drafting the full sequence in one pass.
 
-Inspired by the topic list of Corey Haines marketingskills. This is original work, not a copy.
+## Full workflow from start to finish
+
+- Start by reading the product-marketing skill and ~/MEMORY.md, then build the target list only from publicly printed contacts and a clear reason each person qualifies
+
+- Step one is to write the first email as a peer note, with one relevant observation, one outcome and one low friction ask
+
+- Step two is to write two follow ups that add a new angle each time rather than repeating the first ask
+
+- Step three is to check deliverability basics, including domain setup, volume ramp and a clean plain text format
+
+- End with the sequence, personalisation fields, send limits and reply handling notes, and verify every company link with `browser.open` before handover
+
+## Judgement rules
+
+- Do not buy or scrape private contact data, because the user works only from publicly printed contacts and invented details destroy trust
+
+- Do not lead with a long capability deck or a list of services, because a cold reader decides in seconds whether you understood their problem
+
+- Do not promise results such as guaranteed leads or a specific ROAS, because the proven examples are context and never a promise to a stranger
+
+- Do not keep following up after a clear no or an out of office that names another owner, because persistence past relevance becomes spam in the reader mind
+
+## Pre delivery checklist
+
+- Confirm each target has a public source and a qualification reason
+
+- Confirm the first email can be read in under thirty seconds on mobile
+
+- Confirm personalisation is factual and checkable, not flattery
+
+- Confirm follow ups add new value and stop rules are written
+
+- Confirm unsubscribe and reply handling meet basic compliance
+
+## Worked examples
+
+- Example one is outreach to Gurgaon B2B founders where the opener referenced their hiring or expansion signal and offered a short audit of lead quality rather than a generic marketing pitch
+
+- Example two is a follow up sequence for travel partners where the second email shared a seasonal demand observation for the coming holiday window instead of repeating the first ask
+
+## Edge cases and missing data
+
+- Label contact source as MISSING for any name without a public listing and remove that name from the send list
+
+- Label personalisation fact as MISSING when you cannot verify it live and use a segment level opener instead
+
+- When sending tools are unavailable, deliver the sequence as ready copy with fields marked and do not claim anything was sent
+
+- When reply data from earlier campaigns is unavailable, set conservative send limits and label expected reply rate as MISSING
+
+## Related skills
+
+- Run product-marketing before this skill so the offer and proof are settled
+
+- Run prospecting before this skill when the target list does not yet exist
+
+- Run emails and sales enablement after replies arrive so follow up stays consistent
+
+Inspired by the topic list of Corey Haines marketingskills

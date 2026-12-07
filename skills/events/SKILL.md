@@ -100,4 +100,90 @@
 
 - Write a short post-event note on what to repeat, what to drop, and what to fix, and save it under ~/workspace.
 
-Inspired by the topic list of Corey Haines marketingskills. This is original work, not a copy.
+## Workflow
+
+- Run the work in the order below and finish one stage before you start the next one.
+
+- Follow the section titled Decide If the Event Deserves Money and complete its actions in full.
+
+- Follow the section titled Build the Audience Before the Day and complete its actions in full.
+
+- Follow the section titled Design the Stall and the Talk and complete its actions in full.
+
+- Follow the section titled Work the Floor and complete its actions in full.
+
+- Follow the section titled Follow Up While It Is Warm and complete its actions in full.
+
+- Follow the section titled Judge It Honestly and complete its actions in full.
+
+- Apply the judgement rules only after every stage above is done, then close with the checklist.
+
+## Judgement Rules
+
+- Fund an event only when the cost per qualified meeting can beat or match the paid media route to the same meeting, and say so in the plan.
+
+- Do not judge an expo by footfall, because a crowded stall of students and job seekers is a cost and not a pipeline.
+
+- Book the follow up capacity before the stall, because leads that wait three days in India mostly go cold or buy elsewhere.
+
+- Refuse a speaking slot with no audience fit just for a logo, because Pankaj time is the scarcest budget in the plan.
+
+## Worked Examples
+
+- Worked example one is a property expo in Gurgaon where the goal is set as site visits booked on the day, with a WhatsApp follow up sequence written before the stall is designed.
+
+- In that example channel partners get a separate meeting block, because partner time and buyer time should never compete at one counter.
+
+- Costs are judged on cost per site visit against the Meta campaign running for the same project.
+
+- Worked example two is a client webinar for a B2B service where registrations are qualified by company size and role, and replay viewers get a different follow up from live attendees.
+
+- In that example the talk ends with one clear next step, a short discovery call, rather than a list of services.
+
+## Edge Cases And Missing Data
+
+- When attendance data from the organiser is unavailable, mark expected audience quality as MISSING and negotiate on deliverables you can verify.
+
+- When the event is confirmed late, cut the stall build and spend the saving on follow up staff and a stronger lead capture sheet.
+
+- When leads arrive as a raw organiser list, dedupe against the CRM before any outreach and record the source as the event name.
+
+- When a speaker slot falls through, convert the slot fee discussion into a partner meeting block rather than accepting a poor time slot.
+
+- When weather or a city disruption hits a site event, move the meeting online the same day and tell every registrant on WhatsApp early.
+
+## What Finished Looks Like And How To Verify It
+
+- A finished plan states the goal in qualified meetings or site visits, the audience build plan, the day plan and the follow up sequence.
+
+- Verify by checking that every lead capture field exists on the form or sheet and that the follow up owner is named.
+
+- Confirm the judging metric and the comparison channel are written before the event runs.
+
+- Hand over after the event with the honest count, the cost per qualified meeting and the follow up status.
+
+## Pre Delivery Checklist
+
+- Check that the event goal is meetings or site visits and not footfall.
+
+- Check that follow up messages are written before the event day.
+
+- Check that partner and buyer flows are kept apart.
+
+- Check that lead fields match the CRM source list.
+
+- Check that costs include staff time and travel, not stall fee alone.
+
+- Check that MISSING marks any organiser claim you could not verify.
+
+## Related Skills
+
+- Run product-marketing first for the offer and the audience the event must attract.
+
+- Run prospecting before this skill when a partner or attendee list must be built from public sources.
+
+- Run co-marketing before this skill when a partner shares the stall, the talk or the audience.
+
+- Run revops and sales-enablement after this skill so event leads are routed fast and sellers have the right one pagers.
+
+Inspired by the topic list of Corey Haines marketingskills

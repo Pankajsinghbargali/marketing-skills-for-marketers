@@ -94,4 +94,80 @@
 
 - Verify every link live with `browser.open` before you put it in front of the user.
 
-Inspired by the topic list of Corey Haines marketingskills.
+## Full workflow from start to finish
+
+- Start by reading the product-marketing skill and ~/MEMORY.md, then confirm the launch goal as qualified enquiries, bookings or sales rather than reach
+
+- Step one is to run a readiness check on offer, page, tracking, sales response time and WhatsApp handling before any announcement
+
+- Step two is to build the runway with owned audience warm up, partner and channel partner outreach and content in sequence
+
+- Step three is to execute launch week with daily checks on lead quality, response time and budget pacing
+
+- End with a launch report covering qualified outcomes, cost, learnings and the next thirty day plan, and verify every live link with `browser.open` before handover
+
+## Judgement rules
+
+- Do not announce a launch date before tracking and sales follow up are proven, because a launch amplifies a broken funnel faster than any other week
+
+- Do not spend the full budget on day one reach, because early lead quality signals should shape the rest of launch week
+
+- Do not launch a luxury project with discount led creative, because the first framing sets the buyer quality for the whole campaign
+
+- Do not skip the post launch nurture, because most Indian high ticket buyers convert after family discussion days later
+
+## Pre delivery checklist
+
+- Confirm offer, page, tracking and WhatsApp response owner are ready before the date is set
+
+- Confirm every channel has one job and one measurement
+
+- Confirm sales team has the launch offer, price and objection answers in writing
+
+- Confirm festive or payday timing is checked against the audience calendar
+
+- Confirm a day two and day five quality review are scheduled
+
+## Worked examples
+
+- Example one is a Gurgaon project launch sequenced as teaser content, channel partner preview, then Meta and Google spend, judged on site visits booked rather than launch day lead count
+
+- Example two is a travel package launch timed before a holiday booking window, with WhatsApp broadcast to past enquirers first and public ads second, so warm demand set the quality bar
+
+## Edge cases and missing data
+
+- Label owned audience size as MISSING when list data is not shared and scale the runway plan to what can be verified
+
+- Label sales capacity as MISSING when the team size is unknown and do not promise launch volume the team cannot call
+
+- When a channel account is unavailable, launch on owned and partner channels first and add the missing channel as a dated follow up
+
+- When readiness fails, delay the public date and run a soft release to the owned list instead of forcing the launch
+
+## Related skills
+
+- Run product-marketing, offers and pricing before this skill so the launch has something solid to sell
+
+- Run ads, social and emails during the launch according to the channel plan
+
+- Run cro after launch week on the pages that received the launch traffic
+
+## India market specifics and lead quality
+
+- Build a WhatsApp broadcast list from consented past enquirers before launch, because owned reach in India often outperforms cold reach on day one
+
+- Brief channel partners and brokers separately from public launch, because their early feedback shapes buyer questions
+
+- Prepare a Hindi or Hinglish version of the core launch asset when the market needs it, rather than launching English only and translating later
+
+- Stagger spend by intent, with Google search live from hour one and Meta scaling after the first quality signals arrive
+
+- Hold a small budget reserve for retargeting launch visitors in week two, because family discussion delays most high ticket decisions
+
+- Prepare answers for the ten questions the sales team expects on day one and keep them in one shared document
+
+- Track launch leads in the CRM with a launch tag, because untagged launch demand pollutes every later channel judgement
+
+- Plan the post launch content rhythm before launch day, because silence after a loud week wastes the attention you paid for
+
+Inspired by the topic list of Corey Haines marketingskills

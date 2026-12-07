@@ -116,4 +116,92 @@
 
 - Save the tracking plan and the audit notes under ~/workspace so the next session starts from evidence.
 
-Inspired by the topic list of Corey Haines marketingskills. This is original work, not a copy.
+## Workflow
+
+- Run the work in the order below and finish one stage before you start the next one.
+
+- Follow the section titled Start From the Client Question and complete its actions in full.
+
+- Follow the section titled Design the Event Map and complete its actions in full.
+
+- Follow the section titled Set Up GTM Cleanly and complete its actions in full.
+
+- Follow the section titled Make UTMs Boring and Consistent and complete its actions in full.
+
+- Follow the section titled Build Dashboards People Actually Read and complete its actions in full.
+
+- Follow the section titled Calculate Honestly and complete its actions in full.
+
+- Follow the section titled Audit and Maintain and complete its actions in full.
+
+- Apply the judgement rules only after every stage above is done, then close with the checklist.
+
+## Judgement Rules
+
+- Do not build a dashboard before the client question and the decision it feeds are written down, because a pretty report nobody acts on is waste.
+
+- Never report a metric whose event definition you have not checked in `GA4` debug or test mode.
+
+- Keep one naming convention for events and UTMs even when a client asks for a quick exception, because exceptions become the data.
+
+- Stop and fix tracking before interpreting a sudden drop, because a broken tag and a real demand fall look identical in a chart.
+
+## Worked Examples
+
+- Worked example one is a Looker Studio view for a Gurgaon real estate client that leads with cost per site visit and cost per qualified lead, with raw lead count pushed below the fold.
+
+- In that example UTMs separate Meta prospecting, Meta retargeting and Google brand search, so no channel borrows credit from another.
+
+- The event map covers enquiry, WhatsApp start, call click, site visit booked and booking, in funnel order.
+
+- Worked example two is a B2B service funnel where the dashboard tracks discovery calls booked from the site, and form fills without a call are labelled early interest only.
+
+- In that example a weekly check compares `GA4` totals with the CRM and flags any gap beyond the agreed tolerance.
+
+## Edge Cases And Missing Data
+
+- When `GTM` access sits with the client developer, deliver the event map and tag spec ready to implement and mark live status as MISSING.
+
+- When historical data is broken by a past migration, start the clean reporting line at the fix date and never blend the two periods.
+
+- When a client has no CRM to reconcile against, reconcile `GA4` against platform reports and state that the money count is unverified.
+
+- When consent or ad blocker loss is high, report the loss as a known blind spot rather than scaling numbers up by a guess.
+
+- When a page redesign is planned, snapshot current event coverage first so lost events are spotted in the first week.
+
+## What Finished Looks Like And How To Verify It
+
+- A finished job is an event map, a UTM convention sheet, a working dashboard and a short note on what each number can and cannot prove.
+
+- Verify by firing every key event in test mode and watching it land once in `GA4`.
+
+- Confirm dashboard totals match the source for the same window before handover.
+
+- Hand over with the maintenance rhythm and the owner for naming discipline.
+
+## Pre Delivery Checklist
+
+- Check that the client question is written at the top of the deliverable.
+
+- Check that every event fired once in testing and was seen in `GA4`.
+
+- Check that UTM naming is consistent across Meta, Google and WhatsApp links.
+
+- Check that dashboard headline metrics are quality metrics, not raw volume.
+
+- Check that known blind spots are named in writing.
+
+- Check that no metric is reported from an unverified definition.
+
+## Related Skills
+
+- Run product-marketing first for the funnel stages and the offer names used in events.
+
+- Run conversion-tracking alongside this skill when platform conversion counts must match `GA4`.
+
+- Run attribution after this skill when clean data exists and the question becomes channel credit.
+
+- Run ads after this skill when the dashboard is live and budget calls need trusted numbers.
+
+Inspired by the topic list of Corey Haines marketingskills

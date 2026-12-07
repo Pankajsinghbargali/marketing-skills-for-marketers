@@ -110,4 +110,92 @@
 
 - Work token minimal: batch checks, read narrowly, avoid repeat reads, and keep the final reply short.
 
-Inspired by the topic list of Corey Haines marketingskills. This is original work, not a copy.
+## Workflow
+
+- Run the work in the order below and finish one stage before you start the next one.
+
+- Follow the section titled Start from where leads actually leak and complete its actions in full.
+
+- Follow the section titled Design the journey for an Indian enquiry and complete its actions in full.
+
+- Follow the section titled Define stages with entry and exit proof and complete its actions in full.
+
+- Follow the section titled Set the response and follow up service levels and complete its actions in full.
+
+- Follow the section titled Score and route without over engineering and complete its actions in full.
+
+- Follow the section titled Clean the data and automate the boring parts and complete its actions in full.
+
+- Follow the section titled Report revenue, not activity and complete its actions in full.
+
+- Apply the judgement rules only after every stage above is done, then close with the checklist.
+
+## Judgement Rules
+
+- Fix response time and stage discipline before buying any automation, because automating a leaky process only leaks faster.
+
+- Do not add a lead score until the sales team agrees on what a qualified lead means in writing, because a score nobody trusts gets ignored in a week.
+
+- Keep stages few and provable, and refuse vanity stages that exist to make a funnel look busy.
+
+- Stop a cleanup when it would delete or merge records without Pankaj approval, because CRM history is the attribution evidence.
+
+## Worked Examples
+
+- Worked example one is a Gurgaon real estate pipeline rebuilt around enquiry, qualified call, site visit booked, site visit done, negotiation and booking, each with entry proof.
+
+- In that example the first response target on WhatsApp is set in minutes for working hours, and breaches are reported weekly by name of stage and not by blame.
+
+- Portal, Meta, Google and walk in sources use one fixed list so attribution can be read later.
+
+- Worked example two is a B2B service pipeline in Zoho where stale proposals get an automatic task and a weekly stale deal review, which recovers deals that were silent rather than lost.
+
+- In that example scoring stays simple, based on company fit and reply behaviour, until enough closed data exists to justify more.
+
+## Edge Cases And Missing Data
+
+- When the sales team will not use the CRM, fix the two fields they must fill and the one report they actually read before designing anything larger.
+
+- When duplicate leads flood in from portals, set dedupe on phone number first and keep the earliest source plus the latest touch.
+
+- When data export is the only access Pankaj has, deliver the stage and field spec as a sheet the client admin can build, and mark live status as MISSING.
+
+- When WhatsApp sits outside the CRM, agree a daily logging habit or an integration path and name the blind spot in every report until it closes.
+
+- When a client has two CRMs in use, pick the one money follows as the master and design migration in stages rather than a big bang.
+
+## What Finished Looks Like And How To Verify It
+
+- A finished job is a stage map with entry and exit proof, response targets, routing and scoring rules, and a revenue report layout.
+
+- Verify by walking three real leads through the new stages on paper and checking each step has a field and an owner.
+
+- Confirm reports show cost per site visit and bookings by source, not activity counts.
+
+- Hand over with the weekly hygiene rhythm and the first cleanup list.
+
+## Pre Delivery Checklist
+
+- Check that every stage has entry and exit proof a manager can audit.
+
+- Check that response targets are set by channel and working hours.
+
+- Check that source values come from one fixed list.
+
+- Check that scoring rules are agreed in writing with sales.
+
+- Check that no record deletion is included without approval.
+
+- Check that MISSING marks any funnel step you could not observe.
+
+## Related Skills
+
+- Run product-marketing first for the real sales steps and qualification meaning.
+
+- Run conversion-tracking before this skill when lead creation data is unreliable.
+
+- Run attribution after this skill when clean stages make channel credit readable.
+
+- Run churn-prevention and sales-enablement after this skill when retention and seller material are the next leaks.
+
+Inspired by the topic list of Corey Haines marketingskills

@@ -132,4 +132,62 @@
 
 - Work token minimal by running the passes in one sitting and reading each source once.
 
-Inspired by the topic list of Corey Haines marketingskills. This is original work, not a copy.
+## Full workflow from start to finish
+
+- Start by reading the product-marketing skill and ~/MEMORY.md, then read the full draft once without editing to understand its job and voice
+
+- Step one is to run the clarity pass, cutting filler, splitting long sentences and moving the main point to the top
+
+- Step two is to run voice, benefit and proof passes, checking every claim against its source as you go
+
+- Step three is to run the risk pass for promises, prices, dates and compliance wording that the business must honour
+
+- End with the edited copy, a short list of substantive changes and any claim you removed and why, and verify links with `browser.open` before handover
+
+## Judgement rules
+
+- Do not polish copy whose underlying offer or audience is wrong, because editing cannot rescue a broken brief and the draft should go back to copywriting
+
+- Do not edit the author voice into generic corporate language, because the user prefers plain, direct words over polished filler
+
+- Do not soften a specific claim into a vague one when the fix is to source it, because specificity is what makes Indian buyers trust a page
+
+- Do not pass a price, date or guarantee you have not checked, because an edited error looks more credible and does more damage
+
+## Pre delivery checklist
+
+- Confirm the opening line carries the main point without scrolling
+
+- Confirm no sentence needs a second read to parse
+
+- Confirm every number, price and date was checked against its source
+
+- Confirm banned words and unproven claims are removed
+
+- Confirm the call to action says what the reader gets next
+
+## Worked examples
+
+- Example one is editing a real estate brochure page where vague luxury praise was replaced with named sector, distance and possession facts already present in the source documents
+
+- Example two is editing a B2B email draft where the proven +42% ROAS example was kept only after its context line was restored, so the edited version stayed honest
+
+## Edge cases and missing data
+
+- Label source for a claim as MISSING when the draft gives none and either remove the claim or flag it for the user to source
+
+- Label the intended audience as MISSING when the draft could be for two segments and ask which one before editing tone
+
+- When the original draft is unavailable and only a summary exists, state that the edit is of the summary and mark fidelity as MISSING
+
+- When legal or RERA wording is involved, flag the exact lines for approval rather than rewriting compliance text alone
+
+## Related skills
+
+- Run product-marketing before this skill to judge voice and claims
+
+- Run copywriting before this skill when a draft needs rebuilding rather than editing
+
+- Run cro after this skill when the edited copy goes onto a conversion page
+
+Inspired by the topic list of Corey Haines marketingskills

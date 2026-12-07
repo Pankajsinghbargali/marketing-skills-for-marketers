@@ -1,0 +1,5 @@
+name: "multi-agent-audit"
+title: "Multi Agent Audit"
+description: "Run parallel subagents to audit one website across SEO, ads, copy and social at the same time and merge the findings into one report."
+category: "Work and knowledge"
+include_in_prompt: false

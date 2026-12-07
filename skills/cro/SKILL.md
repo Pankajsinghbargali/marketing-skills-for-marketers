@@ -100,4 +100,80 @@
 
 - Verify every link live with `browser.open` before you put it in front of the user.
 
-Inspired by the topic list of Corey Haines marketingskills.
+## Full workflow from start to finish
+
+- Start by reading the product-marketing skill and ~/MEMORY.md, then open the live page with `browser.open` on a mobile view before reading analytics
+
+- Step one is to record the traffic source, the promised ad line and the one action the page must produce
+
+- Step two is to run the five minute scan, then check GA4 behaviour and CRM lead quality for the same page in `GA4` and HubSpot or Zoho CRM
+
+- Step three is to rank fixes as stop the bleeding, lift the main action and test later, and write the exact replacement copy for the top fixes
+
+- End with a ranked fix list, two headline and button variants for testing and a before snapshot, and verify every link and number on the page before handover
+
+## Judgement rules
+
+- Do not redesign layout before fixing message mismatch, because most Indian paid traffic loss is promise mismatch rather than colour or spacing
+
+- Do not judge a form change on lead volume alone, because a lift in junk leads destroys sales trust faster than a low conversion rate
+
+- Do not add a popup, slider or video to a slow page, because delay on mobile data costs more enquiries than the element can earn
+
+- Do not recommend a test when traffic is too thin to read, because a direct fix with a clear reason beats a fake experiment
+
+## Pre delivery checklist
+
+- Confirm the page action, traffic source and ad promise are written at the top of the findings
+
+- Confirm the WhatsApp number, phone number and form submit were checked live
+
+- Confirm each fix names the section, the exact change and the reason
+
+- Confirm proof near the main button is sourced and dated
+
+- Confirm no dark pattern, fake scarcity or hidden charge was introduced
+
+## Worked examples
+
+- Example one is a Gurgaon luxury project page where matching the Meta ad line to the headline and moving price range above the fold lifted qualified WhatsApp chats without adding leads the sales team rejected
+
+- Example two is a travel enquiry page where replacing a long form with name, mobile and one intent question, followed by instant brochure delivery on WhatsApp, made lead quality the deciding metric over raw count
+
+## Edge cases and missing data
+
+- Label baseline conversion as MISSING when GA4 or CRM access is unavailable and deliver the audit from the live page alone with that limit stated
+
+- Label lead quality as MISSING when sales feedback has not been shared and do not claim a fix improved quality
+
+- When the page cannot be opened, work from screenshots or source the user provides and list every unchecked element as MISSING
+
+- When tracking is broken, fix tracking through the analytics route first and postpone any conversion claim until events fire correctly
+
+## Related skills
+
+- Run product-marketing before this skill so the promise and audience are already locked
+
+- Run copywriting when the fix needs a full page rewrite rather than targeted changes
+
+- Run ab-testing after this skill when a recommended change has enough traffic to test properly
+
+## India market specifics and lead quality
+
+- Check the page during a festive traffic mix separately, because Diwali and wedding season visitors arrive with different budgets and urgency than a normal week
+
+- Segment the read by Meta, Google and organic in Looker Studio, because one blended conversion rate hides which source the fix actually helped
+
+- Ask sales for the top three reasons page leads were rejected this month and test a fix for the biggest one before any visual change
+
+- For NCR property pages, surface distance, sector and possession in the first scroll, because location questions dominate first calls
+
+- Keep the WhatsApp entry visible while scrolling on mobile, because buyers return to chat after checking price and photos with family
+
+- Record the page version, date and traffic mix with every result, because a festive result cannot be compared cleanly with a lean month
+
+- Prefer a clarity fix that lifts qualified enquiries by a small amount over a bold redesign that lifts clicks and confuses returning visitors
+
+- When a client insists on a redesign first, agree a measurement window and keep the old page available for a fair comparison
+
+Inspired by the topic list of Corey Haines marketingskills

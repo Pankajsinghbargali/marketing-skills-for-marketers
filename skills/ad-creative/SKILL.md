@@ -112,4 +112,90 @@
 
 - Check every claim against the client's approved facts and mark anything unverified as MISSING.
 
-Inspired by the topic list of Corey Haines marketingskills. This is original work, not a copy.
+## Workflow
+
+- Run the work in the order below and finish one stage before you start the next one.
+
+- Follow the section titled Build a Hook Bank From Real Conversations and complete its actions in full.
+
+- Follow the section titled Write for the Offer in Front of You and complete its actions in full.
+
+- Follow the section titled Formats That Earn Their Spend and complete its actions in full.
+
+- Follow the section titled Write Google Copy That Matches Intent and complete its actions in full.
+
+- Follow the section titled Test Like a Media Buyer, Not a Poet and complete its actions in full.
+
+- Follow the section titled Sound Human and complete its actions in full.
+
+- Apply the judgement rules only after every stage above is done, then close with the checklist.
+
+## Judgement Rules
+
+- Write a new angle only from a real buyer conversation, review or sales objection, and refuse to invent a pain point no buyer has voiced.
+
+- Do not refresh creative on a schedule alone, because fatigue is proven by frequency and falling response and not by the calendar.
+
+- Kill an ad on its cost per qualified enquiry or site visit where that data exists, and never on click rate alone.
+
+- Do not use a proof number in an ad unless Pankaj can defend it in a client meeting the same day.
+
+## Worked Examples
+
+- Worked example one is a Meta set for a Gurgaon luxury project built from site visit objections, with hooks on total cost clarity, possession timing and family space.
+
+- In that example each hook gets one visual idea and one WhatsApp opening line, so the sales team hears the same promise the ad made.
+
+- Testing changes one variable at a time and the winner is judged on qualified enquiries, not on cheapest clicks.
+
+- Worked example two is Google responsive search copy for a travel offer, written from the exact phrases buyers type, with dates, inclusions and change terms kept honest.
+
+- In that example a festive angle runs only inside the festive window and is retired after it, rather than lingering into the next month.
+
+## Edge Cases And Missing Data
+
+- When no buyer language is available, mine reviews and sales call notes first and mark the hook source as MISSING rather than writing from imagination.
+
+- When the client supplies no usable images, write copy and a shot list and state that production sits with the client.
+
+- When a platform rejects an ad, record the stated policy reason and rewrite the flagged claim instead of resubmitting the same idea in new words.
+
+- When Hindi or Hinglish copy is requested, keep the hook natural and have a native reader check it before launch.
+
+- When stock imagery is the only option, avoid visuals that imply a real project view or a real customer.
+
+## What Finished Looks Like And How To Verify It
+
+- A finished job is a hook bank with sources, finished copy per format, and a test plan naming the variable, the window and the win rule.
+
+- Verify by reading every line aloud for claims and checking each claim against the offer sheet.
+
+- Confirm the proven numbers appear only where Pankaj approved them, such as +42% ROAS or -28% CAC as examples of past work.
+
+- Hand over with the fatigue signals the media buyer should watch in the first two weeks.
+
+## Pre Delivery Checklist
+
+- Check that every hook traces to a real buyer source.
+
+- Check that each ad names the offer, the place and the next step.
+
+- Check that no price, date or proof was invented.
+
+- Check that the test plan changes one variable at a time.
+
+- Check that copy fits the platform format and character limits.
+
+- Check that WhatsApp opening lines match the ad promise.
+
+## Related Skills
+
+- Run customer-research first for buyer language, and run product-marketing before it for offer facts.
+
+- Run ads alongside this skill so creative tests sit inside a real budget and kill rule.
+
+- Run marketing-psychology before this skill when the angle depends on trust, price framing or family decision making.
+
+- Run sales-enablement after this skill when a winning angle should become pitch material.
+
+Inspired by the topic list of Corey Haines marketingskills

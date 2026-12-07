@@ -94,4 +94,80 @@
 
 - Verify every link live with `browser.open` before you put it in front of the user.
 
-Inspired by the topic list of Corey Haines marketingskills.
+## Full workflow from start to finish
+
+- Start by reading the product-marketing skill and ~/MEMORY.md, then write the decision this test must change before designing any variant
+
+- Step one is to pick one variable, one primary metric tied to qualified outcomes and one guardrail metric that must not worsen
+
+- Step two is to estimate traffic and duration from real volumes in GA4 or Meta Ads Manager and state the minimum effect worth acting on
+
+- Step three is to freeze the variant, the audience split and the stop rules before launch and log them with dates
+
+- End with a test brief, a read out that states the decision taken and a learning log entry, and verify live variant links with `browser.open` before handover
+
+## Judgement rules
+
+- Do not test when weekly traffic cannot reach a readable result in a fair window, because an underpowered test creates false confidence
+
+- Do not stop a test early on a good day or a festive spike, because Diwali and payday patterns distort Indian traffic by day and hour
+
+- Do not judge an ad or page test on click rate when the business lives on qualified leads, because cheap clicks often bring junk enquiries
+
+- Do not change price, audience and creative in the same test, because you will learn nothing you can reuse
+
+## Pre delivery checklist
+
+- Confirm the decision, variable, primary metric and guardrail are written before launch
+
+- Confirm duration covers at least one full weekly cycle including a weekend
+
+- Confirm both variants were live at the same time for the same audience quality
+
+- Confirm the result is reported with volumes, not percentages alone
+
+- Confirm the learning is logged with date, audience and next action
+
+## Worked examples
+
+- Example one is a Meta Ads headline test for a Gurgaon project where the winner was chosen on qualified WhatsApp conversations and site visits booked, not on the cheaper cost per lead
+
+- Example two is a Google Ads landing page test for a travel package where the variant with clear inclusions won on calls, echoing the discipline behind the proven +42% ROAS example without promising it again
+
+## Edge cases and missing data
+
+- Label baseline rate as MISSING when tracking is broken and fix measurement before running the test
+
+- Label traffic volume as MISSING when the account cannot be accessed and give the user the exact volume question to answer
+
+- When a test tool is unavailable, run a clean time split only if seasonality is low and label the weaker design honestly
+
+- When a test ends inconclusive, say so, keep the control and log what volume would have been needed
+
+## Related skills
+
+- Run product-marketing before this skill and run cro, copywriting or ads to produce the variant being tested
+
+- Run analytics checks before launch so the primary metric is trustworthy
+
+- Hand the learning back to the originating skill so the winner becomes the new default
+
+## India market specifics and lead quality
+
+- Run tests across at least one weekend and one payday period where the audience buys monthly, because Indian buying rhythm is not flat
+
+- Segment the read by new and returning visitors, because family decision makers often return on a second device before converting
+
+- Keep festive weeks out of a baseline test unless the test is specifically about the festival, because demand spikes swamp small effects
+
+- For WhatsApp funnel tests, count started chats and qualified chats separately, because a variant can lift starts while lowering quality
+
+- Document the exact ad, audience and page pairing for each variant, because a result without its traffic context cannot be reused
+
+- When traffic is split between Hindi and English variants, read them separately rather than blending language effects into creative effects
+
+- Prefer sequential learning, where each test answers the biggest open question from the last read out, over random variant ideas
+
+- Archive losing variants with the reason they lost, because repeating a failed test next quarter wastes the same budget twice
+
+Inspired by the topic list of Corey Haines marketingskills

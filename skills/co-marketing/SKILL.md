@@ -96,4 +96,90 @@
 
 - Work token minimal: batch checks, read narrowly, avoid repeat reads, and keep the final reply short.
 
-Inspired by the topic list of Corey Haines marketingskills. This is original work, not a copy.
+## Workflow
+
+- Run the work in the order below and finish one stage before you start the next one.
+
+- Follow the section titled Start with the exchange, not the idea and complete its actions in full.
+
+- Follow the section titled Find partners inside the user's real markets and complete its actions in full.
+
+- Follow the section titled Judge fit with a marketer eye and complete its actions in full.
+
+- Follow the section titled Choose formats that suit Indian buyers and complete its actions in full.
+
+- Follow the section titled Write the agreement in one page and complete its actions in full.
+
+- Follow the section titled Run it and report like a campaign and complete its actions in full.
+
+- Apply the judgement rules only after every stage above is done, then close with the checklist.
+
+## Judgement Rules
+
+- Partner only where audiences overlap and offers do not compete, and refuse a big brand whose audience will never buy what Pankaj client sells.
+
+- Do not start creative before the exchange is written down, because unequal effort discovered mid campaign ends partnerships.
+
+- Judge a partner on their follow up speed as much as their reach, because shared leads die in a slow CRM just like paid leads.
+
+- Walk away when a partner wants the leads but will not share results, because one sided reporting makes the next deal impossible to price.
+
+## Worked Examples
+
+- Worked example one is a Gurgaon developer partnering with a home loan and interiors pair for a site event, where each partner brings an audience and one clear offer.
+
+- In that example the one page agreement fixes who mails whom, who calls shared leads first, and how site visits are credited.
+
+- The report compares cost per site visit with the paid campaign for the same project.
+
+- Worked example two is a travel brand partnering with a luggage or forex brand on a festive season guide, with a joint webinar and a shared enquiry page.
+
+- In that example each partner promotes twice to its own list and the swap is logged so the exchange stays visibly fair.
+
+## Edge Cases And Missing Data
+
+- When a partner has no email or WhatsApp list, value what they do have, such as a physical counter, a community or a sales team, and price the exchange on that.
+
+- When lead sharing raises consent questions, share only leads who opted in to hear from both brands and state that rule in the agreement.
+
+- When a partner misses their promotion dates, use the make good line in the agreement and log it rather than escalating in chat.
+
+- When brand quality differs sharply, limit the format to a content swap before risking a joint event.
+
+- When no partner replies, build the shortlist again from channel partners and past event contacts before searching cold.
+
+## What Finished Looks Like And How To Verify It
+
+- A finished job is a partner shortlist with fit reasons, an outreach draft and a one page agreement ready to sign.
+
+- Verify by checking every partner audience claim against something public or marking it MISSING.
+
+- Confirm the agreement covers leads, credit, dates, promotion counts and reporting.
+
+- Hand over with the report template that both sides will fill after the campaign.
+
+## Pre Delivery Checklist
+
+- Check that each partner audience overlaps the buyer and does not compete.
+
+- Check that the exchange is balanced and written in one page.
+
+- Check that lead ownership and first call rights are explicit.
+
+- Check that consent rules for shared leads are stated.
+
+- Check that reporting duties run both ways.
+
+- Check that MISSING marks any audience size you could not verify.
+
+## Related Skills
+
+- Run product-marketing first for the offer and the audience a partner must bring.
+
+- Run prospecting before this skill to build the partner list from public sources only.
+
+- Run events after this skill when the joint format is a meet, expo or webinar.
+
+- Run referrals after this skill when a good partner should become a standing referral source.
+
+Inspired by the topic list of Corey Haines marketingskills

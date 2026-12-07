@@ -108,4 +108,90 @@
 
 - Build a small roster of proven creators per client instead of restarting discovery every campaign.
 
-Inspired by the topic list of Corey Haines marketingskills. This is original work, not a copy.
+## Workflow
+
+- Run the work in the order below and finish one stage before you start the next one.
+
+- Follow the section titled Start From the Buyer, Not the Follower Count and complete its actions in full.
+
+- Follow the section titled Vet Before You Pay and complete its actions in full.
+
+- Follow the section titled Structure a Fair Deal and complete its actions in full.
+
+- Follow the section titled Brief Lightly and Clearly and complete its actions in full.
+
+- Follow the section titled Stay Compliant in India and complete its actions in full.
+
+- Follow the section titled Measure What Came Back and complete its actions in full.
+
+- Apply the judgement rules only after every stage above is done, then close with the checklist.
+
+## Judgement Rules
+
+- Choose a creator on audience fit and past enquiry quality, and never on follower count alone.
+
+- Do not pay in full before delivery, because a staged payment tied to posting and usage rights protects both sides.
+
+- Refuse a creator who will not disclose a paid partnership, because undisclosed ads put the brand at risk in India.
+
+- Stop a renewal when the first round brought reach and no qualified enquiries, however good the content looked.
+
+## Worked Examples
+
+- Worked example one is a Gurgaon real estate walkthrough with a local creator whose audience already follows NCR property content, with a trackable WhatsApp link per video.
+
+- In that example the brief fixes the total cost honesty points and leaves the creator free on style, and usage rights for paid ads are agreed in writing before filming.
+
+- Results are judged on site visit requests, not on views.
+
+- Worked example two is a travel creator trip where the deliverable includes raw clips the brand can reuse in Meta ads, which is where most of the return arrives.
+
+- In that example a festive window is chosen on purpose and the fee premium for that window is named in the deal sheet.
+
+## Edge Cases And Missing Data
+
+- When a creator will not share audience data, mark reach quality as MISSING and start with a small paid test or a barter only if Pankaj approves.
+
+- When engagement looks bought, check comment quality and audience location by hand and walk away if the India and NCR share is weak.
+
+- When a creator misses a posting date, use the agreed make good clause rather than arguing in messages, and log the delay.
+
+- When no contract template exists, write the one page deal sheet covering deliverables, dates, payment stages, disclosure and usage rights.
+
+- When the brand has no landing page ready, send traffic to a WhatsApp link with a source tag so enquiries can still be counted.
+
+## What Finished Looks Like And How To Verify It
+
+- A finished job is a vetted shortlist with reasons, a deal sheet per creator, a brief and a measurement plan with one tracked route per creator.
+
+- Verify by opening each creator profile and checking recent posts, comments and disclosure habits yourself.
+
+- Confirm fees, usage rights and payment stages are written and agreed before any shoot.
+
+- Hand over with the renewal rule stated in advance, based on qualified enquiries.
+
+## Pre Delivery Checklist
+
+- Check that audience location and fit were verified, not assumed from follower count.
+
+- Check that disclosure wording is in the brief and the deal sheet.
+
+- Check that usage rights for paid media are explicit.
+
+- Check that each creator has a separate tracked enquiry route.
+
+- Check that payment is staged against delivery.
+
+- Check that MISSING marks any audience data the creator withheld.
+
+## Related Skills
+
+- Run product-marketing first for the buyer and the promise the creator must carry.
+
+- Run customer-research before this skill when you need the questions buyers want a creator to answer.
+
+- Run ad-creative after this skill when creator content will be reused as paid creative.
+
+- Run attribution after this skill when creator enquiries must be separated from paid media credit.
+
+Inspired by the topic list of Corey Haines marketingskills

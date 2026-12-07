@@ -1,63 +1,92 @@
-# Marketing Skills for Marketers
+# 🚀 Marketing Skills for Marketers
 
-A set of 53 original, advanced marketing skills for AI agents, written by Pankaj Singh for the way he actually works.
+**81 original, advanced AI agent skills for real marketing work — written by a performance marketer, for marketers.**
 
-## About Pankaj
+Most marketing advice online is theory. These skills are not. Every skill in this repo is a working playbook from live campaign floors: Meta and Google Ads accounts, luxury real estate launches in Gurgaon and NCR, travel funnels, B2B pipelines, WhatsApp lead machines and the reporting that keeps clients honest. If you run ads, SEO, content or growth for a living, this repo was built for your desk. 💼
 
-- Pankaj Singh is a performance and digital marketer working in marketing since 2018.
+---
 
-- He specialises in Meta Ads and Google Ads for luxury real estate, travel and B2B clients.
+## 👋 Meet the maker
 
-- He works from India, covering NCR and remote clients, and holds an MBA in Marketing and a BCA.
+**Pankaj Singh** — performance and growth marketer, in digital marketing since 2018.
 
-- His working stack is GA4, GTM, Looker Studio, HubSpot, Zoho CRM, Mailchimp, Klaviyo, SEMrush, Surfer SEO, Meta Ads Manager, Meta Pixel and WhatsApp.
+- 🎯 Specialises in **Meta Ads and Google Ads** for luxury real estate, travel and B2B
+- 📍 Based in India, working across NCR and remote clients worldwide
+- 🎓 MBA (Marketing) + BCA — a marketer who is comfortable with data, dashboards and a bit of code
+- 🛠️ Daily stack: GA4, GTM, Looker Studio, HubSpot, Zoho CRM, Mailchimp, Klaviyo, SEMrush, Surfer SEO, Meta Ads Manager, Meta Pixel, WhatsApp
+- 📈 Track record: CPL down 35%, ROAS up 42%, a sales pipeline of ₹15 Cr+, CAC down 28%, 500+ leads a month
 
-- His track record includes CPL down 35 percent, ROAS up 42 percent, a pipeline of Rs 15 Cr plus, CAC down 28 percent and 500 plus leads a month.
+Pankaj also runs **Bargali AI**, his performance marketing and growth studio: [bargali.ai.studio](https://bargali.ai.studio)
 
-## What these skills are
+---
 
-- Each skill is a practical playbook for one marketing job, written from real campaign work rather than theory.
+## 📚 What is inside
 
-- Every skill carries Pankaj's judgement rules, the mistakes he has seen in the Indian market, and his standing rules on honesty and verification.
+**81 skills**, each in its own folder with a `SKILL.md` playbook and a `skill.yaml`. Every skill is deep and complete:
 
-- The skills are written for Muse as custom skills, each in its own folder with a SKILL.md and a skill.yaml.
+- ✅ A full workflow, from gathering context to a verified finished output
+- ✅ Judgement rules — when to act, when to hold back, and how to avoid the expensive wrong call
+- ✅ Checklists and worked examples from real Indian market campaigns
+- ✅ Edge cases and honest missing-data handling — no invented numbers, ever
+- ✅ Pointers to the skills to run before and after it
 
-- The product-marketing skill is the foundation. Read it first, because the other skills build on the positioning, audience and learnings captured there.
+Start with **product-marketing**. It holds the positioning, audience and learnings context that every other skill reads first.
 
-## Categories
+### 🗂️ Categories
 
-- Foundation: product-marketing.
+| Category | Skills |
+|---|---|
+| 🧭 Foundation | product-marketing |
+| 🔁 Conversion | cro, signup, onboarding, popups, paywalls |
+| ✍️ Content and copy | copywriting, copy-editing, cold-email, emails, social, image, video, sms |
+| 🔍 SEO and discovery | seo-audit, ai-seo, link-building, programmatic-seo, site-architecture, competitors, competitor-profiling, schema, directory-submissions, aso |
+| 💰 Paid and measurement | ads, ad-creative, analytics, conversion-tracking, attribution, ab-testing, events, influencer-marketing |
+| 🌱 Growth, strategy and sales | free-tools, referrals, co-marketing, community-marketing, churn-prevention, marketing-loops, marketing-ideas, marketing-psychology, marketing-council, marketing-plan, launch, offers, pricing, reverse-engineer-marketing, revops, sales-enablement, prospecting, customer-research, content-strategy, lead-magnets, public-relations |
+| 📣 Channels in depth | whatsapp-marketing, youtube-marketing, linkedin-marketing, instagram-marketing, podcast-marketing, social-platforms-deep, emerging-channels |
+| 📊 Paid, tracking and reporting in depth | marketplace-ads, ai-campaign-types, affiliate-marketing, server-side-tracking, marketing-reporting |
+| 🏢 Verticals and platforms | real-estate-marketing, ecommerce-operations, lifecycle-platforms, gohighlevel-crm, google-business-profile |
+| 🧪 Funnels, research and craft | webinar-funnels, landing-page-teardown, seo-roast, multi-agent-audit, prompt-engineering-marketers, brand-design-context, book-frameworks |
+| 🤖 Automation | automation-playbook, n8n-quick-wins, n8n-marketing-workflows, n8n-ai-agents |
 
-- Conversion: cro, signup, onboarding, popups, paywalls.
+📖 **Full index:** open [INDEX.md](INDEX.md) for all 81 skills with a one-line summary of each.
 
-- Content and copy: copywriting, copy-editing, cold-email, emails, social, image, video, sms.
+---
 
-- SEO and discovery: seo-audit, ai-seo, link-building, programmatic-seo, site-architecture, competitors, competitor-profiling, schema, directory-submissions, aso.
+## 🧰 Tools guide
 
-- Paid and measurement: ads, ad-creative, analytics, conversion-tracking, attribution, ab-testing, events, influencer-marketing.
+Not sure which tools are worth paying for? [TOOLS.md](TOOLS.md) is a field guide to 31 marketing tools across 8 categories — what each one does, what it costs (prices checked 7 Dec 2026, with sources), and an honest fit verdict for a performance marketer in India.
 
-- Growth, strategy and sales: free-tools, referrals, co-marketing, community-marketing, churn-prevention, marketing-loops, marketing-ideas, marketing-psychology, marketing-council, marketing-plan, launch, offers, pricing, reverse-engineer-marketing, revops, sales-enablement, prospecting, customer-research, content-strategy, lead-magnets, public-relations.
+---
 
-## How to use
+## ▶️ How to use these skills
 
-- Open INDEX.md for the full list of all 53 skills with a one line summary of each.
+1. **Clone or download** this repo.
+2. **Pick your AI agent setup** — these skills are written for Muse custom skills, and the playbooks read well in any agent that works from markdown instructions.
+3. **Copy a skill folder** into your own skills folder, or open its `SKILL.md` and follow the playbook directly.
+4. **Start with product-marketing** on any new brand or client, then pull the skill that matches the job in front of you.
+5. **Adapt the examples** to your market. The judgement rules travel anywhere. The examples come from real estate, travel and B2B work in India.
 
-- Copy a skill folder into your own custom skills folder, or read the SKILL.md directly and follow its playbook.
+---
 
-- Start with product-marketing on any new brand or client, then pick the skill that matches the job in front of you.
+## 🛡️ The rules these skills live by
 
-- Adapt the numbers, tools and examples to your own market. The judgement rules travel well, the examples are from Pankaj's work in India.
+- 🔗 Verify every link live before sharing it
+- 🚫 Never invent a contact, email, phone number, metric or link
+- 🏷️ Label anything unavailable as MISSING instead of estimating it
+- 🎯 Lead quality over lead volume, always
+- ✨ Professional, minimalist output — no fake claims, ever
 
-## Rules these skills follow
+---
 
-- Verify every link live before sharing it.
+## ⭐ Enjoying this repo?
 
-- Never invent a contact, email, phone number, metric or link.
+- ⭐ **Star this repo** so more marketers find it
+- 👀 **Follow [@Pankajsinghbargali](https://github.com/Pankajsinghbargali)** for new skills as they land
+- 🌐 **Visit Bargali AI** — [bargali.ai.studio](https://bargali.ai.studio) — performance marketing and growth, done with architectural precision
+- 📸 **Say hello on Instagram** — [@pankajsinghbargali](https://instagram.com/pankajsinghbargali)
 
-- Label any unavailable input MISSING instead of estimating it.
+---
 
-- Keep outputs professional, minimalist and honest. No fake claims, ever.
+## 🙏 Credit
 
-## Credit
-
-- These skills are original work by Pankaj Singh, inspired by the topic list of Corey Haines marketingskills.
+These skills are original work by Pankaj Singh, inspired by the topic list of [Corey Haines' marketingskills](https://github.com/coreyhaines31/marketingskills).

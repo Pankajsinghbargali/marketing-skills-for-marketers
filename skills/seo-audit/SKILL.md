@@ -110,4 +110,80 @@
 
 - Close with what to recheck in GA4 and Search Console after 28 days, and name the exact events and queries to watch.
 
-Inspired by the topic list of Corey Haines marketingskills. This is original work, not a copy
+## Full workflow from start to finish
+
+- Start by reading the product-marketing skill and ~/MEMORY.md, then crawl the site and check Search Console access before forming opinions
+
+- Step one is to run the thirty minute first pass on indexation, top pages, speed and the main enquiry path on mobile
+
+- Step two is to audit crawl, on page, local SEO for NCR intent and content quality against buyer questions
+
+- Step three is to rank every issue by lead impact and effort and separate fixes the user can do now from developer work
+
+- End with a prioritised audit, quick wins for the first week and a measurement baseline, and verify sampled pages with `browser.open` before handover
+
+## Judgement rules
+
+- Do not rank issues by SEO textbook order alone, because a broken enquiry page outranks a missing tag on a low value post
+
+- Do not recommend more content when indexation or internal linking is broken, because new pages inherit the same failure
+
+- Do not judge local SEO on city keywords alone, because near me and locality intent drive real NCR enquiries
+
+- Do not report traffic risk without checking lead impact, because losing thin blog traffic may matter less than one project page slipping
+
+## Pre delivery checklist
+
+- Confirm indexation of money pages was checked directly
+
+- Confirm mobile speed and enquiry path were tested on the top landing pages
+
+- Confirm local listings, reviews and locality pages were reviewed for NCR sites
+
+- Confirm each issue has impact, effort and owner
+
+- Confirm the baseline for traffic and enquiries is recorded with dates
+
+## Worked examples
+
+- Example one is an audit for a Gurgaon real estate site where locality pages existed but were not linked from project pages, so internal linking became the first fix ahead of new content
+
+- Example two is a travel site audit where slow mobile pages on package routes were treated as a lead problem first, because paid traffic landed there daily
+
+## Edge cases and missing data
+
+- Label Search Console data as MISSING when access is not granted and audit from crawl and live pages with that limit stated
+
+- Label ranking history as MISSING when no tool access exists and do not claim a drop cause you cannot evidence
+
+- When the site cannot be crawled by a tool, audit a sampled page set manually and state the sample size
+
+- When developer capacity is unavailable, split the report into no code fixes and a parked developer list with impact notes
+
+## Related skills
+
+- Run product-marketing before this skill so money pages are identified correctly
+
+- Run site-architecture when the audit finds structural problems and run content-strategy for content gaps
+
+- Run link-building after technical and on page fixes when authority is the remaining gap
+
+## India market specifics and lead quality
+
+- Check locality and near me coverage for every service area the client actually serves, because NCR buyers search by sector and landmark
+
+- Review Google Business Profile completeness as part of the audit for any local client, because map results drive calls directly
+
+- Audit Hindi and Hinglish query coverage where the audience searches that way, because English only sites miss real demand
+
+- Check that project and service pages carry schema and clear contact routes, because rich results and calls both depend on them
+
+- Sample the site on a mid range Android device, because desktop speed scores hide the experience most visitors get
+
+- Review internal links from high traffic blog posts to money pages, because orphaned authority is a common and cheap fix
+
+- Flag any page that ranks but sends visitors to a dead or outdated offer, because stale rankings actively damage trust
+
+- Separate monsoon, festival and exam season traffic patterns when judging drops, because Indian search demand is strongly seasonal
+
+Inspired by the topic list of Corey Haines marketingskills

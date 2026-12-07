@@ -94,4 +94,98 @@
 
 - Work token minimal: batch checks, read narrowly, avoid repeat reads, and keep the final reply short.
 
-Inspired by the topic list of Corey Haines marketingskills. This is original work, not a copy.
+## Workflow
+
+- Run the work in the order below and finish one stage before you start the next one.
+
+- Follow the section titled Choose tool ideas from real buyer questions and complete its actions in full.
+
+- Follow the section titled Score the idea before anyone builds and complete its actions in full.
+
+- Follow the section titled Design the tool page for completion and complete its actions in full.
+
+- Follow the section titled Capture and route the lead properly and complete its actions in full.
+
+- Follow the section titled Promote and judge the tool like a channel and complete its actions in full.
+
+- Apply the judgement rules only after every stage above is done, then close with the checklist.
+
+## Judgement Rules
+
+- Build a tool only when the underlying question is searched often and sits close to a paid decision, and refuse novelty tools with no path to an enquiry.
+
+- Do not add a lead form before the tool gives its answer, because gating the result kills completion and trust in India mobile traffic.
+
+- Score maintenance cost honestly, because a calculator with stale rates or prices damages the brand it was built to help.
+
+- Stop promoting a tool whose users never become enquiries, and fix the offer bridge before building a second tool.
+
+## Worked Examples
+
+- Worked example one is a home loan EMI and total cost calculator in the Bargali AI suite, designed mobile first with the result on one screen and a WhatsApp route for a full cost sheet.
+
+- In that example inputs stay under six fields, the result explains itself in two lines, and the lead capture follows the answer rather than blocking it.
+
+- Promotion runs through the existing calculator pages and one search led article per real buyer question.
+
+- Worked example two is a travel budget estimator where the output gives a range and names what drives it, such as season and hotel class, instead of a false precise total.
+
+- In that example festive season is a visible input because Indian travel pricing moves sharply around Diwali and school holidays.
+
+## Edge Cases And Missing Data
+
+- When rates or prices needed by the tool change often, show the date of the last update on the page and mark any figure you cannot refresh as MISSING.
+
+- When development time is unavailable, deliver the scored plan and the page wireframe in words so a builder can start without another meeting.
+
+- When a tool idea duplicates a strong free tool already ranking, differentiate on the India specific inputs or drop the idea.
+
+- When traffic arrives but completion is low, shorten inputs and test on a real phone before blaming promotion.
+
+- When leads from a tool are low intent, add one qualifying question after the result rather than tightening the gate.
+
+## What Finished Looks Like And How To Verify It
+
+- A finished job is a scored tool plan, the page layout in words, the capture and routing rules and the promotion and judging plan.
+
+- Verify by completing the tool flow yourself on a phone sized screen, at least on paper step by step if no build exists.
+
+- Confirm every rate, price or rule used by the tool carries a source and an update date.
+
+- Hand over with the success metric, such as completed uses that become WhatsApp enquiries, and the review date.
+
+## Pre Delivery Checklist
+
+- Check that the tool answers a real searched question.
+
+- Check that the answer appears before any lead capture.
+
+- Check that inputs are few enough for a phone.
+
+- Check that figures carry sources and update dates.
+
+- Check that lead routing and CRM source naming are defined.
+
+- Check that MISSING marks any data the tool needs but lacks.
+
+## Related Skills
+
+- Run product-marketing first for the paid offer the tool must feed.
+
+- Run customer-research before this skill for the exact questions buyers type and ask.
+
+- Run aso after this skill when a tool becomes an app listing.
+
+- Run analytics and ads after this skill to measure completion and to promote the tool with paid traffic where it pays.
+
+## India Market Specifics
+
+- Mobile first is not a preference in India, it is the whole audience for most calculator traffic, so judge every design choice on a budget Android phone first.
+
+- Data cost and slow connections punish heavy pages, so keep the tool fast and usable before any visual polish.
+
+- UPI era buyers expect instant and free as the default, so the tool must deliver value in seconds with no sign up wall.
+
+- Shareability on WhatsApp decides reach for free tools in India, so design the result screen so a user wants to forward it.
+
+Inspired by the topic list of Corey Haines marketingskills

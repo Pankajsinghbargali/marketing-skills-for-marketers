@@ -92,4 +92,80 @@
 
 - Verify every link live with `browser.open` before you put it in front of the user.
 
-Inspired by the topic list of Corey Haines marketingskills.
+## Full workflow from start to finish
+
+- Start by reading the product-marketing skill and ~/MEMORY.md, then define the first real outcome a new user must reach and the time it should take
+
+- Step one is to map every step between signup and that outcome and cut or defer anything that does not serve it
+
+- Step two is to write the guidance, the empty states and the human help triggers for users who stall
+
+- Step three is to plan the day one, day three and day seven messages across email and WhatsApp with one job each
+
+- End with a step map, message copy, stall triggers and an activation definition the team can measure, and verify every product link with `browser.open` before handover
+
+## Judgement rules
+
+- Do not tour every feature in onboarding, because a new user needs one win rather than a product lecture
+
+- Do not send more messages when a user stalls if the stall is a product confusion, because extra nudges cannot fix a unclear step
+
+- Do not measure onboarding on logins alone, because return visits without the core outcome still churn
+
+- Do not delay human help for high value B2B or high ticket users, because a short call early saves accounts that automation loses
+
+## Pre delivery checklist
+
+- Confirm activation is defined as a real outcome with a time window
+
+- Confirm each onboarding step earns its place toward that outcome
+
+- Confirm stall points have a named human or message intervention
+
+- Confirm messages stop once the user activates
+
+- Confirm activation will be reported by cohort and source
+
+## Worked examples
+
+- Example one is a B2B dashboard where onboarding was rebuilt around importing the first lead list and sending the first WhatsApp campaign, so activation meant a campaign sent rather than a profile completed
+
+- Example two is a travel planner flow where the first win was a saved itinerary with dates and a call booked, which suited buyers who decide with family before paying
+
+## Edge cases and missing data
+
+- Label activation rate as MISSING when product analytics are not available and define the event to instrument before claiming any improvement
+
+- Label user stall reasons as MISSING when no support or call notes exist and gather them before rewriting guidance
+
+- When the product cannot be accessed, build the plan from the brief and screenshots and mark in product behaviour as MISSING
+
+- When email is unavailable, run the sequence on WhatsApp within consent rules and note the channel limit in the plan
+
+## Related skills
+
+- Run product-marketing and signup before this skill so entry and promise align
+
+- Run emails after this skill for the nurture sequence that follows activation
+
+- Run churn prevention later when early life signals show who is slipping
+
+## India market specifics and lead quality
+
+- Plan for family assisted onboarding in India, where a spouse or parent may complete steps together on one phone
+
+- Send the first guidance on WhatsApp when email is rarely opened by the segment, and keep email as the record copy
+
+- Use the first session to collect the one preference that personalises everything later, rather than a long profile form
+
+- Build a restart path for users who return after a salary cycle or a festival break, because gaps are normal in this market
+
+- Localise examples inside onboarding to the user city and use case, because a Gurgaon example lands better than a generic global one
+
+- Give B2B admins a short checklist they can share with their team on WhatsApp, because internal forwarding drives activation
+
+- Watch day seven retention by acquisition source, because paid cohorts that never activate should change ad targeting, not onboarding copy alone
+
+- Celebrate the first outcome with a shareable confirmation, because Indian users forward proof to family and colleagues
+
+Inspired by the topic list of Corey Haines marketingskills

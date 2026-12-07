@@ -122,4 +122,62 @@
 
 - Work token minimal by planning the magnet, page and promotion in one pass.
 
-Inspired by the topic list of Corey Haines marketingskills. This is original work, not a copy.
+## Full workflow from start to finish
+
+- Start by reading the product-marketing skill and ~/MEMORY.md, then pick the one buyer problem the magnet solves in under ten minutes
+
+- Step one is to choose the format that fits the problem, such as a checklist, calculator, price guide or short audit
+
+- Step two is to build the landing page promise, the minimal form and the instant delivery route on WhatsApp or email
+
+- Step three is to plan promotion across ads, social and partner channels and the nurture that follows download
+
+- End with the magnet outline, landing copy, delivery flow and quality measurement plan, and verify every link with `browser.open` before handover
+
+## Judgement rules
+
+- Do not gate generic advice that a quick search gives free, because Indian buyers exchange a mobile number only for specific and local value
+
+- Do not ask for budget and timeline on the magnet form, because qualification belongs in the follow up conversation
+
+- Do not judge a magnet on download count, because a magnet that attracts students and job seekers hurts a sales focused funnel
+
+- Do not delay delivery until a sales call, because instant delivery is the trust exchange the form promised
+
+## Pre delivery checklist
+
+- Confirm the magnet solves one named problem for one named segment
+
+- Confirm the form asks only for name, mobile and one intent signal
+
+- Confirm delivery is instant and tested end to end
+
+- Confirm the landing page states what arrives and when
+
+- Confirm follow up messages are written before promotion starts
+
+## Worked examples
+
+- Example one is a Gurgaon home buying cost sheet covering registration, stamp duty and payment stages, delivered instantly on WhatsApp and followed by a call offer
+
+- Example two is a B2B lead quality checklist used in Meta campaigns, where downloads were judged on sales accepted conversations rather than volume, in line with the 500 plus leads per month capacity example
+
+## Edge cases and missing data
+
+- Label download to lead quality rate as MISSING until sales feedback arrives and do not scale spend before that signal
+
+- Label asset content as MISSING when the expert input is not provided and build the magnet from verified public material with sources
+
+- When delivery automation is unavailable, set a manual WhatsApp delivery process with a named owner and response time
+
+- When the topic is regulated, such as finance or property law, add a plain disclaimer and get the wording approved before launch
+
+## Related skills
+
+- Run product-marketing and offers before this skill so the magnet previews the paid value
+
+- Run emails and sms after this skill for the nurture sequence
+
+- Run cro on the magnet landing page and run ads to promote a proven magnet
+
+Inspired by the topic list of Corey Haines marketingskills

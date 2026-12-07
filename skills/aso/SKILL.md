@@ -110,4 +110,94 @@
 
 - Use the user's proven numbers only as examples and exactly as given, such as -35% CPL, +42% ROAS, Rs 15 Cr+ pipeline, -28% CAC, and 500+ leads per month, and never present them as app results.
 
-Inspired by the topic list of Corey Haines marketingskills. This is original work, not a copy
+## Workflow
+
+- Run the work in the order below and finish one stage before you start the next one.
+
+- Follow the section titled Fetch The Listing Properly and complete its actions in full.
+
+- Follow the section titled Judge Brand Maturity Before Scoring and complete its actions in full.
+
+- Follow the section titled Score What Drives Installs and complete its actions in full.
+
+- Follow the section titled Platform Rules To Respect and complete its actions in full.
+
+- Follow the section titled Keywords From Real Demand and complete its actions in full.
+
+- Follow the section titled Visuals That Sell The Outcome and complete its actions in full.
+
+- Follow the section titled Ratings, Reviews, And Trust and complete its actions in full.
+
+- Follow the section titled Compare And Report and complete its actions in full.
+
+- Apply the judgement rules only after every stage above is done, then close with the checklist.
+
+## Judgement Rules
+
+- Score the listing against its own category and brand maturity, and never judge a new regional app by the polish of a national leader.
+
+- Do not recommend keyword stuffing in a title or subtitle, because store rules and human readability both punish it.
+
+- Fix conversion basics such as the first screenshot and the opening lines before chasing new keywords, because traffic to a weak listing is wasted traffic.
+
+- Refuse to promise a ranking position, because store ranking depends on volume and retention signals no listing edit controls alone.
+
+## Worked Examples
+
+- Worked example one is a travel app listing where the first three screenshots are rebuilt to show a real itinerary, a price clarity screen and a support promise, in that order.
+
+- In that example keywords come from the phrases Indian travellers type in search inside the store, and any volume figure you cannot see is marked MISSING.
+
+- You rescore the listing after the edit list and name the two fixes most likely to lift installs.
+
+- Worked example two is a finance calculator app in the Bargali AI family, where the listing leans on one clear job such as a home loan EMI check rather than a list of twenty features.
+
+- In that example reviews asking for a Hindi explanation shape the next description update.
+
+## Edge Cases And Missing Data
+
+- When you cannot open the live store listing, work from screenshots supplied by Pankaj and mark store only fields such as keyword rank as MISSING.
+
+- When the app has very few ratings, report the count honestly and build the plan around earning the first real reviews instead of hiding the number.
+
+- When the developer account is with the client, deliver the copy and asset list ready to paste and state that publishing sits with the account holder.
+
+- When a store rejects an asset, record the stated reason and revise only the flagged element rather than redoing the whole set.
+
+- When two locales matter, score the India English listing first and treat any second language version as a separate pass.
+
+## What Finished Looks Like And How To Verify It
+
+- A finished job is a scored audit, a prioritised fix list and ready to paste copy for title, subtitle and description.
+
+- Verify by reopening the live listing with `browser.open` where possible and matching every claim in your copy to a real app feature.
+
+- Confirm no keyword, rating or download figure appears that you did not see on the listing or in the console.
+
+- Hand over with the rescore date and the metric to watch after the update ships.
+
+## Pre Delivery Checklist
+
+- Check that brand maturity was judged before any score was given.
+
+- Check that the first screenshot and opening lines got fixes before keyword work.
+
+- Check that every keyword traces to real search behaviour or is marked MISSING.
+
+- Check that copy respects store character limits and rules.
+
+- Check that no rating or install number was invented.
+
+- Check that fixes are ordered by likely install impact.
+
+## Related Skills
+
+- Run product-marketing first for the app promise and the audience it serves.
+
+- Run free-tools before this skill when the app itself grew out of a calculator or utility idea.
+
+- Run ad-creative after this skill when store visuals and ad visuals must share one look.
+
+- Run analytics after this skill to track install to first action rather than installs alone.
+
+Inspired by the topic list of Corey Haines marketingskills

@@ -110,4 +110,92 @@
 
 - Keep a short list of principles that proved true for each client, and reuse those before importing new ones.
 
-Inspired by the topic list of Corey Haines marketingskills. This is original work, not a copy.
+## Workflow
+
+- Run the work in the order below and finish one stage before you start the next one.
+
+- Follow the section titled Start With the Real Decision Maker and complete its actions in full.
+
+- Follow the section titled Trust Comes Before Persuasion and complete its actions in full.
+
+- Follow the section titled Price Is a Story About Risk and complete its actions in full.
+
+- Follow the section titled Timing and Cultural Moments and complete its actions in full.
+
+- Follow the section titled Reduce Friction at Every Step and complete its actions in full.
+
+- Follow the section titled Use Social Proof the Honest Way and complete its actions in full.
+
+- Follow the section titled Test the Idea Before You Believe It and complete its actions in full.
+
+- Apply the judgement rules only after every stage above is done, then close with the checklist.
+
+## Judgement Rules
+
+- Use a psychological principle only when it matches a real buyer tension you have heard, and refuse tricks that create pressure the offer cannot honour.
+
+- Do not use scarcity or deadline language unless the scarcity is real and dated, because Indian buyers check and remember.
+
+- Test one change at a time on a real page or ad, because a bundle of clever changes teaches you nothing.
+
+- Stop any tactic that would embarrass Pankaj if the client read the reasoning aloud in a sales meeting.
+
+## Worked Examples
+
+- Worked example one is a luxury real estate page where the family decision is the real barrier, so the page adds a parents and spouse friendly summary and a joint site visit invite.
+
+- In that example price is framed as total cost clarity with charges listed, which lowers perceived risk more than a discount line does.
+
+- The test compares site visit bookings before and after, over a full month, not a festive weekend.
+
+- Worked example two is a travel offer where loss framing is replaced by certainty framing, such as confirmed hotels and a named support contact, because anxiety and not price was blocking payment.
+
+- In that example social proof uses real named reviews already public, and any proof that cannot be shown is marked MISSING.
+
+## Edge Cases And Missing Data
+
+- When you have no buyer interviews, ground the principle in reviews and sales objections and label the confidence as low.
+
+- When a client demands a manipulative tactic, explain the trust cost in one line and offer the honest version that solves the same tension.
+
+- When a cultural moment such as Diwali or a wedding season is used, check the actual dates for that year rather than working from memory.
+
+- When results of a test are flat, report flat honestly and keep the simpler version, because simpler usually wins on mobile.
+
+- When the audience spans generations, write the primary version for the payer and a shareable summary for the wider family.
+
+## What Finished Looks Like And How To Verify It
+
+- A finished job names the buyer tension, the principle used, the exact change made and the metric and window that will judge it.
+
+- Verify by reading the final copy for any claim, deadline or proof the business cannot honour.
+
+- Confirm the test has one variable, one metric and one decision date.
+
+- Hand over with the result read in plain words, including when the idea failed.
+
+## Pre Delivery Checklist
+
+- Check that the decision maker and the payer are named, and they may differ.
+
+- Check that every scarcity or deadline claim is real and dated.
+
+- Check that proof is real, public and permitted.
+
+- Check that friction steps were counted before and after the change.
+
+- Check that the test window avoids a festive distortion or names it.
+
+- Check that MISSING marks any buyer insight you could not source.
+
+## Related Skills
+
+- Run customer-research first for the real tensions and language buyers use.
+
+- Run product-marketing before this skill for offer facts and honest limits.
+
+- Run ad-creative after this skill to turn the chosen principle into copy.
+
+- Run marketing-council after this skill when a tactic feels powerful but risky and needs opposing views.
+
+Inspired by the topic list of Corey Haines marketingskills

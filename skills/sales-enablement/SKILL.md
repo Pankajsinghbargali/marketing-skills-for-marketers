@@ -112,4 +112,92 @@
 
 - Work token minimal: batch checks, read narrowly, avoid repeat reads, and keep the final reply short.
 
-Inspired by the topic list of Corey Haines marketingskills. This is original work, not a copy.
+## Workflow
+
+- Run the work in the order below and finish one stage before you start the next one.
+
+- Follow the section titled Start from the conversation the seller must win and complete its actions in full.
+
+- Follow the section titled Write claims a seller can defend in the room and complete its actions in full.
+
+- Follow the section titled Build the pitch deck as a story for Indian buyers and complete its actions in full.
+
+- Follow the section titled Make the one page assets sellers actually carry and complete its actions in full.
+
+- Follow the section titled Handle the objections heard in this market and complete its actions in full.
+
+- Follow the section titled Arm the champion inside the buyer side and complete its actions in full.
+
+- Follow the section titled Keep the kit alive and complete its actions in full.
+
+- Apply the judgement rules only after every stage above is done, then close with the checklist.
+
+## Judgement Rules
+
+- Build only the assets sellers asked for or visibly lack in real calls, and refuse a large deck library nobody opens.
+
+- Do not put a claim in a deck that the seller cannot defend with a source in the room, because one caught exaggeration ends the meeting.
+
+- Design for the second meeting and the family discussion at home, not only for the person sitting in front of the seller.
+
+- Retire an asset when the offer, price or project status changes, because an outdated one pager in market does active harm.
+
+## Worked Examples
+
+- Worked example one is a Gurgaon project kit with a ten slide story deck, a total cost one pager and a site visit follow up sheet the seller sends on WhatsApp the same evening.
+
+- In that example the objection pages answer total cost, possession risk and resale questions in the words buyers used on calls.
+
+- A champion sheet is written for the family member who was not at the site visit, in simple language with the key numbers.
+
+- Worked example two is a B2B services pitch where proof is carried by the proven example numbers, such as -35% CPL, +42% ROAS and 500+ leads per month, used only as past work examples.
+
+- In that example the deck ends with a small paid pilot offer rather than a large annual ask, because that is what closes this market.
+
+## Edge Cases And Missing Data
+
+- When project or pricing data is not confirmed, leave the slot in the asset marked MISSING and do not let a designer fill it with a plausible figure.
+
+- When sellers work mostly on phone calls, produce the WhatsApp sized one pagers first and the big deck second.
+
+- When the buyer language is Hindi or Hinglish, add a plain spoken version of the key pages rather than a literal translation.
+
+- When legal or RERA style wording applies to a property claim, use the client approved wording exactly and flag any line you are unsure about.
+
+- When an asset is not used after two weeks, ask two sellers why before redesigning it.
+
+## What Finished Looks Like And How To Verify It
+
+- A finished job is the deck or one pager requested, an objection sheet and a short note on when the seller uses each piece.
+
+- Verify by reading every number and claim back against the source sheet or offer document.
+
+- Confirm files open cleanly on a phone and text stays readable at WhatsApp size.
+
+- Hand over with the update trigger, such as a price change, that forces a revision.
+
+## Pre Delivery Checklist
+
+- Check that every claim has a source the seller can show.
+
+- Check that total cost and next steps are present and plain.
+
+- Check that the family or champion version exists for high value sales.
+
+- Check that objections come from real calls and not imagination.
+
+- Check that no proven number is presented as a promise for this buyer.
+
+- Check that MISSING marks any data slot left unfilled.
+
+## Related Skills
+
+- Run product-marketing first for offer facts and approved claims.
+
+- Run customer-research before this skill for real objection language.
+
+- Run competitors before this skill when the kit must answer a named rival.
+
+- Run revops after this skill so asset use and stage movement can be tracked in the CRM.
+
+Inspired by the topic list of Corey Haines marketingskills
