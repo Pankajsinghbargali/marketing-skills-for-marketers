@@ -4,7 +4,7 @@
 
 - This skill is part of Marketing Skills for Marketers and decides how the user tests changes to ads, pages, flows and prices without fooling himself.
 
-- Read the product-marketing custom skill plus the saved context in ~/MEMORY.md and the relevant files under ~/workspace before you ask the user anything.
+- Read the product-marketing custom skill plus the saved context in your project notes and the relevant files in your project folder before you ask the user anything.
 
 - Start by writing the decision the test will settle, because a test with no decision attached is just reporting.
 
@@ -92,11 +92,11 @@
 
 - Keep the work token minimal by batching checks, reading narrowly and avoiding repeat reads.
 
-- Verify every link live with `browser.open` before you put it in front of the user.
+- Verify every link live with the browser before you put it in front of the user.
 
 ## Full workflow from start to finish
 
-- Start by reading the product-marketing skill and ~/MEMORY.md, then write the decision this test must change before designing any variant
+- Start by reading the product-marketing skill and your saved context, then write the decision this test must change before designing any variant
 
 - Step one is to pick one variable, one primary metric tied to qualified outcomes and one guardrail metric that must not worsen
 
@@ -104,7 +104,7 @@
 
 - Step three is to freeze the variant, the audience split and the stop rules before launch and log them with dates
 
-- End with a test brief, a read out that states the decision taken and a learning log entry, and verify live variant links with `browser.open` before handover
+- End with a test brief, a read out that states the decision taken and a learning log entry, and verify live variant links with the browser before handover
 
 ## Judgement rules
 

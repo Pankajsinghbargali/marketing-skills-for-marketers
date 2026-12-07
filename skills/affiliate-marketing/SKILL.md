@@ -16,7 +16,7 @@
 
 ## Gather Context First
 
-- Read the product-marketing custom skill first and load the saved context in ~/MEMORY.md before you plan any affiliate marketing work.
+- Read the product-marketing custom skill first and load the saved context in your project notes before you plan any affiliate marketing work.
 
 - Confirm the offer, audience, geography, budget, landing page and lead destination from the product-marketing brief.
 
@@ -26,7 +26,7 @@
 
 - Never invent a contact, email, phone number, metric, price or link for any campaign or page.
 
-- Verify every link live with `browser.search` or `browser.open` before you share it with the user.
+- Verify every link live with a web search or the browser before you share it with the user.
 
 - Work token minimal by batching checks, reading only relevant files and avoiding repeat research.
 
