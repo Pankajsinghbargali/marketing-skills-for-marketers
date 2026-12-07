@@ -16,7 +16,7 @@
 
 - Read the product-marketing custom skill first and load its positioning and audience notes before you start
 
-- Read the user saved context in `~/MEMORY.md` and pull only the facts that match this task
+- Read the user saved context in your project notes and pull only the facts that match this task
 
 - Confirm the user is Pankaj Singh, a performance and digital marketer since 2018 with an MBA in Marketing and a BCA
 
@@ -30,13 +30,13 @@
 
 - Check which tools are actually connected before you promise a result from them
 
-- Use `browser.search` for public discovery and `browser.open` to read a page the user or a search result supplied
+- Use a web search for public discovery and the browser to read a page the user or a search result supplied
 
 - Keep a source log with the page title, the date you read it and the exact link you used
 
 - Work token minimal by reading narrowly, batching checks and avoiding repeat reads of the same page
 
-- Save heavy or repeatable work in `~/workspace` so a later run does not start from zero
+- Save heavy or repeatable work in your project folder so a later run does not start from zero
 
 ## Standing rules
 
@@ -78,7 +78,7 @@
 
 - Set the merge owner as the main Muse run, never a subagent, so judgement stays in one place
 
-- Record the plan in `~/workspace` before spawning any subagent
+- Record the plan in your project folder before spawning any subagent
 
 ## Step 2 Spawn and brief the subagents
 
@@ -140,7 +140,7 @@
 
 - Close with the three moves that matter most and the result each one should change
 
-- Save the merged report in `~/workspace` and keep the raw subagent returns in a subfolder for reference
+- Save the merged report in your project folder and keep the raw subagent returns in a subfolder for reference
 
 ## Workflow
 
@@ -228,7 +228,7 @@
 
 - Merge the completed workstreams and label the failed workstream as MISSING in the report when one subagent fails or times out
 
-- Use a public page read through `browser.open` when account access is not available and label the result as public only
+- Use a public page read through the browser when account access is not available and label the result as public only
 
 - Use a user supplied export, screenshot or PDF when a live account cannot be opened
 

@@ -20,7 +20,7 @@
 
 - You read the product-marketing custom skill before you scope any agent work.
 
-- You read the saved context in `~/MEMORY.md` before you choose tools or access.
+- You read the saved context in your project notes before you choose tools or access.
 
 - You confirm the user is Pankaj Singh, a performance and digital marketer since 2018.
 
