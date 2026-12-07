@@ -2,7 +2,7 @@
 
 ## Define a loop in the user's own terms
 
-- Read the product-marketing custom skill and the user's saved context in ~/MEMORY.md and ~/workspace files before you ask the user for background you already hold.
+- Read the product-marketing custom skill and the user's saved context in your project notes and files in your project folder before you ask the user for background you already hold.
 
 - Understand a loop as a marketing check that repeats on a fixed rhythm, has a clear trigger to act, remembers what it already did, and knows when to stop.
 
@@ -10,7 +10,7 @@
 
 - Ask what the loop may do alone and what it must bring to the user for approval.
 
-- Ask where the output should land, such as a file in ~/workspace, a Looker Studio view, or a short chat summary.
+- Ask where the output should land, such as a file in your project folder, a Looker Studio view, or a short chat summary.
 
 - Label any input you cannot obtain as MISSING and state what it blocks, instead of estimating it.
 
@@ -64,7 +64,7 @@
 
 - Never let a loop invent a number, a contact, or a link to complete a report.
 
-- Verify every link live with `browser.open` before you share it and drop any link that fails to open.
+- Verify every link live with the browser before you share it and drop any link that fails to open.
 
 - Keep a one step way for the user to pause the loop.
 
@@ -76,7 +76,7 @@
 
 - Write the complete loop spec into the job instructions, including the sanity check, memory file location, stop rule, and output location.
 
-- Store loop memory in a file under ~/workspace so the next run can dedupe and respect cooldowns.
+- Store loop memory in a file in your project folder so the next run can dedupe and respect cooldowns.
 
 - Change a live loop with `cron.update` on the same job rather than creating a second job.
 

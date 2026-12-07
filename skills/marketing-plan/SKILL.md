@@ -6,9 +6,9 @@
 
 - Write it as a working document with owners, budgets and dates, not as a strategy essay.
 
-- Read the product-marketing custom skill plus the saved context in ~/MEMORY.md and the relevant files under ~/workspace before you ask the user anything.
+- Read the product-marketing custom skill plus the saved context in your project notes and the relevant files in your project folder before you ask the user anything.
 
-- Save the plan as one markdown file under ~/workspace with the client name in the file name.
+- Save the plan as one markdown file in your project folder with the client name in the file name.
 
 - Ask before replacing an existing plan and offer a new version instead.
 
@@ -94,7 +94,7 @@
 
 - Check that festive and seasonal dates are correct for the year in question.
 
-- Verify every link live with `browser.open` before you put it in front of the user.
+- Verify every link live with the browser before you put it in front of the user.
 
 - Keep the document professional and minimalist so it can go to a founder or an investor without reformatting.
 
@@ -104,7 +104,7 @@
 
 ## Full workflow from start to finish
 
-- Start by reading the product-marketing skill and ~/MEMORY.md, then collect revenue target, budget, team capacity and last year results by channel
+- Start by reading the product-marketing skill and your saved context, then collect revenue target, budget, team capacity and last year results by channel
 
 - Step one is to set qualified lead and revenue targets by quarter and work backwards to channel volumes and budgets
 
@@ -112,7 +112,7 @@
 
 - Step three is to sequence foundations first, including tracking, CRM stages and core pages, before scaling spend
 
-- End with a twelve month plan with monthly actions, owners, budgets and review dates, and verify any referenced link with `browser.open` before handover
+- End with a twelve month plan with monthly actions, owners, budgets and review dates, and verify any referenced link with the browser before handover
 
 ## Judgement rules
 
