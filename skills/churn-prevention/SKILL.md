@@ -2,7 +2,7 @@
 
 ## Start from the kind of churn in front of you
 
-- Read the product-marketing custom skill and the user's saved context in ~/MEMORY.md and ~/workspace files before you ask the user for background you already hold.
+- Read the product-marketing custom skill and the user's saved context in your project notes and files in your project folder before you ask the user for background you already hold.
 
 - Ask whether the churn is agency or freelance clients ending retainers, subscribers cancelling a product, or course and community members going quiet.
 

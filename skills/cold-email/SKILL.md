@@ -2,7 +2,7 @@
 
 ## Start with context
 
-- Read the product-marketing custom skill and the user's saved context in ~/MEMORY.md and ~/workspace files before you write.
+- Read the product-marketing custom skill and the user's saved context in your project notes and files in your project folder before you write.
 
 - Ask the user who the recipient is, why that person, and what reply would count as success.
 
@@ -134,7 +134,7 @@
 
 ## Full workflow from start to finish
 
-- Start by reading the product-marketing skill and ~/MEMORY.md, then build the target list only from publicly printed contacts and a clear reason each person qualifies
+- Start by reading the product-marketing skill and your saved context, then build the target list only from publicly printed contacts and a clear reason each person qualifies
 
 - Step one is to write the first email as a peer note, with one relevant observation, one outcome and one low friction ask
 
@@ -142,7 +142,7 @@
 
 - Step three is to check deliverability basics, including domain setup, volume ramp and a clean plain text format
 
-- End with the sequence, personalisation fields, send limits and reply handling notes, and verify every company link with `browser.open` before handover
+- End with the sequence, personalisation fields, send limits and reply handling notes, and verify every company link with the browser before handover
 
 ## Judgement rules
 

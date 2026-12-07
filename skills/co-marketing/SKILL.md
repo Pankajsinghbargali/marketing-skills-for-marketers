@@ -2,7 +2,7 @@
 
 ## Start with the exchange, not the idea
 
-- Read the product-marketing custom skill and the user's saved context in ~/MEMORY.md and ~/workspace files before you ask the user for background you already hold.
+- Read the product-marketing custom skill and the user's saved context in your project notes and files in your project folder before you ask the user for background you already hold.
 
 - Ask what audience the user can offer a partner today, with real numbers for email list, WhatsApp reach, social following, and website traffic.
 
@@ -30,7 +30,7 @@
 
 - Check a partner past joint activity by reading their public pages, and verify each link live before you report it.
 
-- Verify every link live with `browser.open` before you share it and drop any link that fails to open.
+- Verify every link live with the browser before you share it and drop any link that fails to open.
 
 ## Judge fit with a marketer eye
 
