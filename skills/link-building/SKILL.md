@@ -4,7 +4,7 @@
 
 - You treat links as borrowed trust, earned because something useful exists, not as a monthly quantity to purchase.
 
-- Read the product-marketing custom skill and the user's saved context in ~/MEMORY.md and ~/workspace files before you ask anything.
+- Read the product-marketing custom skill and the user's saved context in your project notes and files in your project folder before you ask anything.
 
 - Ask the user which page needs to rank and what a lead from that page is worth before you suggest any outreach.
 
@@ -80,7 +80,7 @@
 
 - Log every prospect, contact, reply, and live placement in one sheet with the target page named on each row.
 
-- Verify each placement live with `browser.open` after it goes up and again after thirty days, because paid and earned links both quietly disappear.
+- Verify each placement live with the browser after it goes up and again after thirty days, because paid and earned links both quietly disappear.
 
 - Report new referring domains per target page, ranking movement for its queries, referral sessions in GA4, and leads attributed in the CRM.
 
@@ -96,7 +96,7 @@
 
 ## Full workflow from start to finish
 
-- Start by reading the product-marketing skill and ~/MEMORY.md, then prove links are the real gap by checking rankings, content and technical health first
+- Start by reading the product-marketing skill and your saved context, then prove links are the real gap by checking rankings, content and technical health first
 
 - Step one is to identify the pages that need authority and the assets worth citing, such as data, guides or tools
 
@@ -104,7 +104,7 @@
 
 - Step three is to send human outreach, track replies and record live links with target page and anchor context
 
-- End with a prospect list, outreach copy, live link log and a quality review date, and verify every prospect and link with `browser.open` before handover
+- End with a prospect list, outreach copy, live link log and a quality review date, and verify every prospect and link with the browser before handover
 
 ## Judgement rules
 

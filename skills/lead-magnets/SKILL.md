@@ -2,7 +2,7 @@
 
 ## Start with context
 
-- Read the product-marketing custom skill and the user's saved context in ~/MEMORY.md and ~/workspace files before you plan.
+- Read the product-marketing custom skill and the user's saved context in your project notes and files in your project folder before you plan.
 
 - Ask the user what the business sells, who the ideal lead is and how leads are captured today.
 
@@ -82,7 +82,7 @@
 
 - Use the thank you page well, with delivery confirmation, one next step and related content.
 
-- Verify every link on the page and in the delivery email live with `browser.open`.
+- Verify every link on the page and in the delivery email live with the browser.
 
 ## Promote the magnet
 
@@ -124,7 +124,7 @@
 
 ## Full workflow from start to finish
 
-- Start by reading the product-marketing skill and ~/MEMORY.md, then pick the one buyer problem the magnet solves in under ten minutes
+- Start by reading the product-marketing skill and your saved context, then pick the one buyer problem the magnet solves in under ten minutes
 
 - Step one is to choose the format that fits the problem, such as a checklist, calculator, price guide or short audit
 
@@ -132,7 +132,7 @@
 
 - Step three is to plan promotion across ads, social and partner channels and the nurture that follows download
 
-- End with the magnet outline, landing copy, delivery flow and quality measurement plan, and verify every link with `browser.open` before handover
+- End with the magnet outline, landing copy, delivery flow and quality measurement plan, and verify every link with the browser before handover
 
 ## Judgement rules
 

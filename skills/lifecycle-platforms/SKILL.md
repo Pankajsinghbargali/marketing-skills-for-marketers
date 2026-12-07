@@ -10,7 +10,7 @@
 
 - You read the product-marketing custom skill first before you start any work in this skill
 
-- You read the user saved context in ~/MEMORY.md with `muse.read` before you plan
+- You read the user saved context in your project notes with your agent's file tools before you plan
 
 - You confirm the user is Pankaj Singh, a performance and digital marketer since 2018
 

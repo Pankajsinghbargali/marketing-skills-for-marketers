@@ -6,7 +6,7 @@
 
 - Treat a launch as a sequence that builds a list and a reputation, not as one announcement day.
 
-- Read the product-marketing custom skill plus the saved context in ~/MEMORY.md and the relevant files under ~/workspace before you ask the user anything.
+- Read the product-marketing custom skill plus the saved context in your project notes and the relevant files in your project folder before you ask the user anything.
 
 - Write the launch goal as a number of qualified enquiries, bookings or signups, plus the date you will judge it.
 
@@ -92,11 +92,11 @@
 
 - Keep the work token minimal by batching checks, reading narrowly and avoiding repeat reads.
 
-- Verify every link live with `browser.open` before you put it in front of the user.
+- Verify every link live with the browser before you put it in front of the user.
 
 ## Full workflow from start to finish
 
-- Start by reading the product-marketing skill and ~/MEMORY.md, then confirm the launch goal as qualified enquiries, bookings or sales rather than reach
+- Start by reading the product-marketing skill and your saved context, then confirm the launch goal as qualified enquiries, bookings or sales rather than reach
 
 - Step one is to run a readiness check on offer, page, tracking, sales response time and WhatsApp handling before any announcement
 
@@ -104,7 +104,7 @@
 
 - Step three is to execute launch week with daily checks on lead quality, response time and budget pacing
 
-- End with a launch report covering qualified outcomes, cost, learnings and the next thirty day plan, and verify every live link with `browser.open` before handover
+- End with a launch report covering qualified outcomes, cost, learnings and the next thirty day plan, and verify every live link with the browser before handover
 
 ## Judgement rules
 

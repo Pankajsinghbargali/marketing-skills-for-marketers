@@ -16,7 +16,7 @@
 
 - Read the product-marketing custom skill first and load its positioning and audience notes before you start
 
-- Read the user saved context in `~/MEMORY.md` and pull only the facts that match this task
+- Read the user saved context in your project notes and pull only the facts that match this task
 
 - Confirm the user is Pankaj Singh, a performance and digital marketer since 2018 with an MBA in Marketing and a BCA
 
@@ -30,13 +30,13 @@
 
 - Check which tools are actually connected before you promise a result from them
 
-- Use `browser.search` for public discovery and `browser.open` to read a page the user or a search result supplied
+- Use a web search for public discovery and the browser to read a page the user or a search result supplied
 
 - Keep a source log with the page title, the date you read it and the exact link you used
 
 - Work token minimal by reading narrowly, batching checks and avoiding repeat reads of the same page
 
-- Save heavy or repeatable work in `~/workspace` so a later run does not start from zero
+- Save heavy or repeatable work in your project folder so a later run does not start from zero
 
 ## Standing rules
 
@@ -62,7 +62,7 @@
 
 ## Step 1 Capture the page as found
 
-- Open the live page with `browser.open` and record the full URL, the load date and the device view you used
+- Open the live page with the browser and record the full URL, the load date and the device view you used
 
 - Capture the hero, the first scroll and the final call to action as separate notes
 
@@ -112,7 +112,7 @@
 
 - Check retargeting signals by noting any audience or pixel language the page itself discloses
 
-- Search for the same brand ads with `browser.search` to see if the ad promise matches the page promise
+- Search for the same brand ads with a web search to see if the ad promise matches the page promise
 
 - Flag any mismatch between ad promise and page headline as a trust leak
 
@@ -124,7 +124,7 @@
 
 - Write one line per block on what to borrow, what to avoid and what to test on the user own page
 
-- File the teardown in a research gallery folder under `~/workspace` with brand, sector, city and date in the file name
+- File the teardown in a research gallery folder in your project folder with brand, sector, city and date in the file name
 
 - Add one gallery index entry per teardown with the link, the score and the single best lesson
 
@@ -222,7 +222,7 @@
 
 - Use a cached search result or an archived screenshot from the user when the live page blocks reading, and label it as not live
 
-- Use a public page read through `browser.open` when account access is not available and label the result as public only
+- Use a public page read through the browser when account access is not available and label the result as public only
 
 - Use a user supplied export, screenshot or PDF when a live account cannot be opened
 
