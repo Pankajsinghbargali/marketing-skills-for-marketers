@@ -84,13 +84,14 @@ Not sure which tools are worth paying for? [TOOLS.md](TOOLS.md) is a field guide
 - [social-media-automation](https://github.com/Pankajsinghbargali/social-media-automation): social media automation with playbooks, tools and n8n workflows for Instagram, LinkedIn, Facebook, YouTube and X.
 - [automations-for-marketers](https://github.com/Pankajsinghbargali/automations-for-marketers): the complete automation knowledge hub for marketers covering ad publishing, dashboards, AI agents and voice agents.
 - [ai-in-marketing](https://github.com/Pankajsinghbargali/ai-in-marketing): AI tools, agents and AI-first workflows for marketers.
+- [marketing-ecosystem](https://github.com/Pankajsinghbargali/marketing-ecosystem): the hub that routes every marketing task to the right repo, skill and tool in this family.
 
-Together with this repo, these five repositories form one family covering skills, real estate, social media, automation and AI in marketing.
+Together with this repo, these six repositories form one family covering skills, real estate, social media, automation, AI in marketing and the ecosystem hub.
 
 ---
 
 <p align="center">
-  <img src="https://media.giphy.com/media/1xVhhfrZNVv2AEaYF6/giphy.gif" width="220" alt="Celebration — huge shoutout to my brothers"/>
+  <img src="https://media.giphy.com/media/1xVhhfrZNVv2AEaYF6/200w.gif" width="220" alt="Celebration — huge shoutout to my brothers"/>
 </p>
 
 > 🙌 Huge Shoutout to My Brothers — [Bharat Singh](https://github.com/imbharat420) & [Techh Jork](https://github.com/techhjork) — the tech brains behind the scenes who patiently explain every tech bit to me and helped make all of this happen. Go follow them! ⭐
