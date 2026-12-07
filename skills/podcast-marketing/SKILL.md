@@ -10,7 +10,7 @@
 
 - You read the product-marketing custom skill first before you start any work in this skill
 
-- You read the user saved context in ~/MEMORY.md with `muse.read` before you plan
+- You read the user saved context in your project notes with your agent's file tools before you plan
 
 - You confirm the user is Pankaj Singh, a performance and digital marketer since 2018
 
@@ -36,7 +36,7 @@
 
 - You define the show promise, target listener and single topic territory before you name the show
 
-- You research competing shows in the niche with `browser.search` and you note format, length and publishing rhythm
+- You research competing shows in the niche with a web search and you note format, length and publishing rhythm
 
 - You choose a format such as solo, interview or panel based on the user time and guest access
 

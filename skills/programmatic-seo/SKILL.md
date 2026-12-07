@@ -4,7 +4,7 @@
 
 - You use templated pages only when a real pattern of searches repeats with different places, projects, audiences, or use cases behind it.
 
-- Read the product-marketing custom skill and the user's saved context in ~/MEMORY.md and ~/workspace files before you plan a page set.
+- Read the product-marketing custom skill and the user's saved context in your project notes and files in your project folder before you plan a page set.
 
 - Ask the user where the data will come from and who will update it when prices, inventory, or availability change.
 
@@ -92,7 +92,7 @@
 
 - Show lead quality next to lead volume, because Pankaj's standing view is that cheap junk leads cost more than fewer real ones.
 
-- Verify every example link you share with `browser.open` before it goes to the user.
+- Verify every example link you share with the browser before it goes to the user.
 
 - Never invent a search volume, a price, a contact, or a metric, and mark unavailable figures as MISSING.
 
@@ -102,7 +102,7 @@
 
 ## Full workflow from start to finish
 
-- Start by reading the product-marketing skill and ~/MEMORY.md, then validate one pattern manually with a few hand built pages before any scale decision
+- Start by reading the product-marketing skill and your saved context, then validate one pattern manually with a few hand built pages before any scale decision
 
 - Step one is to choose a pattern with real search demand, clean data and a clear enquiry path, such as locality plus property type
 
@@ -110,7 +110,7 @@
 
 - Step three is to set index control, quality gates and a staged rollout with sampling checks at each batch
 
-- End with a pattern spec, data requirements, rollout stages and kill criteria, and verify sample pages with `browser.open` before handover
+- End with a pattern spec, data requirements, rollout stages and kill criteria, and verify sample pages with the browser before handover
 
 ## Judgement rules
 

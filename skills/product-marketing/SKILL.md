@@ -6,9 +6,9 @@
 
 - Think of it as the single brief you would hand a sharp new colleague on day one so they stop asking the same questions.
 
-- Keep the live copy in a workspace file you maintain with `muse.write` and `muse.read` and keep durable facts consistent with ~/MEMORY.md.
+- Keep the live copy in a workspace file you maintain with your agent's file tools and keep durable facts consistent with your saved context.
 
-- Read the product-marketing custom skill plus the saved context in ~/MEMORY.md and the relevant files under ~/workspace before you ask the user anything.
+- Read the product-marketing custom skill plus the saved context in your project notes and the relevant files in your project folder before you ask the user anything.
 
 - Update this context whenever the offer, audience or price changes, not only when a campaign launches.
 
@@ -72,7 +72,7 @@
 
 - Check rival claims live before you repeat them and cite the page you read.
 
-- Verify every link live with `browser.open` before you put it in front of the user.
+- Verify every link live with the browser before you put it in front of the user.
 
 - Write the honest weakness of your own offer beside each rival strength so sales does not get surprised on a call.
 
@@ -124,7 +124,7 @@
 
 ## Full workflow from start to finish
 
-- Start by reading this skill first, then ~/MEMORY.md, then any live offer, price list or sales call notes in ~/workspace before drafting a single line
+- Start by reading this skill first, then your saved context, then any live offer, price list or sales call notes in your project folder before drafting a single line
 
 - Step one is to lock the buying unit, the trigger event and the veto holder in writing and get the user to confirm any conflict you find
 
@@ -132,7 +132,7 @@
 
 - Step three is to test the brief against three real buyer phrases from calls or WhatsApp and rewrite any line a buyer would not repeat
 
-- End with a dated brief file, a banned claims list and a proof bank where every proof line carries its source, and verify each link with `browser.open` before handover
+- End with a dated brief file, a banned claims list and a proof bank where every proof line carries its source, and verify each link with the browser before handover
 
 ## Judgement rules
 
@@ -168,7 +168,7 @@
 
 - Label proof as MISSING when no call note, CRM export or client permission exists and ship the brief with that gap visible
 
-- When ~/MEMORY.md and a client file disagree, follow the newer dated client file for the offer and flag the conflict to the user in the handover
+- When your saved context and a client file disagree, follow the newer dated client file for the offer and flag the conflict to the user in the handover
 
 - When no workspace brief exists, create one from the intake answers in this session and mark every unverified field as MISSING
 

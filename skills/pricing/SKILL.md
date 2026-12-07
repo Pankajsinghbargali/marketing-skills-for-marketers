@@ -6,7 +6,7 @@
 
 - Use the offers skill when the product is a service, course or high ticket deal and use the paywalls skill for in product upgrade screens.
 
-- Read the product-marketing custom skill plus the saved context in ~/MEMORY.md and the relevant files under ~/workspace before you ask the user anything.
+- Read the product-marketing custom skill plus the saved context in your project notes and the relevant files in your project folder before you ask the user anything.
 
 - Collect the current price, who pays, how often they pay and what they compare you with.
 
@@ -100,11 +100,11 @@
 
 - Keep the work token minimal by batching checks, reading narrowly and avoiding repeat reads.
 
-- Verify every link live with `browser.open` before you put it in front of the user.
+- Verify every link live with the browser before you put it in front of the user.
 
 ## Full workflow from start to finish
 
-- Start by reading the product-marketing skill and ~/MEMORY.md, then gather current prices, close rates and the reasons buyers give for saying no
+- Start by reading the product-marketing skill and your saved context, then gather current prices, close rates and the reasons buyers give for saying no
 
 - Step one is to work out the buyer maths, including total ticket, booking amount, EMI comfort and the cost of the alternative
 
@@ -112,7 +112,7 @@
 
 - Step three is to plan how the price will be learned, through calls, tests or a staged increase, with dates and audiences logged
 
-- End with a pricing sheet, page copy requirements and an increase communication plan, and verify published prices with `browser.open` before handover
+- End with a pricing sheet, page copy requirements and an increase communication plan, and verify published prices with the browser before handover
 
 ## Judgement rules
 

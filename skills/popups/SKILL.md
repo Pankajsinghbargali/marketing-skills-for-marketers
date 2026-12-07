@@ -6,7 +6,7 @@
 
 - Begin from the assumption that every interruption must pay rent in conversions or it gets removed.
 
-- Read the product-marketing custom skill plus the saved context in ~/MEMORY.md and the relevant files under ~/workspace before you ask the user anything.
+- Read the product-marketing custom skill plus the saved context in your project notes and the relevant files in your project folder before you ask the user anything.
 
 - Name the single job of the popup, such as capturing a WhatsApp number, delivering a price list or announcing a festive offer.
 
@@ -98,11 +98,11 @@
 
 - Keep the work token minimal by batching checks, reading narrowly and avoiding repeat reads.
 
-- Verify every link live with `browser.open` before you put it in front of the user.
+- Verify every link live with the browser before you put it in front of the user.
 
 ## Full workflow from start to finish
 
-- Start by reading the product-marketing skill and ~/MEMORY.md, then check what the page already asks the visitor to do before adding any interruption
+- Start by reading the product-marketing skill and your saved context, then check what the page already asks the visitor to do before adding any interruption
 
 - Step one is to choose the one job for the popup, such as a brochure download, a price list on WhatsApp or a festive offer with a real end date
 
@@ -110,7 +110,7 @@
 
 - Step three is to write the copy, the close behaviour and the mobile layout and check it against page speed
 
-- End with the popup copy, trigger and suppression spec and a success threshold, and verify the live page with `browser.open` before handover
+- End with the popup copy, trigger and suppression spec and a success threshold, and verify the live page with the browser before handover
 
 ## Judgement rules
 
