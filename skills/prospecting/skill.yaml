@@ -1,0 +1,5 @@
+name: "prospecting"
+title: "Prospecting"
+description: "Produces a verified prospect list built only from publicly printed contacts for when the user needs client, partner, or job targets to approach."
+category: "Work and knowledge"
+include_in_prompt: false

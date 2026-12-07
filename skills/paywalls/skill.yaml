@@ -1,0 +1,5 @@
+name: "paywalls"
+title: "Paywalls and Upgrade Moments"
+description: "Writes upgrade screens and limit moments that ask for payment right after value, with clear Indian pricing and payment options."
+category: "Work and knowledge"
+include_in_prompt: false
