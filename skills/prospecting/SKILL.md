@@ -10,7 +10,7 @@
 
 - Record the source page and the date for every contact you collect.
 
-- Verify every link in the final list live with `browser.open` before handing it over.
+- Verify every link in the final list live with the browser before handing it over.
 
 - Drop any contact whose source you cannot show, however attractive the account looks.
 
@@ -18,7 +18,7 @@
 
 ## Define the target in the user's markets
 
-- Read the product-marketing custom skill and the user's saved context in ~/MEMORY.md and ~/workspace files before you ask the user for background you already hold.
+- Read the product-marketing custom skill and the user's saved context in your project notes and files in your project folder before you ask the user for background you already hold.
 
 - Ask whether this run is for client acquisition, a job search, or partner development, because the target profile differs sharply.
 
@@ -150,7 +150,7 @@
 
 - A finished job is a clean list with name, company, role, city, public contact route, source link, timing note and a suggested opening line.
 
-- Verify by reopening every source link with `browser.open` on the delivery day.
+- Verify by reopening every source link with the browser on the delivery day.
 
 - Confirm no entry carries an invented or patterned contact detail.
 

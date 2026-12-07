@@ -2,7 +2,7 @@
 
 ## Start with context
 
-- Read the product-marketing custom skill and the user's saved context in ~/MEMORY.md and ~/workspace files before you plan outreach.
+- Read the product-marketing custom skill and the user's saved context in your project notes and files in your project folder before you plan outreach.
 
 - Ask the user what happened, who it affects and what coverage would actually help the business.
 
@@ -54,7 +54,7 @@
 
 - Cut words such as revolutionary, game changing, disruptive and synergy from every pitch.
 
-- Research each outlet and journalist with `browser.search` and `browser.open`, and verify every link live before you send.
+- Research each outlet and journalist with a web search and the browser, and verify every link live before you send.
 
 - Keep responses to journalist requests under 200 words, led by the answer, with credentials at the end.
 
@@ -116,7 +116,7 @@
 
 ## Full workflow from start to finish
 
-- Start by reading the product-marketing skill and ~/MEMORY.md, then confirm the story is genuinely newsworthy before listing any outlet
+- Start by reading the product-marketing skill and your saved context, then confirm the story is genuinely newsworthy before listing any outlet
 
 - Step one is to shape three angles, namely data, founder or expert view and local relevance, each with proof ready to share
 
@@ -124,7 +124,7 @@
 
 - Step three is to pitch tightly, follow up once with added value and prepare the press page with facts and assets
 
-- End with pitches sent or ready, a press page checklist and a coverage log template, and verify every outlet link with `browser.open` before handover
+- End with pitches sent or ready, a press page checklist and a coverage log template, and verify every outlet link with the browser before handover
 
 ## Judgement rules
 

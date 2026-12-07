@@ -10,7 +10,7 @@
 
 - You read the product-marketing custom skill first before you start any work in this skill
 
-- You read the user saved context in ~/MEMORY.md with `muse.read` before you plan
+- You read the user saved context in your project notes with your agent's file tools before you plan
 
 - You confirm the user is Pankaj Singh, a performance and digital marketer since 2018
 
@@ -38,7 +38,7 @@
 
 - You mark any missing project fact as MISSING and you ask the user for the source file before you write copy
 
-- You research competing projects in the same micro market with `browser.search` and you record only verified facts
+- You research competing projects in the same micro market with a web search and you record only verified facts
 
 - You define the primary buyer persona by income, current city, investment or end use intent and family stage
 
@@ -110,7 +110,7 @@
 
 - You write MISSING for price when the developer has not released a price sheet and you do not quote a range from portals as fact
 
-- You use `browser.search` as the alternate route when the developer site is down and you label portal data as unverified
+- You use a web search as the alternate route when the developer site is down and you label portal data as unverified
 
 - You pause copy production when legal approvals such as RERA number are MISSING and you flag the risk to the user
 

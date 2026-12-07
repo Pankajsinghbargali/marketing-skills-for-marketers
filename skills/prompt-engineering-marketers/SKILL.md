@@ -16,7 +16,7 @@
 
 - Read the product-marketing custom skill first and load its positioning and audience notes before you start
 
-- Read the user saved context in `~/MEMORY.md` and pull only the facts that match this task
+- Read the user saved context in your project notes and pull only the facts that match this task
 
 - Confirm the user is Pankaj Singh, a performance and digital marketer since 2018 with an MBA in Marketing and a BCA
 
@@ -30,13 +30,13 @@
 
 - Check which tools are actually connected before you promise a result from them
 
-- Use `browser.search` for public discovery and `browser.open` to read a page the user or a search result supplied
+- Use a web search for public discovery and the browser to read a page the user or a search result supplied
 
 - Keep a source log with the page title, the date you read it and the exact link you used
 
 - Work token minimal by reading narrowly, batching checks and avoiding repeat reads of the same page
 
-- Save heavy or repeatable work in `~/workspace` so a later run does not start from zero
+- Save heavy or repeatable work in your project folder so a later run does not start from zero
 
 ## Standing rules
 
@@ -98,7 +98,7 @@
 
 - Keep each layer short so the whole prompt stays easy to edit and reuse
 
-- Store the prompt as a named template in `~/workspace` with version and date in the file name
+- Store the prompt as a named template in your project folder with version and date in the file name
 
 ## Step 3 Build the three core systems
 
@@ -176,7 +176,7 @@
 
 - Failure log started and version saved
 
-- Template filed in `~/workspace` with a clear name
+- Template filed in your project folder with a clear name
 
 - Self check step included before final output
 
@@ -222,7 +222,7 @@
 
 - Use a manual prompt in chat when no file storage or template tool is available, and paste the full template in the reply
 
-- Use a public page read through `browser.open` when account access is not available and label the result as public only
+- Use a public page read through the browser when account access is not available and label the result as public only
 
 - Use a user supplied export, screenshot or PDF when a live account cannot be opened
 

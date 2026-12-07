@@ -2,7 +2,7 @@
 
 ## Start with who can realistically refer
 
-- Read the product-marketing custom skill and the user's saved context in ~/MEMORY.md and ~/workspace files before you ask the user for background you already hold.
+- Read the product-marketing custom skill and the user's saved context in your project notes and files in your project folder before you ask the user for background you already hold.
 
 - Ask which business this is for and who its happiest customers are today.
 
@@ -76,7 +76,7 @@
 
 - Watch for review patterns that point at a real service problem and report them to the user as product feedback.
 
-- Verify every link live with `browser.open` before you share it and drop any link that fails to open.
+- Verify every link live with the browser before you share it and drop any link that fails to open.
 
 ## Grow the partner side without losing money
 
