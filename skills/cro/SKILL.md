@@ -4,13 +4,13 @@
 
 - This skill is part of Marketing Skills for Marketers and covers pages and lead forms that are leaking enquiries or sales.
 
-- Read the product-marketing custom skill plus the saved context in ~/MEMORY.md and the relevant files under ~/workspace before you ask the user anything.
+- Read the product-marketing custom skill plus the saved context in your project notes and the relevant files in your project folder before you ask the user anything.
 
 - Ask what the page must produce, a call, a WhatsApp chat, a form lead, a booking or a payment.
 
 - Ask where the traffic comes from, because a Meta Ads visitor and a Google search visitor arrive with very different intent.
 
-- Open the page yourself with `browser.open` when a link is shared and judge what a first time mobile visitor actually sees.
+- Open the page yourself with the browser when a link is shared and judge what a first time mobile visitor actually sees.
 
 - Check the page on a phone mindset first, since most of the user's paid traffic lands on mobile in India.
 
@@ -98,11 +98,11 @@
 
 - Keep the work token minimal by batching checks, reading narrowly and avoiding repeat reads.
 
-- Verify every link live with `browser.open` before you put it in front of the user.
+- Verify every link live with the browser before you put it in front of the user.
 
 ## Full workflow from start to finish
 
-- Start by reading the product-marketing skill and ~/MEMORY.md, then open the live page with `browser.open` on a mobile view before reading analytics
+- Start by reading the product-marketing skill and your saved context, then open the live page with the browser on a mobile view before reading analytics
 
 - Step one is to record the traffic source, the promised ad line and the one action the page must produce
 

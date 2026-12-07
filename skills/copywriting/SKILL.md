@@ -2,7 +2,7 @@
 
 ## Start with context
 
-- Read the product-marketing custom skill and the user's saved context in ~/MEMORY.md and ~/workspace files before you draft.
+- Read the product-marketing custom skill and the user's saved context in your project notes and files in your project folder before you draft.
 
 - Ask the user for the page type, the single action the reader must take, and the offer behind the page.
 
@@ -80,7 +80,7 @@
 
 - Add a WhatsApp option when the audience is India based and the sales team actually replies on WhatsApp.
 
-- Verify every link live with `browser.open` before you share the copy.
+- Verify every link live with the browser before you share the copy.
 
 ## Page types
 
@@ -116,7 +116,7 @@
 
 ## Full workflow from start to finish
 
-- Start by reading the product-marketing skill and ~/MEMORY.md, then collect the page job, traffic source and real buyer phrases before drafting
+- Start by reading the product-marketing skill and your saved context, then collect the page job, traffic source and real buyer phrases before drafting
 
 - Step one is to diagnose the argument, namely promise, proof, objection handling and action, in outline form
 
@@ -124,7 +124,7 @@
 
 - Step three is to write the full page, then read it aloud and cut any line that sounds like a brochure rather than a person
 
-- End with final copy, two headline variants and a proof source list, and verify every link and claim with `browser.open` before handover
+- End with final copy, two headline variants and a proof source list, and verify every link and claim with the browser before handover
 
 ## Judgement rules
 

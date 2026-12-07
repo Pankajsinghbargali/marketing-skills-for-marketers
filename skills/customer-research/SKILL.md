@@ -2,7 +2,7 @@
 
 ## Begin with the decision the research must change
 
-- Read the product-marketing custom skill and the user's saved context in ~/MEMORY.md and ~/workspace files before you ask the user for background you already hold.
+- Read the product-marketing custom skill and the user's saved context in your project notes and files in your project folder before you ask the user for background you already hold.
 
 - Ask what will be done differently once the answer is known, such as changing an ad angle, a landing page, an offer, or a price presentation.
 
@@ -98,7 +98,7 @@
 
 - Ground tool advice in the user's working stack: GA4, GTM, Looker Studio, HubSpot, Zoho CRM, Mailchimp, Klaviyo, SEMrush, Surfer SEO, Meta Ads Manager, Meta Pixel, and WhatsApp.
 
-- Verify every link live with `browser.open` before you share it and drop any link that fails to open.
+- Verify every link live with the browser before you share it and drop any link that fails to open.
 
 - Work token minimal: batch checks, read narrowly, avoid repeat reads, and keep the final reply short.
 

@@ -2,7 +2,7 @@
 
 ## Start with context
 
-- Read the product-marketing custom skill and the user's saved context in ~/MEMORY.md and ~/workspace files before you edit.
+- Read the product-marketing custom skill and the user's saved context in your project notes and files in your project folder before you edit.
 
 - Ask the user what the copy must achieve and what action the reader should take.
 
@@ -80,7 +80,7 @@
 
 - Delete any sentence you cannot make specific, because it is usually filler.
 
-- Check that prices, offers and deadlines match the current source, and verify links live with `browser.open`.
+- Check that prices, offers and deadlines match the current source, and verify links live with the browser.
 
 ## Pass six for feeling
 
@@ -134,7 +134,7 @@
 
 ## Full workflow from start to finish
 
-- Start by reading the product-marketing skill and ~/MEMORY.md, then read the full draft once without editing to understand its job and voice
+- Start by reading the product-marketing skill and your saved context, then read the full draft once without editing to understand its job and voice
 
 - Step one is to run the clarity pass, cutting filler, splitting long sentences and moving the main point to the top
 
@@ -142,7 +142,7 @@
 
 - Step three is to run the risk pass for promises, prices, dates and compliance wording that the business must honour
 
-- End with the edited copy, a short list of substantive changes and any claim you removed and why, and verify links with `browser.open` before handover
+- End with the edited copy, a short list of substantive changes and any claim you removed and why, and verify links with the browser before handover
 
 ## Judgement rules
 

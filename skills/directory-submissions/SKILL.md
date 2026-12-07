@@ -4,7 +4,7 @@
 
 - You treat directory listings as a trust and discovery layer that supports the pages which actually generate leads, never as the strategy itself.
 
-- Read the product-marketing custom skill and the user's saved context in ~/MEMORY.md and ~/workspace files before you build a list.
+- Read the product-marketing custom skill and the user's saved context in your project notes and files in your project folder before you build a list.
 
 - Ask the user which product or business is being listed, which page each listing should point to, and who owns the accounts and inboxes.
 
@@ -58,7 +58,7 @@
 
 - Check each directory for real traffic, a live submission route, and a listing quality bar before adding it to the plan.
 
-- Verify the directory domain still resolves and still belongs to the same business with `browser.open`, because lapsed domains get bought and repurposed.
+- Verify the directory domain still resolves and still belongs to the same business with the browser, because lapsed domains get bought and repurposed.
 
 - Skip directories that demand a reciprocal badge link as the price of a listing unless the user approves that trade explicitly.
 
