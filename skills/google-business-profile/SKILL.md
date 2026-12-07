@@ -16,7 +16,7 @@
 
 - Read the product-marketing custom skill first and load its positioning and audience notes before you start
 
-- Read the user saved context in `~/MEMORY.md` and pull only the facts that match this task
+- Read the user saved context in your project notes and pull only the facts that match this task
 
 - Confirm the user is Pankaj Singh, a performance and digital marketer since 2018 with an MBA in Marketing and a BCA
 
@@ -30,13 +30,13 @@
 
 - Check which tools are actually connected before you promise a result from them
 
-- Use `browser.search` for public discovery and `browser.open` to read a page the user or a search result supplied
+- Use a web search for public discovery and the browser to read a page the user or a search result supplied
 
 - Keep a source log with the page title, the date you read it and the exact link you used
 
 - Work token minimal by reading narrowly, batching checks and avoiding repeat reads of the same page
 
-- Save heavy or repeatable work in `~/workspace` so a later run does not start from zero
+- Save heavy or repeatable work in your project folder so a later run does not start from zero
 
 ## Standing rules
 
@@ -62,7 +62,7 @@
 
 ## Step 1 Audit the profile as a customer sees it
 
-- Search the business name and the main service plus city term with `browser.search` and record the local pack order
+- Search the business name and the main service plus city term with a web search and record the local pack order
 
 - Open the profile and record the primary category, the added categories and the business name exactly as shown
 
@@ -228,7 +228,7 @@
 
 - Work from the public profile and the client website when owner access is not shared, and label every owner only field as MISSING
 
-- Use a public page read through `browser.open` when account access is not available and label the result as public only
+- Use a public page read through the browser when account access is not available and label the result as public only
 
 - Use a user supplied export, screenshot or PDF when a live account cannot be opened
 

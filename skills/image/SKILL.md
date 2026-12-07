@@ -2,7 +2,7 @@
 
 ## Start with context
 
-- Read the product-marketing custom skill and the user's saved context in ~/MEMORY.md and ~/workspace files before you create an image.
+- Read the product-marketing custom skill and the user's saved context in your project notes and files in your project folder before you create an image.
 
 - Ask the user for the image type, the placement, the size and whether it is a one off or a repeatable template.
 
@@ -72,7 +72,7 @@
 
 - Write descriptive alt text that helps a reader and a search engine, without stuffing keywords.
 
-- Check the final file size with `muse.exec` before you hand the image over.
+- Check the final file size with your agent's tools before you hand the image over.
 
 ## Open graph and sharing
 
@@ -92,13 +92,13 @@
 
 - Keep outputs professional and minimalist, with no decorative clutter.
 
-- Verify any link you share with the image live with `browser.open`.
+- Verify any link you share with the image live with the browser.
 
 - Work token minimal by fixing the brief and size once, then generating one batch.
 
 ## Full workflow from start to finish
 
-- Start by reading the product-marketing skill and ~/MEMORY.md, then confirm the image job, placement, size and whether a real photograph exists first
+- Start by reading the product-marketing skill and your saved context, then confirm the image job, placement, size and whether a real photograph exists first
 
 - Step one is to choose the route, namely real photo, edited photo or generated image, and state why that route fits the trust level needed
 
