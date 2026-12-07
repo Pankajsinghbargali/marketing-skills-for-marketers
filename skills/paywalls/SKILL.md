@@ -6,7 +6,7 @@
 
 - Keep public pricing pages with the cro skill and price setting with the pricing skill.
 
-- Read the product-marketing custom skill plus the saved context in ~/MEMORY.md and the relevant files under ~/workspace before you ask the user anything.
+- Read the product-marketing custom skill plus the saved context in your project notes and the relevant files in your project folder before you ask the user anything.
 
 - Write down what free users can already achieve, because a paywall only works when the free experience has proved the point.
 
@@ -90,11 +90,11 @@
 
 - Keep the work token minimal by batching checks, reading narrowly and avoiding repeat reads.
 
-- Verify every link live with `browser.open` before you put it in front of the user.
+- Verify every link live with the browser before you put it in front of the user.
 
 ## Full workflow from start to finish
 
-- Start by reading the product-marketing skill and ~/MEMORY.md, then map where users meet value and where they currently hit a limit or an upgrade ask
+- Start by reading the product-marketing skill and your saved context, then map where users meet value and where they currently hit a limit or an upgrade ask
 
 - Step one is to check the price, the billing period and what stays free, in the exact words the user will see
 
@@ -102,7 +102,7 @@
 
 - Step three is to confirm Indian payment routes, including UPI, cards and net banking, plus failure and retry handling
 
-- End with the paywall copy, placement rules, payment failure copy and a damage watch list, and verify any live pricing link with `browser.open` before handover
+- End with the paywall copy, placement rules, payment failure copy and a damage watch list, and verify any live pricing link with the browser before handover
 
 ## Judgement rules
 

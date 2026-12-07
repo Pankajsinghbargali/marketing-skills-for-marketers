@@ -4,7 +4,7 @@
 
 - This skill is part of Marketing Skills for Marketers and covers everything between signup and the moment a user decides the product is worth returning to.
 
-- Read the product-marketing custom skill plus the saved context in ~/MEMORY.md and the relevant files under ~/workspace before you ask the user anything.
+- Read the product-marketing custom skill plus the saved context in your project notes and the relevant files in your project folder before you ask the user anything.
 
 - Define the activation moment as the first real outcome, such as the first campaign launched, the first report shared or the first booking confirmed.
 
@@ -90,11 +90,11 @@
 
 - Keep the work token minimal by batching checks, reading narrowly and avoiding repeat reads.
 
-- Verify every link live with `browser.open` before you put it in front of the user.
+- Verify every link live with the browser before you put it in front of the user.
 
 ## Full workflow from start to finish
 
-- Start by reading the product-marketing skill and ~/MEMORY.md, then define the first real outcome a new user must reach and the time it should take
+- Start by reading the product-marketing skill and your saved context, then define the first real outcome a new user must reach and the time it should take
 
 - Step one is to map every step between signup and that outcome and cut or defer anything that does not serve it
 
@@ -102,7 +102,7 @@
 
 - Step three is to plan the day one, day three and day seven messages across email and WhatsApp with one job each
 
-- End with a step map, message copy, stall triggers and an activation definition the team can measure, and verify every product link with `browser.open` before handover
+- End with a step map, message copy, stall triggers and an activation definition the team can measure, and verify every product link with the browser before handover
 
 ## Judgement rules
 

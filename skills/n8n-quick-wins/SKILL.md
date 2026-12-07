@@ -18,7 +18,7 @@
 
 - You read the product-marketing custom skill before you design any workflow.
 
-- You read the saved context in `~/MEMORY.md` before you choose fields or messages.
+- You read the saved context in your project notes before you choose fields or messages.
 
 - You confirm the user is Pankaj Singh, a performance and digital marketer since 2018.
 

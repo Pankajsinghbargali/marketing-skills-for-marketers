@@ -6,7 +6,7 @@
 
 - Separate the offer from its presentation, because no headline rescues a deal that feels risky, vague or overpriced for the outcome.
 
-- Read the product-marketing custom skill plus the saved context in ~/MEMORY.md and the relevant files under ~/workspace before you ask the user anything.
+- Read the product-marketing custom skill plus the saved context in your project notes and the relevant files in your project folder before you ask the user anything.
 
 - Write the current deal in one paragraph, covering who it is for, what they get, how long it takes, what it costs and what happens if it fails.
 
@@ -90,11 +90,11 @@
 
 - Keep the work token minimal by batching checks, reading narrowly and avoiding repeat reads.
 
-- Verify every link live with `browser.open` before you put it in front of the user.
+- Verify every link live with the browser before you put it in front of the user.
 
 ## Full workflow from start to finish
 
-- Start by reading the product-marketing skill and ~/MEMORY.md, then diagnose why the current offer does not sell using real call objections
+- Start by reading the product-marketing skill and your saved context, then diagnose why the current offer does not sell using real call objections
 
 - Step one is to define the outcome, the buyer and the time frame in one line the sales team can repeat
 
@@ -102,7 +102,7 @@
 
 - Step three is to set honest urgency tied to a real capacity, batch or festival date and write the price presentation
 
-- End with the offer sheet, objection answers and fulfilment limits, and verify every claim and link with `browser.open` before handover
+- End with the offer sheet, objection answers and fulfilment limits, and verify every claim and link with the browser before handover
 
 ## Judgement rules
 
