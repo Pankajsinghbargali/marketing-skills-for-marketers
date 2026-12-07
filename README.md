@@ -83,8 +83,9 @@ Not sure which tools are worth paying for? [TOOLS.md](TOOLS.md) is a field guide
 - [real-estate-automation](https://github.com/Pankajsinghbargali/real-estate-automation): complete real estate automation system for India with WhatsApp flows, call flows, RERA listing verification and n8n workflows.
 - [social-media-automation](https://github.com/Pankajsinghbargali/social-media-automation): social media automation with playbooks, tools and n8n workflows for Instagram, LinkedIn, Facebook, YouTube and X.
 - [automations-for-marketers](https://github.com/Pankajsinghbargali/automations-for-marketers): the complete automation knowledge hub for marketers covering ad publishing, dashboards, AI agents and voice agents.
+- [ai-in-marketing](https://github.com/Pankajsinghbargali/ai-in-marketing): AI tools, agents and AI-first workflows for marketers.
 
-Together with this repo, these four repositories form one family covering skills, real estate, social media and automation.
+Together with this repo, these five repositories form one family covering skills, real estate, social media, automation and AI in marketing.
 
 ---
 
