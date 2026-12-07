@@ -2,7 +2,7 @@
 
 ## Start with context
 
-- Read the product-marketing custom skill and the user's saved context in ~/MEMORY.md and ~/workspace files before you plan a sequence.
+- Read the product-marketing custom skill and the user's saved context in your project notes and files in your project folder before you plan a sequence.
 
 - Ask the user what triggers entry, what the reader already knows and what single conversion ends the sequence.
 
@@ -104,7 +104,7 @@
 
 - Prune emails with high unsubscribes and no conversions instead of adding more emails.
 
-- Verify every link live with `browser.open` before the sequence goes out.
+- Verify every link live with the browser before the sequence goes out.
 
 - Never invent an open rate, a benchmark for the user's own list or a customer quote.
 
@@ -120,7 +120,7 @@
 
 ## Full workflow from start to finish
 
-- Start by reading the product-marketing skill and ~/MEMORY.md, then map the list source, consent basis and the one conversion each sequence must drive
+- Start by reading the product-marketing skill and your saved context, then map the list source, consent basis and the one conversion each sequence must drive
 
 - Step one is to plan the sequence arc, with each email carrying one job, one story or proof point and one action
 
@@ -128,7 +128,7 @@
 
 - Step three is to set timing, exit rules and the point where WhatsApp or a call takes over for high intent replies
 
-- End with the full sequence, send schedule, exit rules and measurement plan, and verify every link with `browser.open` before handover
+- End with the full sequence, send schedule, exit rules and measurement plan, and verify every link with the browser before handover
 
 ## Judgement rules
 

@@ -4,7 +4,7 @@
 
 - This skill is part of Marketing Skills for Marketers.
 
-- Read the product-marketing custom skill and the user's saved context in ~/MEMORY.md and ~/workspace files before you ask anything.
+- Read the product-marketing custom skill and the user's saved context in your project notes and files in your project folder before you ask anything.
 
 - Ask for missing inputs once, in one batch, and keep working with what you have instead of stalling.
 
@@ -12,7 +12,7 @@
 
 - Keep every output professional and minimalist, in plain words the user can act on the same day.
 
-- Verify every link live with `browser.open` before you share it.
+- Verify every link live with the browser before you share it.
 
 - Never invent a contact, email, phone number, metric, or link, and never make a fake claim.
 
@@ -98,7 +98,7 @@
 
 - Hold judgement on a recurring event until two or three editions, because the first edition of anything underperforms.
 
-- Write a short post-event note on what to repeat, what to drop, and what to fix, and save it under ~/workspace.
+- Write a short post-event note on what to repeat, what to drop, and what to fix, and save it in your project folder.
 
 ## Workflow
 
