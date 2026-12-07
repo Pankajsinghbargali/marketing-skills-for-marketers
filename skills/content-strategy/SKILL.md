@@ -2,7 +2,7 @@
 
 ## Start with context
 
-- Read the product-marketing custom skill and the user's saved context in ~/MEMORY.md and ~/workspace files before you plan.
+- Read the product-marketing custom skill and the user's saved context in your project notes and files in your project folder before you plan.
 
 - Ask the user for the business goal, the ideal customer and the problems the offer solves.
 
@@ -66,13 +66,13 @@
 
 - Mine survey replies for repeated themes, and promote any theme named by a third or more of respondents.
 
-- Search Reddit, Quora and industry forums with `browser.search` for live questions and frustrations in the topic.
+- Search Reddit, Quora and industry forums with a web search for live questions and frustrations in the topic.
 
-- Audit competitor blogs with `browser.search` and `browser.open` for repeated topics, gaps and dated posts you can beat.
+- Audit competitor blogs with a web search and the browser for repeated topics, gaps and dated posts you can beat.
 
 - Ask sales and support teams for the objections and questions they hear every week.
 
-- Verify every competitor or source link live with `browser.open` before you cite it.
+- Verify every competitor or source link live with the browser before you cite it.
 
 ## Score and sequence the plan
 
@@ -116,7 +116,7 @@
 
 ## Full workflow from start to finish
 
-- Start by reading the product-marketing skill and ~/MEMORY.md, then audit what already ranks, converts or gets shared before proposing new topics
+- Start by reading the product-marketing skill and your saved context, then audit what already ranks, converts or gets shared before proposing new topics
 
 - Step one is to build pillars from buyer questions at each stage, from discovery to comparison to decision
 
@@ -124,7 +124,7 @@
 
 - Step three is to assign each piece a format, owner, target page role and the enquiry path it feeds
 
-- End with a pillar and cluster map, a dated calendar and a measurement plan tied to qualified enquiries, and verify competitor links with `browser.open` before handover
+- End with a pillar and cluster map, a dated calendar and a measurement plan tied to qualified enquiries, and verify competitor links with the browser before handover
 
 ## Judgement rules
 

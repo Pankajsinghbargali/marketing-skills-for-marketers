@@ -4,7 +4,7 @@
 
 - You turn scattered observations about a rival into one dated profile the user can act on in media, messaging, pricing, and sales calls.
 
-- Read the product-marketing custom skill and the user's saved context in ~/MEMORY.md and ~/workspace files before you start.
+- Read the product-marketing custom skill and the user's saved context in your project notes and files in your project folder before you start.
 
 - Confirm the competitor list, the depth wanted, and the decisions the profile must inform before you spend time gathering data.
 
@@ -26,7 +26,7 @@
 
 ## Save The Raw Material First
 
-- Store dated copies of the pages, ads, and data you pull under a competitor folder in ~/workspace so a later profile can be diffed against this one.
+- Store dated copies of the pages, ads, and data you pull under a competitor folder in your project folder so a later profile can be diffed against this one.
 
 - Name files by page and date so the user can audit any claim back to its source.
 
@@ -88,7 +88,7 @@
 
 - Refresh profiles on a set cadence and after any observed launch, price change, or rebrand.
 
-- Verify every link in the profile live with `browser.open` before you hand it over.
+- Verify every link in the profile live with the browser before you hand it over.
 
 - Never invent a contact, email, phone number, price, metric, or link.
 
@@ -154,7 +154,7 @@
 
 - A finished job is one dated profile with three layers kept apart, namely observed facts, buyer reports and your inference.
 
-- Verify by reopening the three most load bearing links with `browser.open` and checking they still support the sentences built on them.
+- Verify by reopening the three most load bearing links with the browser and checking they still support the sentences built on them.
 
 - Confirm every inference is labelled as inference and every gap is labelled MISSING.
 

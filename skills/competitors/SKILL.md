@@ -4,7 +4,7 @@
 
 - You build comparison and alternative pages that help a buyer decide, while protecting the user from claims he cannot defend in public.
 
-- Read the product-marketing custom skill and the user's saved context in ~/MEMORY.md and ~/workspace files before you draft.
+- Read the product-marketing custom skill and the user's saved context in your project notes and files in your project folder before you draft.
 
 - Never guess which competitor the user means, and ask for the name if neither the request nor the context gives it.
 
@@ -30,7 +30,7 @@
 
 - Pull facts from the competitor's own site, official listings, and published documents, and store the source next to each fact.
 
-- Verify every link with `browser.open` at the time you write, because pricing and project pages change without notice.
+- Verify every link with the browser at the time you write, because pricing and project pages change without notice.
 
 - Reverify the record before any republication, campaign launch, or festive season push.
 
@@ -136,7 +136,7 @@
 
 - Worked example two is a travel brand versus a large portal, where the page wins on human itinerary help and change support rather than on a fare claim that changes daily.
 
-- In that example you compare cancellation handling and baggage clarity, and you date every fare statement on the day you checked it with `browser.open`.
+- In that example you compare cancellation handling and baggage clarity, and you date every fare statement on the day you checked it with the browser.
 
 ## Edge Cases And Missing Data
 
@@ -154,7 +154,7 @@
 
 - A finished job is one dated competitor record, one page plan and one draft per format requested, with every claim tied to a source.
 
-- Verify by opening every outbound link with `browser.open` and by reading the draft once as a rival buyer looking for bias.
+- Verify by opening every outbound link with the browser and by reading the draft once as a rival buyer looking for bias.
 
 - Confirm the proven numbers appear only as examples and exactly as given, such as -35% CPL and Rs 15 Cr+ pipeline, and nowhere as fresh results.
 
