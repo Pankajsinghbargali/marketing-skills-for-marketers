@@ -1,0 +1,5 @@
+name: "marketing-loops"
+title: "Marketing Loops"
+description: "Produces a recurring marketing loop spec and its Muse cron schedule for when the user wants ad, lead quality, or search checks to run on a rhythm."
+category: "Work and knowledge"
+include_in_prompt: false
