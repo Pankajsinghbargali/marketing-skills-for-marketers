@@ -1,0 +1,5 @@
+name: "sales-enablement"
+title: "Sales Enablement"
+description: "Produces pitch decks, one pagers, and objection material a seller can use in the room for when the user needs collateral for property, travel, or marketing services."
+category: "Work and knowledge"
+include_in_prompt: false

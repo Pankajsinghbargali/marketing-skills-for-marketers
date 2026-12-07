@@ -1,0 +1,5 @@
+name: "schema"
+title: "Schema"
+description: "Produces accurate JSON-LD structured data for a page, validated against what the page visibly contains."
+category: "Work and knowledge"
+include_in_prompt: false
