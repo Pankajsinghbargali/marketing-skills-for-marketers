@@ -89,6 +89,10 @@ Together with this repo, these five repositories form one family covering skills
 
 ---
 
+> 🙌 Huge Shoutout to My Brothers — [Bharat Singh](https://github.com/imbharat420) & [Techh Jork](https://github.com/techhjork) — the tech brains behind the scenes who patiently explain every tech bit to me and helped make all of this happen. Go follow them! ⭐
+
+---
+
 ## ⭐ Enjoying this repo?
 
 - ⭐ **Star this repo** so more marketers find it
