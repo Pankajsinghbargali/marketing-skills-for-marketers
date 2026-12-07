@@ -1,10 +1,10 @@
 # Marketing Skills for Marketers
 
 Index of all 81 skills. Every skill is original work by Pankaj Singh, inspired by the topic list of Corey Haines marketingskills.
-Each skill lives in skills/<name>/ in this repo and in ~/workspace/custom-skills/<name>/ locally, with a SKILL.md and a skill.yaml.
+Each skill lives in its own folder in this repo, with a SKILL.md and a skill.yaml.
 Build status: all 81 built, deepened and QA verified on 7 Dec 2026.
 
-Related repositories: [real-estate-automation](https://github.com/Pankajsinghbargali/real-estate-automation), [social-media-automation](https://github.com/Pankajsinghbargali/social-media-automation) and [automations-for-marketers](https://github.com/Pankajsinghbargali/automations-for-marketers) form one family with this repo covering skills, real estate, social media and automation.
+Related repositories: [real-estate-automation](https://github.com/Pankajsinghbargali/real-estate-automation), [social-media-automation](https://github.com/Pankajsinghbargali/social-media-automation), [automations-for-marketers](https://github.com/Pankajsinghbargali/automations-for-marketers), [ai-in-marketing](https://github.com/Pankajsinghbargali/ai-in-marketing) and [marketing-ecosystem](https://github.com/Pankajsinghbargali/marketing-ecosystem) form one family of six repositories with this repo, covering skills, real estate, social media, automation and AI in marketing, with marketing-ecosystem as the hub.
 
 ## Guides
 
